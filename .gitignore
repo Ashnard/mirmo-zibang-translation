@@ -2,3 +2,5 @@
 *.sav
 /build/
 __pycache__/
+/.agents/
+/skills-lock.json
