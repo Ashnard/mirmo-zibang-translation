@@ -6,7 +6,7 @@ An unofficial English fan translation of *Wagamama Fairy Mirumo de Pon! Taisen M
 (わがまま☆フェアリー ミルモでポン! 対戦まほうだま, Konami, 2003).
 The story, tutorials, items, menus, staff credits and text drawn as graphics are in English, including the title logo.
 
-**Version 1.0-rc1** (release candidate) - [download the patch](https://github.com/Ashnard/mirmo-zibang-en/releases)
+**Version 1.0-rc2** (release candidate) - [download the patch](https://github.com/Ashnard/mirmo-zibang-translation/releases)
 
 A Latin American Spanish patch is also available: [read about it in Spanish](README.es.md).
 
@@ -22,7 +22,7 @@ A Latin American Spanish patch is also available: [read about it in Spanish](REA
 
 You need your own copy of the Japanese ROM. No ROM is included here.
 
-1. Download `mirmo_zibang_en_v1.0-rc1.bps` from the [releases page](https://github.com/Ashnard/mirmo-zibang-en/releases).
+1. Download `mirmo_zibang_en_v1.0-rc2.bps` from the [releases page](https://github.com/Ashnard/mirmo-zibang-translation/releases).
 2. Open a BPS patcher: [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) runs in your browser,
    or use [Floating IPS (Flips)](https://github.com/Alcaro/Flips) on your computer.
 3. Choose your Japanese ROM as the original file and the `.bps` file as the patch.
@@ -31,7 +31,7 @@ You need your own copy of the Japanese ROM. No ROM is included here.
 
 If the patcher reports a wrong checksum, your ROM is not the clean Japanese version. Compare it with these values:
 
-| | Japanese original | Patched v1.0-rc1 |
+| | Japanese original | Patched v1.0-rc2 |
 |---|---|---|
 | Size | 8,388,608 bytes | 8,388,608 bytes |
 | CRC32 | `F5DA0DCC` | `5076B609` |

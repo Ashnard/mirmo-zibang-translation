@@ -6,6 +6,8 @@ Traducción no oficial al español latinoamericano de *Wagamama Fairy Mirumo de 
 (わがまま☆フェアリー ミルモでポン! 対戦まほうだま, Konami, 2003).
 La historia, los tutoriales, los objetos, los menús, los créditos y los textos dibujados como gráficos están en español, incluido el logo del título.
 
+**Versión 1.0-rc2** (versión candidata) - [descargar el parche](https://github.com/Ashnard/mirmo-zibang-translation/releases)
+
 ## Capturas
 
 | ![Pantalla de título: Mirmo Zibang! Batalla de Orbes](screenshots/es/title.png) | ![Menú Elige el Modo](screenshots/es/mode.png) | ![Elige Personaje](screenshots/es/character.png) |
@@ -18,7 +20,7 @@ La historia, los tutoriales, los objetos, los menús, los créditos y los textos
 
 Necesitas tu propia copia de la ROM japonesa. Aquí no se incluye ninguna ROM.
 
-1. Descarga [`mirmo-zibang-batalla-de-orbes-es.bps`](patch/mirmo-zibang-batalla-de-orbes-es.bps) de la carpeta `patch`.
+1. Descarga `mirmo_zibang_es_v1.0-rc2.bps` de la [página de descargas](https://github.com/Ashnard/mirmo-zibang-translation/releases).
 2. Abre un programa para parches BPS: [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) funciona en el navegador,
    o usa [Floating IPS (Flips)](https://github.com/Alcaro/Flips) en tu computadora.
 3. Elige tu ROM japonesa como archivo original y el archivo `.bps` como parche.
@@ -27,7 +29,7 @@ Necesitas tu propia copia de la ROM japonesa. Aquí no se incluye ninguna ROM.
 
 Si el programa avisa que la suma de verificación no coincide, tu ROM no es la versión japonesa limpia. Compárala con estos valores:
 
-| | Original japonesa | Con el parche en español |
+| | Original japonesa | Con el parche v1.0-rc2 |
 |---|---|---|
 | Tamaño | 8,388,608 bytes | 8,388,608 bytes |
 | CRC32 | `F5DA0DCC` | `1FB3F369` |
