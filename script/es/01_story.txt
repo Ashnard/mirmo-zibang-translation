@@ -1,0 +1,419 @@
+408 En el mundo mágico de los muglox, las hadas del amor, los Orbes Mágicos estaban de moda.
+409 ¡Vike! ¡Vamos a decidirlo con los Orbes Mágicos!
+410 ¡Sí, adelante!
+411 ¡Anna! ¡Ándale, vamos a jugar con los Orbes Mágicos!
+412 Está bien. Pero no voy a tener piedad.
+413 Todo empezó con un libro antiguo que Anna encontró en la biblioteca.
+414 Según el libro, una tribu de muglox que desapareció hace mucho
+415 libraba feroces batallas día tras día para elegir a su rey.
+416 Al ver esto, los dioses de los muglox quisieron darles una forma pacífica de competir
+417 y le entregaron a la tribu los Orbes Mágicos.
+418 Así, los antiguos muglox empezaron a usar los Orbes Mágicos
+419 como la prueba que decidía quién sería su rey.
+420 Dicen que, mientras se celebraron los duelos de Orbes Mágicos, hubo paz.
+421 Entonces, un día, los Orbes Mágicos salieron en el Diario Muglox
+422 y en un abrir y cerrar de ojos todo el mundo muglox quedó fascinado.
+423 Y entonces...
+424 En plena fiebre de los Orbes Mágicos, Setsu descubrió algo
+425 que pondría de cabeza a todo el mundo muglox...
+426 Mmm, ya veo...
+427 .........
+428 ¡¿E-esto es...?!
+429 ¡I-increíble...!
+430 Si todos trabajamos juntos para buscarla...
+431 ¡Sí!
+432 ¡Esto se va a poner interesante...!
+433 ¡Setsu! ¿De qué querías hablar?
+434 Ah, hola, Kaede. ¿Me esperas un momento?
+435 ¿Eh? ¿O sea que no estamos solos...?
+436 ¡Jo, jo, jo, jo!
+437 ¡Como si Setsu fuera a querer estar a solas con alguien como tú!
+438 ¡E-eso no es cierto!
+439 ¡Qué tal, Setsu!
+440 ¿De qué querías hablar?
+441 Ah, Mirmo. Bien, ya están todos aquí.
+442 ¿Nos reuniste para hacer un festival o algo así?
+443 ¡Uy! ¡Me encantan los festivales!
+444 ¡¿Un festival con Kaede?!
+445 ¡Ay, no! ¡Se me acelera el corazón!
+446 Un festival con Mirmo... Qué romántico...
+447 ¡Ojalá haya muchos, muchos malvaviscos!
+448 No, no. Lo siento, pero no es eso.
+449 Ay, ¿no?
+450 Qué decepción.
+451 Pero creo que esto podría ser todavía más divertido.
+452 ¿De veras? ¿Qué pasa?
+453 ¡Ya, dinos!
+454 Esta mañana estaba leyendo el libro antiguo y descubrí algo.
+455 Al parecer, existe una Estrella de los Deseos que cumple cualquier deseo.
+456 ¡No puede ser! ¡¿Cualquier deseo?!
+457 Sí, eso dice aquí.
+458 La Estrella de los Deseos llega al mundo muglox una vez cada 100 años...
+459 y parece que es hoy.
+460 ¡¿Hoy?!
+461 Sí. La última vez que vino fue hace exactamente 100 años, así que estoy seguro.
+462 ¿Y-y adónde va a llegar?
+463 ¿A qué hora?
+464 ¿Y cómo es?
+465 No sé tanto, pero hay una profecía que podría darnos una pista.
+466 A ver... Aquí está...
+467 "Cuando la Estrella de los|  Deseos caiga en el mundo|  muglox, se hará realidad."
+468 "Con blancas alas brillantes,|  descenderá sobre un|  campo dorado."
+469 Así dice la profecía...
+470 Ooooh... Ya veo...
+471 ¡¿La entendiste, Mirmo?!
+472 ¡No! ¡Ni una palabra!
+473 Me lo imaginaba...
+474 Pensé que podríamos usar esta profecía para buscar la Estrella de los Deseos todos juntos...
+475 ¡Hmph! ¡Esa estrella es mía, por supuesto!
+476 ¡No pienso dejarle la Estrella de los Deseos a nadie más!
+477 ¡Un momento! ¡Yo voy a ser quien la encuentre!
+478 ¡Pues yo tampoco pienso perder contra ti!
+479 No, les digo que si todos trabajamos juntos...
+480 ¡Lo siento, pero esa Estrella de los Deseos es mía!
+481 ¡Voy a pedir chocolate para toda la vida!
+482 ¡Yo te ayudo, Mirmo!
+483 ¿De veras? ¡Gracias, Rirumu!
+484 (Ya veo... Creo que yo también voy a necesitar ayuda...)
+485 ¡YASHICHIIIII!
+486 Parece que no viene...
+487 ¡¿Qué estará haciendo ese en un momento así?!
+488 ¡Yashichi! ¡Sal de una vez!
+489 Si alguno de ustedes intenta robarme mi Estrella de los Deseos...
+490 ¡haré que se arrepienta de haber nacido!
+491 T-tratemos de llevarnos bien, ¿sí...?
+492 ¡No hay tiempo que perder! ¡Azumi se nos va a adelantar!
+493 ¡Nos vemos!
+494 ¡Voy a conseguir esa Estrella de los Deseos cueste lo que cueste!
+495 ¡E-esperen todos!
+496 ¡Esa estrella ya es prácticamente mía!
+497 ¡Oigan! ¡Ustedes! ¡Regresen!
+498 ¡Mirmo! ¡Espérame!
+499 ¿C-cómo acabamos así...?
+500 Yo quería que trabajáramos juntos y pidiéramos algo que nos ayudara a todos...
+501 Las cosas nunca salen como quiero...
+502 Je, je, je... ¡Conque una Estrella de los Deseos! ¡Qué bueno es saberlo!
+503 ¿Jefe? ¿Y ahora qué hacemos?
+504 Sí, ¿qué hacemos?
+505 ¡¿No es obvio?! ¡Vamos a informarles a los líderes de inmediato!
+506 ¡Entendido!
+507 ¡Ese es nuestro Jefe!
+508 Mmm... Tenemos un problema...
+509 Vaya que sí...
+510 ¿Qué podemos hacer?
+511 No tengo ni la menor idea...
+512 Tiene que haber alguna manera...
+513 ¿Cómo podremos vencer al malvado de Mirmo...?
+514 No se me ocurre nada...
+515 Dicen que en momentos así lo mejor es no pensar en nada...
+516 ¡Lo leí en algún libro!
+517 ¿Y por qué es lo mejor?
+518 Pues... no sé, pero estaba en un libro, así que debe ser verdad, ¿no?
+519 ¡Buen punto!
+520 ¡Entonces, a la cuenta de tres, no pensemos en nada!
+521 Uno, dos... ¡ya!
+522 ......
+523 ............
+524 ............|..................
+525 ...¿Hasta cuándo tenemos que hacer esto?
+526 Ni idea...
+527 ¡La verdad es que soy malísimo para no pensar en nada!
+528 ¡¿T-tú también?! ¡Saburo!
+529 ¿Tú también, Ichiro?
+530 S-sí...
+531 La verdad... acabé pensando en el almuerzo de hoy...
+532 Yo acabé recordando cuando era niño...
+533 Yo estaba pensando en lo que dieron ayer en la tele...
+534 Yo estaba cantando una canción en mi cabeza...
+535 Yo estaba pensando en "no pensar en nada",
+536 ¡así que no estaba pensando en nada!
+537 ¡Goro, eso quiere decir que estabas pensando en "no pensar en nada"!
+538 ¡Ah!
+539 ¡E-es cierto...!
+540 Mmm... Entonces todos acabamos pensando en algo...
+541 ¿Quién iba a decir que no pensar en nada era tan difícil...?
+542 ¡Es un nuevo descubrimiento!
+543 ¡Sí! ¡Y con eso hemos crecido como personas!
+544 Pensar que hemos vuelto a crecer...
+545 ¡De verdad somos unos genios!
+546 ¡Ñaaa, ja, ja, ja! ¡Ahora vencer a Mirmo será pan comido!
+547 Oigan, pero eso no tiene nada que ver con Mirmo, ¿o sí?
+548 ¡Cierto! ¡Cierto!
+549 E-es verdad...
+550 ...Es que nos dejamos llevar por la emoción...
+551 ¡¿Cuál emoción?!
+552 Sí, tiene razón. Mirmo es un hueso duro de roer.
+553 Mmm, qué lío... Volvimos al principio...
+554 ¡Líderes!
+555 ¡Ah, eres tú, Yashichi! ¿Qué sucede?
+556 ¡Señores! ¡Les traigo una noticia increíble!
+557 ¡¿Qué?!
+558 Resulta que...
+559 ¡¿Cumple cualquier deseo?! ¡¿De verdad?!
+560 ¡Sí! ¡Por supuesto!
+561 ¡Varios muglox y humanos ya empezaron
+562 a buscar la Estrella de los Deseos!
+563 ¡Bien hecho, Yashichi!
+564 ¡Oh! ¡Es un honor!
+565 ¡Entonces vamos por esa Estrella de los Deseos y acabemos con el malvado de Mirmo!
+566 ¡Sí!
+567 Warumo, Warumo, Pandilla Warumo♪
+568 ¡Goro! ¡Es por aquí!
+569 ¡Me volví a equivocar!
+570 ¡Lo logramos, Jefe!
+571 ¡Nos felicitaron!
+572 ¿Y ahora qué hacemos, Jefe?
+573 ¿Ayudamos a la Pandilla Warumo?
+574 No. ¡Vamos a encontrar la Estrella de los Deseos por nuestra cuenta
+575 y a usarla para vencer a Mirmo!
+576 ¡Vámonos, ustedes dos!
+577 ¡Entendido! ¡Ese es nuestro Jefe!
+578 ¡A la orden!
+579 Je, je, je, ¡qué bola de tontos! ¡Acabo de oír algo muy bueno...!
+580 ¡Tengo que informarle al Señor Dark ahora mismo!
+581 ¡Señor Dark! ¡Le traigo noticias!
+582 ¿Qué ocurre... Akumi...?
+583 ¡Sí! Verá...
+584 Vaya... Una Estrella de los Deseos...
+585 ¡Sí! ¡Usemos la Estrella de los Deseos para apoderarnos del mundo humano!
+586 Muy bien, Akumi... Lo dejo en tus manos...
+587 ¡Sí, mi señor! ¡No le fallaré!
+588 La estrella de la esperanza de los muglox...
+589 conviértela en estrella de la desesperación...
+590 Aaay♥ Señor Dark, es usted tan... divino♥
+591 ¿Lo oyeron? "Desesperación"...♥ ¡No lo soporto♥!
+592 Podrás hacerlo... ¿verdad...?
+593 ¡Sí! ¡Por supuesto!
+594 ¡Y así, en busca de la Estrella de los Deseos, los muglox
+595 se lanzaron a una feroz batalla tras otra!
+596 ¡¿Encontrará Mirmo la Estrella de los Deseos
+597 y hará realidad su deseo...?!
+598 Ji, ji, ji...
+599 ¡Qué feliz soy de tener una cita contigo, los dos solitos, Mirmo!
+600 ¡¿De qué estás hablando?!
+601 ¡No te traje para eso!
+602 ¡Te traje solo porque dijiste que me ayudarías a buscar la Estrella de los Deseos!
+603 Ji, ji, ji... ¡Ya lo sé, ya lo sé!
+604 ¡Anda, vámonos, Mirmo!
+605 ...¿De verdad entendiste...?
+606 ¡Ah, Kaede!
+607 ¡Ah, Rirumu y Mirmo!
+608 ¿Todavía andas por aquí?
+609 ¡Ah, llegas en el momento justo, Kaede!
+610 ¿En el momento justo?
+611 ¡Sí, ayúdanos a buscar la Estrella de los Deseos!
+612 ¡Qué buena idea! ¡Vamos a buscarla juntos, Kaede!
+613 Lo siento, no puedo.
+614 ¿Eh? ¿Por qué no, Kaede?
+615 ¿Te pasó algo? Hace rato también saliste sola de la biblioteca...
+616 Ajá. Es que yo también tengo algo que quiero pedir.
+617 ¡¿Q-quééé?!
+618 ¿Qué vas a pedir?
+619 Pues...
+620 ¿Pues...?
+621 ¡Es un secreto!
+622 Ay, no...
+623 ¡No nos dejes con la duda!
+624 ¡Jajaja! ¿Tienes curiosidad, Mirmo?
+625 ¡Ya, dinos!
+626 ¡Ji, ji! Bueno, entonces...
+627 ¡Juega conmigo a los Orbes Mágicos y, si ganas, te lo digo!
+628 Si gano yo, los dos me ayudan a encontrar la Estrella de los Deseos
+629 para que se cumpla mi deseo.
+630 ¡Ja! ¡Hecho!
+631 ¡Pero si gano yo, tú me ayudas a mí, Kaede!
+632 ¡Sí! ¡De acuerdo! ¡No voy a perder!
+633 ¡Allá voy!
+634 ¡Muy bien, gané!
+635 Ay, perdí...
+636 ¡Bueno, Kaede, ahora me tienes que ayudar a buscar la Estrella de los Deseos!
+637 Sí, ya lo sé.
+638 ¿Qué ibas a pedir, Kaede?
+639 Sí, ¿qué ibas a pedir?
+640 Este... Pues... yo...
+641 Siempre he pensado que sería lindo llevarme bien con Azumi.
+642 Pero siempre terminamos peleando...
+643 Así que iba a pedirle a la Estrella de los Deseos que nos ayudara a llevarnos bien...
+644 Ya veo... Pero oye, Kaede,
+645 ¡creo que eso es algo que tienes que lograr tú misma!
+646 ¡Sí, tienes razón! ¡Yo también lo presentía!
+647 ¡Voy a hacerme amiga de Azumi por mi cuenta!
+648 ¡Te ayudaré a buscar la Estrella de los Deseos, Mirmo!
+649 ¡Muy bien! ¡Vamos por el chocolate para toda la vida!
+650 ¡Vámonooos!
+651 ¿Y ESE sí es un buen deseo?
+652 ¡Este es importante!
+653 ¡Es muy importante!
+654 S-sí, claro...
+655 Por cierto, Mirmo... perdiste tus maracas, ¿verdad?
+656 Sí, pero ¿tú cómo lo sabes, Kaede?
+657 ¡Eso no importa! ¡Toma! ¡Son para ti!
+658 ¡Órale! ¡¿Mis maracas?! ¡Gracias!
+659 ¡Je, je! ¡No las vuelvas a perder! ¡Me costó mucho encontrarlas!
+660 ¡Sí! ¡Entendido, Kaede!
+661 ¡Bueno, vamos a buscar la Estrella de los Deseos!
+662 ¡Aquí vamos!
+663 ¡E-espera un momento!
+664 ¿Mm? ¿Qué pasa?
+665 ¿Por qué no investigamos un poco más en la biblioteca primero?
+666 Si vamos así nada más, nunca la vamos a encontrar.
+667 Mmm... Buen punto...
+668 ¿Volver a la biblioteca?||@12Volver@120No volver
+669 Bah, ¿qué importa? Le preguntamos a quien nos encontremos. Algo saldrá.
+670 Mmm... No estoy tan segura...
+671 ¡Vámonos!
+672 ¡B-bueno! ¡Algo saldrá!
+673 ¡Muy bien, regresemos a investigar!
+674 ¿Qué ocurre... Akumi...?
+675 ¡Sí! ¡Una Estrella de los Deseos que cumple cualquier deseo...
+676 pronto llegará al mundo muglox!
+677 Vaya...
+678 ¡Mirmo y los demás muglox ya empezaron a buscarla!
+679 Yo, Akumi, encontraré la Estrella de los Deseos antes que ellos...
+680 y pediré que usted conquiste el mundo humano, Señor Dark...
+681 ¡Eso es lo que vine a decirle!
+682 La Estrella de los Deseos... Qué divertido...
+683 Muy bien, Akumi... Haz lo que quieras...
+684 ¡Sí! ¡Gracias, mi señor!
+685 ¿Ya le informaste a "él"?
+686 ¡Sí, todo está listo!
+687 "Él" es una sombra... Y una sombra es maldad pura...
+688 ¡Aaay♥ Señor Dark, qué genial es usted♥!
+689 ¡Mi corazón se vuelve loco!
+690 ¿Qué pasa? Ve, date prisa...
+691 ¡Sí! ¡Le ruego que me perdone! ¡Ya voy!
+692 Hmph... Tal vez "él" solo no sea suficiente...
+693 Quizá deba prepararle un juguete nuevo a Akumi también...
+694 ¡Feliz, feliz, mucha alegría! Que se haga realidad♪
+695 ¡Feliz, feliz, mucha alegría! Por favor♪
+696 Que mis sentimientos lleguen...|...¡eso! Mir...
+697 ¡Azumi! ¡¿Qué le estás haciendo a Setsu?!
+698 Oye... ¿No que te ibas a llevar bien con ella...?
+699 Ah, eres tú, Kaede. ¡Íbamos en la mejor parte, así que no molestes!
+700 ¡¿Cuál mejor parte?! ¡Seguro que nada más lo estabas acosando!
+701 ¡No lo digas así!
+702 ¡Setsu también lo está disfrutando! ¿Verdad, Setsu?
+703 ¿Eh...? No... La verdad, no...
+704 ¡Ya ves! ¡A Setsu no le gusta!
+705 ¡E-eso no es cierto! ¡Es que es un poco tímido!
+706 Y además, ¡¿qué haces en un lugar como este con Setsu?!
+707 ¡Hmph! ¡Setsu y yo vamos a buscar la Estrella de los Deseos los dos solitos!
+708 Setsu, ¡¿es cierto?!
+709 No... Me lo acaba de pedir...
+710 Todavía no lo decido, pero...
+711 ¡P-pero vamos a buscarla juntos!
+712 ¡N-no! ¡No te lo permito!
+713 ¡Setsu va a buscar la Estrella de los Deseos conmigo!
+714 ¿Eh?
+715 ¿Q-qué dijiste?
+716 ¡Setsu va conmigo!
+717 ¡No, conmigo!
+718 No, yo...
+719 ¡Vamos a decidirlo!
+720 ¡Hecho!
+721 E-este...
+722 Setsu... Tú también la tienes difícil, ¿eh...?
+723 ¡¿Qué tal?! ¡Gané!
+724 ¡Entonces Setsu viene conmigo!
+725 ¡Grrr! ¡Qué coraje!
+726 ¡Me las vas a pagar, Kaede Minami!
+727 ¡Anda, vámonos, Setsu!
+728 ¡Qué bueno que Setsu está de nuestro lado!
+729 ¡Esto va a ser muy divertido!
+730 No... Lo siento, pero no puedo ir.
+731 ¿Eh? ¿Por qué no?
+732 Hay algo que quiero investigar sobre la Estrella de los Deseos.
+733 Por eso no puedo ir contigo ahora.
+734 Ah...
+735 No te pongas triste.
+736 Cuando termine, iré a ayudarte.
+737 ¡¿De verdad?!
+738 Sí. Mientras tanto, usa esto y piensa que soy yo.
+739 ¡Gracias, Setsu! ¡Lo cuidaré mucho!
+740 Sí. Bueno, regreso a la biblioteca.
+741 ¡Nos vemos, Setsu!
+742 Entonces, ¿ahora qué hacemos...?
+743 ¿Adónde podemos ir para encontrar la Estrella de los Deseos...?
+744 No tenemos ni idea, ¿verdad?
+745 Mmm...
+746 ¡Ah, ya sé!
+747 ¿Se te ocurrió algo?
+748 La profecía decía: "Cuando la Estrella de los Deseos caiga en el mundo muglox, se hará realidad."
+749 "Con blancas alas brillantes, descenderá sobre un campo dorado..."
+750 ¿Verdad?
+751 Estoy bastante segura de que era así.
+752 O sea que la Estrella de los Deseos...
+753 ¡debe tener alas blancas y aparecerá en un lugar dorado!
+754 ¡Y el único lugar dorado por aquí es la Pradera Dorada!
+755 ¡Ya entendí! ¡Mirmo, qué listo eres!
+756 ¡Ese es mi Mirmo!
+757 ¡Jajaja! ¡Ya, que me da pena!
+758 ¡Bueno, vamos ahora mismo a la Pradera Dorada!
+759 ¡Sí, vamos!
+760 ¡Setsu!
+761 Ah, Kaede. ¿Qué pasa?
+762 Es que quisimos investigar un poco más sobre la Estrella de los Deseos...
+763 Ya veo. Llegan en buen momento.
+764 Acabo de descubrir algo sobre la Estrella de los Deseos.
+765 ¿Qué, qué? ¡Dime!
+766 Bueno, si me ganas en los Orbes Mágicos, te lo digo.
+767 ¡¿Quééé?! ¡¿Yo, jugar contra ti, Setsu?!
+768 No tienes que ser tú, Kaede.
+769 Pero un duelo contigo, Setsu...
+770 Quiero practicar con los Orbes Mágicos. ¿Sí?
+771 ¡En ese caso, yo me encargo!
+772 ¡Mirmo!
+773 Bien, empecemos.
+774 ¡No voy a tener piedad!
+775 Mirmo... Setsu...
+776 ¡Mirmo! ¡Tú puedes!
+777 ¡Aaay! ¡¿A quién le echo porras?!
+778 ¡Muy bien, adelante!
+779 Mmm, no fue suficiente, ¿eh...?
+780 Y eso que me sentía muy seguro...
+781 ¡Para nada, eres muy fuerte, Setsu!
+782 ¿Mm? ¿Qué te pasa, Kaede? Estás en las nubes...
+783 ¡Oye! ¡Kaede!
+784 ¡¿Eh?!
+785 ¿Q... qué?
+786 ¿Por qué andas en las nubes?
+787 Es que pensaba en lo guapo que se ve Setsu, hasta cuando pierde...
+788 Ah, es cierto, Setsu.
+789 ¿Mm?
+790 ¿Qué fue lo que descubriste sobre la Estrella de los Deseos?
+791 Ah, sí, eso...
+792 Parece que la Estrella de los Deseos llega a un lugar alto.
+793 ¿Un lugar alto...? ¿Dónde?
+794 Todavía no he averiguado exactamente dónde.
+795 En cuanto lo sepa, te aviso.
+796 Por ahora, ¿por qué no revisan los lugares altos de por aquí?
+797 ¡Buena idea! ¡Gracias, Setsu!
+798 Un lugar alto por aquí... ¿Será el Monte Parfait Mixto...?
+799 ¡Sí! ¡Entonces vamos al Monte Parfait Mixto!
+800 ¡Hasta luego, Setsu!
+801 Kaede... espera un momento.
+802 ¡¿Eh?!
+803 ¡¿Q-qué pasa, Setsu...?!
+804 Llévate esto.
+805 Setsu... ¿D-de verdad?
+806 Sí. Cuando termine de investigar, iré a ayudarte. Usa eso mientras tanto.
+807 ¡Sí! ¡Gracias, Setsu!
+808 Ten cuidado.
+809 ¡Sí! ¡Nos vemos!
+810 Sí, nos vemos.
+811 ¡Oye! ¡Es Gavin!
+812 ¿Qué haces aquí? ¿Esperas la Estrella de los Deseos?
+813 Ay, ay, ay... Lo sabía...
+814 Mirmo pensó lo mismo que yo... Qué mala suerte tengo...
+815 ¿Mm? ¿Lo mismo?
+816 ¿Tú también buscas la Estrella de los Deseos, Gavin?
+817 "Descenderá sobre un campo dorado..."
+818 Me esforcé tanto en descubrir que era la Pradera Dorada...
+819 Y alguien más también lo descubrió, así que mi deseo no se va a cumplir...
+820 Y eso no es todo. ¡Ahora me va a pasar algo terrible...!
+821 Primero me voy a tropezar y me voy a lastimar feo...
+822 Luego, mientras no pueda moverme, se va a incendiar mi casa...
+823 Y cuando crea que ya me salvé, caerá un meteorito y habrá un terremoto...
+824 ¡Aaaaay...!
+825 ...¿Hasta dónde va a llegar...?
+826 Bueno, el caso es que tú también esperas la Estrella de los Deseos, ¡¿verdad, Gavin?!

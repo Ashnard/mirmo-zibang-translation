@@ -1,0 +1,55 @@
+# Text drawn into background layers.
+# <loading tables> <tilemap> <char base> <style> <column>,<row>,<width>,<height> <text>
+# Lines with the style "use" only declare a tilemap that shares the tiles.
+
+# Menu ribbons
+2cfb6c,2cfc4c 3fba78 0 ribbon 3,0,24,2 Opciones
+2cfc4c 3fba78 0 keybar 0,17,30,3 Cancelar/Listo
+2cfd4c 3fed58 0 ribbon 3,0,24,2 Elige tus Datos
+2cfd4c 3ff258 0 ribbon 3,0,24,2 ¿Cuál Borrar?
+2cfd4c 3ff758 0 ribbon 3,0,24,2 ¿Borrar de Verdad?
+2cfb6c,2cfc4c 4da118 0 ribbon 3,0,24,2 Elige el Juego
+2cfb6c,2cfc4c 4da618 0 ribbon 3,0,24,2 Elige el Modo
+2cfb6c,2cfc4c 4dab18 0 ribbon 3,0,24,2 Modo Historia
+2cfb6c,2cfc4c 4db018 0 ribbon 3,0,24,2 Modo Tutorial
+2cfb6c,2cfc4c 4db518 0 ribbon 3,0,24,2 Modo Batalla
+2cfb6c,2cfc4c 4ddb18 0 ribbon 3,0,24,2 Récords
+2d04cc 418578 0 ribbon 3,0,24,2 Mejor Cadena
+2cfb6c,2cfc4c 3fb278 0 use
+
+# Save, continue and link ribbons
+2cfe7c 3ffc58 0 ribbon 3,0,24,2 ¿Continuar?
+2cfe7c 400958 0 ribbon 3,0,24,2 ¿Guardar?
+2cff7c 400e58 0 ribbon 3,0,24,2 Batalla por Cable
+2cff7c 401658 0 ribbon 3,0,24,2 ¿Seguir Jugando?
+2cff7c,2d07bc 401e58 0 ribbon 3,0,24,2 Canje de Objetos
+2cff7c 402658 0 ribbon 3,0,24,2 Error de Conexión
+2cfe7c,2cff7c,2d07bc 400158 0 use
+
+# Museum
+2d01bc 415038 0 museum 3,0,24,2 Museo
+2d056c 418a78 0 museum 3,0,24,2 Objetos
+2d056c 418f78 0 museum 3,0,24,2 Galería de Objetos
+2d056c 419478 0 museum 3,0,24,2 Canje de Objetos
+2d01bc 4dba18 0 museum 3,0,24,2 Sala de Música
+2d01bc 4dc718 0 museum 0,0,18,2 Sala de Imágenes
+2d01bc 4dcc18 0 museum 3,0,24,2 Canje de Objetos
+2d01bc,2d056c 414838 0 use
+2d01bc 4dbf18 0 use
+
+# Battle setup and results
+2cf91c 3f5e78 0 ribbon2 3,0,24,2 Elige Personaje
+2cf91c 4dd118 0 ribbon2 3,0,24,2 Elige Personaje
+2cf91c 4d9c18 0 ribbon2 3,0,24,2 Elige Objetos
+2cf91c 4dd618 0 ribbon2 0,0,30,2 Reglas del Duelo
+2d026c 417b78 0 ribbon 3,0,24,2 <82>Ronda
+2d039c 418078 0 ribbon 3,0,24,2 <82>Ronda
+2d06dc 419b58 0 museum 3,0,24,2 Combos de Objetos
+2d087c 41a058 0 ribbon2 3,0,24,2 Resultados
+2d087c 41a058 0 score 12,6,10,2 Puntos
+2d087c 41a058 0 score 14,8,13,2 >pts
+2cf91c,2d06dc,2d087c 3f5678 0 use
+2d026c,2d039c 417378 0 use
+
+# Battle screen: "next orbs" and "attack orbs"
+2cf16c 3bffd8 0 panel 12,0,6,9 SIGUE/ATAQUE

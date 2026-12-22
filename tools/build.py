@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build the English version of Mirmo Zibang! Magic Orb Battle (GBA).
+"""Build the English or Spanish version of the Mirmo Zibang! battle game (GBA).
 
-    python tools/build.py path/to/original.gba [-o build]
+    python tools/build.py path/to/original.gba [-l en|es] [-o build]
 
 Writes the patched ROM and a BPS patch to the output directory.
 """
@@ -18,7 +18,10 @@ import text
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHA1 = 'dc226a1156744edc55e7f261b250b933056471da'
 FREE = 0x79a800     # start of the unused space at the end of the cartridge
-NAME = 'mirmo-zibang-magic-orb-battle-en'
+NAMES = {
+    'en': 'mirmo-zibang-magic-orb-battle-en',
+    'es': 'mirmo-zibang-batalla-de-orbes-es',      # Latin American Spanish
+}
 
 
 class Rom:
@@ -48,6 +51,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('rom')
     ap.add_argument('-o', '--out', default=os.path.join(ROOT, 'build'))
+    ap.add_argument('-l', '--lang', choices=sorted(NAMES), default='en')
     ap.add_argument('--no-graphics', action='store_true')
     a = ap.parse_args()
     original = open(a.rom, 'rb').read()
@@ -55,21 +59,24 @@ def main():
         sys.exit('This is not the original Japanese ROM (expected SHA-1 %s).' % SHA1)
 
     rom = Rom(original)
-    font = text.Font(os.path.join(ROOT, 'script', 'font.txt'))
+    # letters that only one language needs are in a font file of their own
+    fonts = [os.path.join(ROOT, 'script', n) for n in ('font.txt', 'font_%s.txt' % a.lang)]
+    font = text.Font([p for p in fonts if os.path.exists(p)])
     text.install_renderer(rom, font)
-    script = text.load_script(sorted(glob.glob(os.path.join(ROOT, 'script', 'en', '*.txt'))))
+    script = text.load_script(sorted(glob.glob(os.path.join(ROOT, 'script', a.lang, '*.txt'))))
     pointers = text.load_pointers(os.path.join(ROOT, 'script', 'pointers.txt'))
     errors = text.insert(rom, font, script, pointers)
     if errors:
         sys.exit('\n'.join(errors) + '\n%d layout errors' % len(errors))
     if not a.no_graphics:
         import graphics
-        graphics.insert(rom, font)
+        graphics.insert(rom, font, a.lang)
 
+    name = os.path.join(a.out, NAMES[a.lang])
     os.makedirs(a.out, exist_ok=True)
-    with open(os.path.join(a.out, NAME + '.gba'), 'wb') as f:
+    with open(name + '.gba', 'wb') as f:
         f.write(rom.data)
-    with open(os.path.join(a.out, NAME + '.bps'), 'wb') as f:
+    with open(name + '.bps', 'wb') as f:
         f.write(bps.create(original, bytes(rom.data)))
     print('%d messages, %d KB of free space left' % (len(script), (len(rom.data) - rom.free) >> 10))
 

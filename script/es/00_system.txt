@@ -1,0 +1,388 @@
+0 Esperando al otro jugador.|Espera un momento...
+1 Presiona el Botón A.
+2 Falló la conexión.
+3 ¿Está bien así?||@12Sí@120No
+4 El intercambio ha terminado.
+5 No tienes objetos.
+6  Maracas|   Rojo: Tipo ataque|   Nivel 1
+7  Pandereta|   Rojo: Tipo ataque|   Nivel 1
+8  Shamisen|   Rojo: Tipo ataque|   Nivel 1
+9  Sitar|   Rojo: Tipo ataque|   Nivel 1
+10  Guitarra Eléctrica|   Rojo: Tipo ataque|   Nivel 1
+11  Cuerno|   Rojo: Tipo ataque|   Nivel 1
+12  Flauta|   Rojo: Tipo ataque|   Nivel 1
+13  Tamborcito|   Azul: Tipo cambio|   Nivel 1
+14  Armónica|   Azul: Tipo cambio|   Nivel 1
+15  Acordeón|   Azul: Tipo cambio|   Nivel 1
+16  Piano|   Azul: Tipo cambio|   Nivel 1
+17  Castañuelas|   Azul: Tipo cambio|   Nivel 1
+18  Silbato|   Azul: Tipo cambio|   Nivel 1
+19  Violonchelo|   Azul: Tipo cambio|   Nivel 1
+20  Triángulo|   Amarillo: Tipo velocidad|   Nivel 1
+21  Metalófono|   Amarillo: Tipo velocidad|   Nivel 1
+22  Xilófono|   Amarillo: Tipo velocidad|   Nivel 1
+23  Platillos|   Amarillo: Tipo velocidad|   Nivel 1
+24  Cascabel|   Amarillo: Tipo velocidad|   Nivel 1
+25  Campana|   Amarillo: Tipo velocidad|   Nivel 1
+26  Violín|   Amarillo: Tipo velocidad|   Nivel 1
+27  Tambor Tsuzumi|   Rojo: Tipo ataque|   Nivel 2
+28  Micrófono|   Rojo: Tipo ataque|   Nivel 2
+29  Tambor de Mano|   Azul: Tipo cambio|   Nivel 2
+30  Shakuhachi|   Azul: Tipo cambio|   Nivel 2
+31  Arpa|   Amarillo: Tipo velocidad|   Nivel 2
+32  Saxofón|   Amarillo: Tipo velocidad|   Nivel 2
+33  Maracas Doradas|   Rojo: Tipo ataque|   Nivel 2
+34  Bombo|   Azul: Tipo cambio|   Nivel 2
+35  Diapasón|   Amarillo: Tipo velocidad|   Nivel 2
+36  No has elegido|   ningún objeto.
+37 Le envía 4 Orbes de Ataque|a tu rival.
+38 Le envía 8 Orbes de Ataque|a tu rival.
+39 Los orbes que le caen a tu|rival se vuelven negros.|(Dura 3 turnos)
+40 Los orbes que le caen a tu|rival se vuelven negros.|(Dura 4 turnos)
+41 Los orbes de tu rival caen|un poco más rápido.|(Dura 3 turnos)
+42 Los orbes de tu rival caen|un poco más rápido.|(Dura 5 turnos)
+43 Vuelve Chicos los Orbes|Grandes de tu rival.|(40% de los orbes)
+44 Vuelve Chicos los Orbes|Grandes de tu rival.|(50% de los orbes)
+45 Vuelve Chicos los Orbes|Grandes de tu rival.|(60% de los orbes)
+46 A tu rival solo le caen|Orbes Malos.|(Dura 3 turnos)
+47 A tu rival solo le caen|Orbes Malos.|(Dura 4 turnos)
+48 A tu rival solo le caen|Orbes Malos.|(Dura 5 turnos)
+49 Tus propios orbes caen|más lento.|(Dura 3 turnos)
+50 Tus propios orbes caen|más lento.|(Dura 4 turnos)
+51 Tus propios orbes caen|más lento.|(Dura 5 turnos)
+52 Le envía 12 Orbes de Ataque|a tu rival.
+53 Le envía 18 Orbes de Ataque|a tu rival.
+54 Pone de cabeza el campo|de tu rival.|(Dura 3 turnos)
+55 Pone de cabeza el campo|de tu rival.|(Dura 4 turnos)
+56 Pone de cabeza el campo|de tu rival.|(Dura 5 turnos)
+57 Los orbes de tu rival caen|un poco más rápido.|(Dura 6 turnos)
+58 Los orbes de tu rival caen|un poco más rápido.|(Dura 7 turnos)
+59 Los orbes de tu rival caen|un poco más rápido.|(Dura 8 turnos)
+60 Intercambia tus propios|Orbes Grandes y Chicos.
+61 Intercambia los Orbes Grandes|y Chicos de tu rival.
+62 Pone del mismo color todos|tus Orbes Chicos.
+63 Te envía 20 Orbes de Ataque|a ti mismo.
+64 Vuelve Chicos los Orbes|Grandes de tu rival.|(70% de los orbes)
+65 Vuelve Chicos los Orbes|Grandes de tu rival.|(80% de los orbes)
+66 Vuelve Chicos los Orbes|Grandes de tu rival.|(90% de los orbes)
+67 Vuelve Chicos los Orbes|Grandes de tu rival.|(100% de los orbes)
+68 A tu rival solo le caen|Orbes Chicos.|(Dura 5 turnos)
+69 Reduce a 0 los Orbes de Ataque|de tu rival.
+70 A ambos jugadores solo les|caen Orbes Chicos.|(Dura 5 turnos)
+71 Elimina todos los orbes|de tu propio campo.
+72 Vuelve Grandes tus propios|Orbes Chicos.|(40% de los orbes)
+73 Vuelve Grandes tus propios|Orbes Chicos.|(60% de los orbes)
+74 Vuelve Grandes tus propios|Orbes Chicos.|(80% de los orbes)
+75 Vuelve Grandes tus propios|Orbes Chicos.|(100% de los orbes)
+76 Pone de cabeza el campo|de tu rival.|(Dura 6 turnos)
+77 Pone de cabeza el campo|de tu rival.|(Dura 8 turnos)
+78 Pone de cabeza el campo|de tu rival.|(Dura 10 turnos)
+79 A ti solo te caen|Orbes Buenos.|(Dura 3 turnos)
+80 A ambos jugadores solo les|caen Orbes Buenos.|(Dura 3 turnos)
+81 A ti solo te caen|Orbes Grandes.|(Dura 5 turnos)
+82 Elimina una fila de orbes|de tu propio campo.
+83 Tu rival no puede girar|los orbes que le caen.|(Dura 3 turnos)
+84 Tu rival no puede girar|los orbes que le caen.|(Dura 4 turnos)
+85 Tu rival no puede girar|los orbes que le caen.|(Dura 5 turnos)
+86 Tu rival no puede girar|los orbes que le caen.|(Dura 6 turnos)
+87 Le envía 24 Orbes de Ataque|a tu rival.
+88 Le envía 36 Orbes de Ataque|a tu rival.
+89 Vuelve negros los orbes del|campo de tu rival.|(Dura 3 turnos)
+90 Vuelve negros los orbes del|campo de tu rival.|(Dura 4 turnos)
+91 Vuelve negros los orbes del|campo de tu rival.|(Dura 5 turnos)
+92 Vuelve negros los orbes del|campo de tu rival.|(Dura 6 turnos)
+93 Los orbes de tu rival caen|más rápido.|(Dura 6 turnos)
+94 Los orbes de tu rival caen|más rápido.|(Dura 7 turnos)
+95 Los orbes de tu rival caen|más rápido.|(Dura 8 turnos)
+96 Los orbes de tu rival caen|más rápido.|(Dura 9 turnos)
+97 Guardando.|No apagues la consola.
+98 No se pudo guardar.
+99 Se guardó la partida.
+100 Borrando los datos.|No apagues la consola.
+101 Se borraron los datos.
+102 No se pudieron borrar los datos.
+103 Hay orbes de dos tamaños: Grandes y Chicos.
+104 ¡Junta 3 Orbes Grandes del mismo color y desaparecerán!
+105 ¡Uy, así no! ¡En diagonal no desaparecen!
+106 Los Orbes Chicos no desaparecen con solo juntarlos,
+107 así que primero hay que volverlos Orbes Grandes.
+108 ¡Elimina Orbes Grandes junto a un Orbe Chico y se volverá Grande!
+109 O sea que, si eliminas Orbes Grandes arriba, abajo,
+110 a la derecha o a la izquierda de un Orbe Chico,
+111 ¡el Orbe Chico se volverá un Orbe Grande!
+112 Bueno, ahora voy a hacer una cadena
+113 con Orbes Chicos. ¡Fíjate bien!
+114 ¡Ahí va!
+115 ¡Lo logré!
+116 ¡Eso, eso!
+117 ¡Vamos, vamos!
+118 ¡Tú puedes!
+119 ¡Si haces una cadena, puedes atacar a tu rival!
+120 ¡Aaay! ¡Me están devolviendo el ataque!
+121 Cada personaje tiene su propio patrón de ataque.
+122 ¡Ese patrón se puede aprovechar así!
+123 ¡Usar sus Orbes de Ataque para contraatacar
+124 es el camino más corto a la victoria!
+125 ¡Aaay! ¡Aquí vienen más!
+126 ¡Muy bien, ahora te explicaré los orbes especiales!
+127 ¡Primero, el Orbe Comelón!
+128 ¡Saca al Orbe Comelón de su caja junto a los orbes que te estorben
+129 y se comerá todos los orbes de alrededor!
+130 ¡Sigue el Orbe Bueno!
+131 Úsalo cuando ya no puedas con tantos Orbes Chicos
+132 ¡y volverá Grandes todos los orbes de alrededor!
+133 ¡Es súper útil!
+134 El que sigue no me gusta mucho, pero...
+135 también hay uno llamado Orbe Malo.
+136 Si cae justo cuando vas a hacer una cadena...
+137 ¡vuelve Chicos todos los Orbes Grandes de alrededor!
+138 ¡Pero seguro que tú podrás con él!
+139 ¡Ahora siguen los Orbes Mágicos!
+140 Los Orbes Mágicos son orbes que llevan
+141 dentro los objetos que puedes encontrar
+142 en muchas partes de este juego.
+143 ¡Antes del duelo, elige los 3 objetos que vas a usar!
+144 Hay objetos de 3 colores: rojos, amarillos y azules.
+145 Los rojos atacan a tu rival.
+146 Los azules cambian los orbes.
+147 Los amarillos cambian la velocidad de caída.
+148 ¡Ya que elegiste tus objetos, empieza la batalla!
+149 Para usar un Orbe Mágico en el duelo,
+150 elige un objeto con el Botón L
+151 ¡y llámalo con el Botón R!
+152 Después de un ratito, caerá un Orbe Mágico.
+153 Pero con eso todavía no se usa el objeto.
+154 Elimina Orbes Grandes junto al Orbe Mágico
+155 ¡y al desaparecer activará el objeto que lleva dentro!
+156 ¡Mientras el objeto hace efecto, brilla así!
+157 Ese era un objeto rojo,
+158 ¡así que le manda Orbes de Ataque a tu rival!
+159 Puedes llamar otro Orbe Mágico en cuanto coloques uno.
+160 Así que si llamas 2 o 3 y los activas juntos...
+161 ¡Tarááán! ¡El efecto es más fuerte!
+162 ¡Y eso no es todo! ¡Con objetos de distintos colores
+163 pasan toda clase de cosas!
+164 ¡Juega mucho, junta muchos objetos
+165 y prueba todas las combinaciones de colores!
+166 ¡Bueno, eso es todo lo que tenía que explicar!
+167 ¡Anda, ve a jugar! ¡Te estaré esperando!
+168 ¡Hola!
+169 ¡Soy Kaede Minami!
+170 ¡Voy a enseñarte las reglas de los Orbes Mágicos!
+171 ¡Primero, los controles básicos!
+172 Presiona izquierda o derecha en la cruz para moverte a los lados.
+173 El Botón A gira los orbes a la derecha
+174 y el Botón B los gira a la izquierda.
+175 Presiona abajo en la cruz para que los orbes caigan más rápido.
+176 ¡Ahora te explicaré los orbes!
+177 Si juntas 3 o más Orbes Grandes del mismo color...
+178 ¡desaparecen!
+179 Mira esto.
+180 ¿Ves? ¡Desaparecieron!
+181 ¡Bueno, ahora inténtalo tú!
+182 ¡Ahí vienen los orbes azules!
+183 Muévete con la cruz y gira los orbes con A y B.
+184 ¡Eso es! ¡Muy bien!
+185 Los orbes desaparecen en columna, en fila o en forma de L.
+186 Esto es una columna.
+187 Una fila.
+188 Y esto es una forma de L.
+189 En diagonal no desaparecen, ¡así que ten cuidado!
+190 ¿Ves? Así no se puede.
+191 ¡Ya dominas los Orbes Grandes!
+192 ¡Muy bien, ahora siguen los Orbes Chicos!
+193 Los Orbes Chicos no desaparecen, por más que juntes.
+194 Pero si eliminas orbes junto a un Orbe Chico...
+195 ¡se vuelve un Orbe Grande!
+196 Si se vuelve Grande y se juntan 3 o más del mismo color,
+197 ¡se forma una cadena como esta y siguen desapareciendo!
+198 ¡Ahora elimina los otros Orbes Chicos y haz una cadena!
+199 Así puedes eliminarlos todos de una vez. ¿Ya viste dónde?
+200 ¡Donde un Orbe Chico se vuelva Grande y se junten 3 del mismo color!
+201 ¡Eso es! ¡Qué bien lo haces!
+202 ¡Ya dominas los Orbes Chicos!
+203 ¡Ahora vamos a practicar las cadenas!
+204 ¡Elimínalos todos de una vez! ¡Ah, es cierto!
+205 ¡Cuando desaparecen los orbes de abajo, caen los de arriba!
+206 ¡Guau! ¡Has mejorado muchísimo!
+207 Cuando desaparecen los orbes de abajo,
+208 caen los de arriba. Si lo aprovechas bien,
+209 ¡serás mucho más fuerte!
+210 ¿Y qué tal este? ¡Inténtalo sin pistas!
+211 Maracas|Instrumento de Mirmo. Se usa en el juego.|¡Restáuralas y serán más poderosas!
+212 Pandereta|Instrumento de Rirumu. Se usa en el juego.|¡Restáurala y será más poderosa!
+213 Shamisen|Instrumento de la Pandilla Warumo. Se usa en|el juego. Es un instrumento japonés.
+214 Sitar|Instrumento de Akumi. Se usa en el juego.|Es un instrumento de la India.
+215 Guitarra Eléctrica|Instrumento de Anna. Se usa en el juego.|Qué instrumento tan rudo, ¿no?
+216 Cuerno|Instrumento de Vike. Se usa en el juego.|Lo tocaban los pueblos nómadas.
+217 Flauta|La flauta de Saori. Se usa en el juego.|Dicen que es carísima.
+218 Tamborcito|Instrumento de Murumo. Se usa en el juego.|¡Restáuralo y será más poderoso!
+219 Armónica|Instrumento de Gavin. Se usa en el juego.|Es muy fácil de tocar.
+220 Acordeón|Instrumento de Mambo. Se usa en el juego.|Se necesita fuerza para tocarlo.
+221 Piano|Instrumento de Incho. Se usa en el juego.|Es más pequeño de lo que crees.
+222 Castañuelas|Instrumento de Raichi. Se usa en el juego.|Tú también las has tocado, ¿verdad?
+223 Silbato|Instrumento de Taiku. Se usa en el juego.|Se usa en educación física, ¿no?
+224 Violonchelo|Instrumento de Demusu. Se usa en el juego.|Es tan grande que se toca sentado.
+225 Triángulo|Instrumento de Yashichi. Se usa en el juego.|¡Restáuralo y será más poderoso!
+226 Metalófono|Instrumento de Sasuke. Se usa en el juego.|Tiene un sonido muy claro.
+227 Xilófono|Instrumento de Hanzo. Se usa en el juego.|Tiene un sonido muy cálido.
+228 Platillos|Instrumento de Peta. Se usa en el juego.|Si suenan de repente, ¡qué susto!
+229 Cascabel|Instrumento de Papii. Se usa en el juego.|Hay muchas maneras de hacerlo sonar.
+230 Campana|Instrumento del Dr. Denta. Se usa en el juego.|Se tocan muchas puestas en fila.
+231 Violín|Instrumento de Ochoo. Se usa en el juego.|La estrella de la orquesta.
+232 Tambor Tsuzumi|Instrumento de Kinta. Se usa en el juego.|Un objeto raro.
+233 Micrófono|El micrófono de Kaede. Se usa en el juego.|Un objeto raro.
+234 Tambor de Mano|Instrumento del Profesor Enma. Se usa en|el juego. Un objeto raro.
+235 Shakuhachi|Instrumento de Genpa. Se usa en el juego.|Un objeto raro.
+236 Arpa|Instrumento de Saria. Se usa en el juego.|Un objeto raro.
+237 Saxofón|Instrumento de Kororo. Se usa en el juego.|Un objeto raro.
+238 Maracas Doradas|Instrumento de Súper Mirmo. Se usan en|el juego. Un objeto raro.
+239 Bombo|Instrumento de Marumo. Se usa en el juego.|Un objeto raro.
+240 Diapasón|Instrumento de Topuru. Se usa en el juego.|Un objeto raro.
+241 Figura de Fia|Un dios de los muglox.|De la Tribu Gaia. Domina el fuego.
+242 Figura de Aqua|Un dios de los muglox.|De la Tribu Gaia. Domina el agua.
+243 Figura de Win|Un dios de los muglox.|De la Tribu Gaia. Domina el viento.
+244 Figura de Pikumo|Un dios de los muglox.|De la Tribu Gaia. Domina las nubes.
+245 Figura de Donta|Un dios de los muglox.|De la Tribu Gaia. Domina la tierra.
+246 Figura de Enma|Es el profesor de Mirmo en la Escuela|Muglox. Le encantan los chistes malos.
+247 Figura de Moon|Un amigo de Mirmo.|Es callado y serio, pero muy buena gente.
+248 Figura de Incho|Un amigo de Mirmo.|Es el jefe de grupo del salón.
+249 Figura de Papii|Está loquita por Murumo,|pero no se atreve a ser sincera.
+250 Figura de Kinta|Un muglox muy fuerte de la Tribu Gurumi.|Está loco por Rirumu.
+251 Figura de Marumo|El papá de Mirmo.|Es el rey del mundo muglox.
+252 Figura de Saria|La mamá de Mirmo y reina del mundo muglox.|Cuando se enoja, ¡arma una tormenta!
+253 Figura de Kepapa|La mascota de Mirmo.|Te dice qué tan bien te llevas con otros.
+254 Figura de Monga|La mascota de Mirmo.|Le encanta pasear por el cielo.
+255 Figura de Gyaa|Una misteriosa criatura voladora|que surca el cielo del Pueblo de Mirmo.
+256 Figura de Masako|La mascota de Kinta.|Una cabra muy cariñosa.
+257 Figura de Quién Sabe Qué|Una misteriosa criatura|que vive en el Pueblo de Mirmo.
+258 Figura de Mimomo|El encargado de las Ventas por Correo|Muglox. Un objeto raro.
+259 Figura del Ave del Tiempo|Tiene cara chistosa, pero en realidad|es un ave increíble. Un objeto raro.
+260 Estatua de Kaede|Estatua de quien salvó al mundo muglox|hace muchísimo tiempo. Un objeto raro.
+261 ?????
+266 Presiona izquierda o derecha en la cruz para moverte a los lados.
+269 Presiona abajo en la cruz para que los orbes caigan más rápido.
+305 ¡Guau, increíble! ¡Lo haces muy bien!
+306 ¡Para acabar con lo básico, vamos a mezclar Orbes Chicos!
+307 ¡Este también va sin pistas!
+308 ¡Eso es! Si eliminas orbes, los Chicos de al lado se vuelven Grandes,
+309 así que aunque haya Orbes Chicos mezclados, se vuelven Grandes
+310 ¡y puedes seguir la cadena!
+311 ¡Bueno, hasta aquí lo básico!
+312 ¡Elimínalos todos de una vez!
+313 ¡Esta vez te explicaré los orbes especiales!
+314 ¡Primero, el Orbe Comelón!
+315 ¡Uy! ¡Qué desastre! Esto ya no tiene arreglo.
+316 ¡Es el momento perfecto para un Orbe Comelón!
+317 Igual que los Chicos, el Orbe Comelón viene en una caja.
+318 ¡Elimina Orbes Grandes a su lado para que salga!
+319 ¡Entonces se comerá los orbes hacia donde esté mirando!
+320 Al final escupe un Orbe Grande del color del último que se comió.
+321 ¿Ves? ¡Es muy útil cuando estás en apuros!
+322 Pero si no hay nada que comer, el Orbe Comelón desaparece.
+323 ¡Y eso es todo sobre el Orbe Comelón!
+324 ¡Ahora vamos a usar un Orbe Comelón!
+325 ¡Toma! ¡Inténtalo!
+326 ¡Elimina Orbes Grandes junto al Orbe Comelón y saldrá de su caja!
+327 ¡Sí! ¡Eso es!
+328 Si no lo usas con cuidado, el Orbe Comelón puede arruinar
+329 los orbes que apilaste para una cadena. ¡Ojo!
+330 Este... ¡sigue el Orbe Bueno!
+331 ¡El Orbe Bueno toma todos los Orbes Chicos que tenga alrededor
+332 y los vuelve Orbes Grandes!
+333 ¡Funciona hasta en diagonal, así que es muy útil!
+334 ¡Bueno, usa el Orbe Bueno para eliminarlos todos!
+335 ¡Piensa qué pasará cuando haga cadena y lo entenderás!
+336 ¡Guau! ¡Increíble! ¡Lo resolviste!
+337 ¡Eres experto en Orbes Buenos!
+338 ¡Sigue el Orbe Malo!
+339 El Orbe Malo es lo contrario del Orbe Bueno.
+340 ¡El muy malvado vuelve Chicos todos los Orbes Grandes de alrededor!
+341 ¿Ves? ¿Verdad que es malo?
+342 Cuando te caiga un Orbe Malo,
+343 ¡ponlo donde no afecte a los demás orbes!
+344 ¡Bueno, inténtalo!
+345 ¡Afecta 1 espacio a su alrededor, también en diagonal!
+346 ¡Eso es! ¡Si lo dejas ahí, no los alcanza!
+347 ¡Ya dominas los orbes especiales!
+348 ¡Bueno, hasta aquí los orbes especiales!
+349 ¡Adiós!
+350 ¡Holaaa! ¡Esta vez te explicaré los Orbes Mágicos!
+351 Ya sabes qué son los Orbes Mágicos, ¿verdad?
+352 ¡Son orbes que llevan dentro los objetos
+353 que puedes encontrar en muchas partes de este juego!
+358 Los amarillos cambian la velocidad de caída.
+362 ¡El Orbe Mágico sale después de los siguientes orbes!
+365 ¡Este ícono te dice cuál es el efecto!
+368 ¡Bueno, vamos a usar un Orbe Mágico!
+369 ¡Elige un objeto con el Botón L y llámalo con el Botón R!
+370 El Orbe Mágico vendrá con los siguientes orbes.
+371 Elimina Orbes Grandes junto al Orbe Mágico.
+372 ¡Así es! ¡Ahora el objeto hace efecto!
+373 Puedes llamar otro Orbe Mágico en cuanto coloques uno.
+376 Además, si los objetos son de distintos colores,
+377 ¡dicen que pasan toda clase de cosas!
+378 ¡Prueba de todo!
+379 Este... ¡el que sigue es el último problema!
+380 ¡Con lo que ya aprendiste puedes resolverlo, no te preocupes!
+381 ¡Activa 3 Orbes Mágicos de una vez!
+382 ¡Increíííble! ¡Lo resolviste!
+383 A mí no me salió. Jajaja.
+384 ¡Con esto ya dominas el juego!
+387 Y si juegas mucho,
+388 ¡conseguirás no solo objetos, sino muchos extras!
+389 ¿Podrás encontrarlos todos?
+390 ¡Jajaja! ¡Bueno, eso es todo lo que tenía que explicar!
+391 ¡Anda, ve a jugar! ¡Todos te están esperando!
+392 ¡Ay, casi! ¡Inténtalo otra vez!
+393 @60¡Conseguiste la|@60Guitarra Eléctrica!
+394 @60¡Conseguiste el|@60Cuerno!
+395 @60¡Conseguiste la|@60Armónica!
+396 @60¡Conseguiste el|@60Piano!
+397 @60¡Conseguiste el|@60Violonchelo!
+398 @60¡Conseguiste los|@60Platillos!
+399 @60¡Conseguiste la|@60Campana!
+400 @60¡Conseguiste el|@60Tambor de Mano!
+401 @60¡Conseguiste el|@60Shakuhachi!
+402 @60¡Conseguiste las|@60Maracas Doradas!
+403 @60¡Conseguiste la|@60Figura de Moon!
+404 @60¡Conseguiste la|@60Figura de Incho!
+405 @60¡Conseguiste la|@60Figura de Papii!
+406 @60¡Conseguiste la|@60Figura de Marumo!
+407 @60¡Conseguiste la|@60Figura de Saria!
+2823 @60¡Conseguiste las|@60Maracas!
+2824 @60¡Conseguiste la|@60Figura de Kepapa!
+2825 @60¡Conseguiste la|@60Figura de Monga!
+2826 @60¡Conseguiste el|@60Cuerno!
+2827 @60¡Conseguiste el|@60Tamborcito!
+2828 @60¡Conseguiste el|@60Shamisen!
+2829 @60¡Conseguiste el|@60Triángulo!
+2830 @60¡Conseguiste la|@60Figura de Gyaa!
+2831 @60¡Conseguiste el|@60Violín!
+2832 @60¡Conseguiste la|@60Figura de Donta!
+2833 @60¡Conseguiste el|@60Acordeón!
+2834 @60¡Conseguiste las|@60Castañuelas!
+2835 @60¡Conseguiste el|@60Sitar!
+2836 @60¡Conseguiste la|@60Figura de Kinta!
+2837 @60¡Conseguiste el|@60Xilófono!
+2838 @60¡Conseguiste el|@60Metalófono!
+2839 @60¡Conseguiste la|@60Figura de Fia!
+2840 @60¡Conseguiste el|@60Silbato!
+2841 @60¡Conseguiste la|@60Flauta!
+2842 @60¡Conseguiste la|@60Pandereta!
+2843 @60¡Conseguiste el|@60Cascabel!
+2844 @60¡Conseguiste el|@60Tambor Tsuzumi!
+2845 @60¡Conseguiste la|@60Figura de Pikumo!
+2846 @60¡Conseguiste el|@60Micrófono!
+2847 @60¡Conseguiste el|@60Saxofón!
+2848 @60¡Conseguiste el|@60Bombo!
+2849 @60¡Conseguiste el|@60Diapasón!
+2850 @60¡Conseguiste la|@60Figura de Aqua!
+2851 @60¡Conseguiste la|@60Figura de Win!
+2852 @60¡Conseguiste la|@60Figura de Masako!
+2853 @60¡Conseguiste la|@60Figura de Mimomo!
+2854 @60¡Conseguiste el|@60Arpa!
+2855 @60¡Conseguiste la|@60Figura de|@60Quién Sabe Qué!
+2856 @60¡Conseguiste la|@60Figura de Enma!
+2857 @60¡Conseguiste la|@60Figura del Ave|@60del Tiempo!
+2858 @60¡Conseguiste la|@60Estatua de Kaede!

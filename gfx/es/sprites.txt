@@ -1,0 +1,11 @@
+# Metasprites whose objects had to be rearranged for the Spanish lettering.
+# [<loading table>:]<metasprite table>:<index> <tile>,<x>,<y> ...
+# <tile>=<other> gives the object a copy of its tiles in another place.
+2ef104:97 2b8,48,16 260,0,0 268,32,0 240,48,16 248,80,16 24c,96,16
+2ef104:98 2b8,48,16 260,0,0 268,32,0 240,48,16 248,80,16 24c,96,16
+2ef704:6 e8,-16,0 11c,-8,0 124,24,0 130,56,0 f4,64,0 fc,96,0 e8,104,0
+2ef704:7 e8,-16,0 11c,-8,0 124,24,0 130,56,0 f4,64,0 fc,96,0 e8,104,0
+2ef104:87 260,0,0 268,32,0 90,64,0 98,96,0
+2ef104:88 260,0,0 268,32,0 90,64,0 98,96,0
+2cfb6c:2ef104:34 168,8,0 16c,24,0 186=2a8,0,0 188=2aa,32,0
+2cfb6c:2ef104:35 168,8,0 16c,24,0 186=2a8,0,0 188=2aa,32,0

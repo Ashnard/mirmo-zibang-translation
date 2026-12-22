@@ -1,0 +1,28 @@
+# The game logo, in title screen pixels. It is drawn at four times the size and
+# scaled down, once for the title picture and once for the opening animation.
+#
+# erase <x,y> ...      outline of the Japanese logo in the title picture
+# plate <x,y> ...      extra area for the pink plate behind the big letters
+# band <radius> <x,y> ...     ribbon behind the subtitle
+# tag <radius> <x,y> ...      white plaque behind the small words
+# opening <scale>    size in the opening animation; larger needs too many tiles
+# orb <x> <y> <radius> <colour>
+# word <style> <text> <x> <baseline> <width scale> <height> <brush> <gap> <bounce,...> <tilt,...> <colours>
+#     Width scale and height are the size of a 100 unit letter in pixels.
+#     "ĝ" is a small g with a deeper hook.
+#     Colours: top/middle/bottom/edge, one set for all letters or one per letter.
+opening 1.15
+erase 160,5 174,1 185,0 195,3 223,3 226,14 232,14 238,19 236,40 233,53 220,57 226,60 225,69 216,72 208,74 201,78 176,81 172,85 157,85 155,82 113,82 107,75 106,68 110,55 104,50 100,45 102,37 104,33 103,22 107,15 117,15 122,19 130,24 139,24 141,18 160,17
+plate 112,30 210,24 224,30 230,42 224,70 114,70 109,62
+band 7 113,75.5 140,77 170,77 200,76 227,74.5
+orb 106.5 43.5 6 F84038
+orb 222.5 28.5 6.5 28A8F8
+word big Mirmo 112 34.5 20,20,20,26,24 21 3.5 2.6 0,0,0,0,0 -3,0,0,0,0 A8F8F8/28C8F8/2070D8/184890
+word big Zibanĝ! 115 62.5 22,20,23,23,23,23,20 17 3.3 2.1 0,0,0,0,0,-3.5,0 0,0,0,0,0,0,8 F8F860/80E040/18A050/106038
+tag 5.8 157,8.4 194,7.2 227,8.8
+word sub Batalla 110.5 80.5 9 11 0.95 2.0 0 0 F8F8C0/F8F040/F8C830 F8F0A0/F8D830/F8B028 F8E890/F8C030/F89828 F8E080/F8B030/F88828 F8D878/F8A030/F87828 F8D0B0/F89060/F86030 F8C8C0/F88078/F85048
+word sub de 165.5 80.5 9 11 0.95 2.0 0 0 F8C8D8/F88098/F85068 F8D8F0/F8A0D8/E868B8
+word sub Orbes 187.5 80.5 9 11 0.95 2.0 0 0 F0D8F8/D8A8F0/B880E0 E0F0F8/A0D8F8/58B8F8 E0F8F8/90F0F8/38D8F0 E0F8E8/90F0C0/48D090 F0F8C0/C8F060/80D840
+word tag Hada 154.5 11.3 7.2 8 0.65 1.4 0 0 F8A020/F87820/E85020
+word tag del 182.5 11.3 7.2 8 0.65 1.4 0 0 F8A020/F87820/E85020
+word tag Amor 200 11.3 7.2 8 0.65 1.4 0 0 F8A020/F87820/E85020

@@ -1,7 +1,7 @@
 """Dialogue: font, line breaking, encoding and the proportional text renderer.
 
 The original engine draws every line as a row of fixed-pitch 16x16 sprites, one
-per character.  English lines use a new format instead: the text is packed into
+per character.  Translated lines use a new format instead: the text is packed into
 as few 16x16 cells as possible, and the renderer draws several proportional
 glyphs into each cell.  Old-format lines still go through the original code.
 
@@ -159,8 +159,12 @@ done:
 
 
 class Font:
-    def __init__(self, path):
+    def __init__(self, paths):
         self.codes, self.glyphs, self.widths = {}, [], []
+        for path in paths:
+            self.load(path)
+
+    def load(self, path):
         block, rows, top = None, [], 0
         for line in open(path, encoding='utf-8'):
             line = line.rstrip('\n')
@@ -232,20 +236,24 @@ class Font:
 
 
 def wrap(font, text, widths):
-    """Break a translation into display lines (greedy)."""
+    """Break a translation into display lines (greedy).
+
+    Thoughts are in parentheses; their further lines are indented.
+    """
     lines = []
     for para in text.split('|'):
         if not para.strip():
             lines.append('')
             continue
         indent = re.match(r' *', para)[0]
+        hang = '  ' if para[len(indent)] == '(' else ''
         cur = ''
         for word in para[len(indent):].split(' '):
             limit = widths[min(len(lines), len(widths) - 1)]
             trial = cur + ' ' + word if cur else indent + word
             if cur and font.width(re.sub(r'@\d+', '', trial)) > limit:
                 lines.append(cur)
-                cur = word
+                cur = hang + word
             else:
                 cur = trial
         lines.append(cur)

@@ -1,0 +1,520 @@
+2303 ¡Significa exactamente lo que dije! ¡Para empezar, es tu culpa por dejarte secuestrar!
+2304 ¡Ah, ahí están! ¡Mirmo!
+2305 ¡Por suerte pude frenarnos a medio camino con mi abanico,
+2306 porque si no lo hubiera logrado, nos habríamos muerto!
+2307 O-oigan...
+2308 ¡Eso pasó porque estás muy pesada!
+2309 A una dama nunca se le dice pesada...
+2310 Y me dijiste pesada A MÍ...
+2311 ¡Ay, no...! ¡E-esto se va a poner feo!
+2312 ¡Cómo pudiste!
+2313 ¡¿Quién eres tú?! Nunca te había visto.
+2314 A este no lo habíamos visto por aquí, ¿verdad?
+2315 Ah, tú, el de ahí. Es peligroso estar aquí, así que vete a casa, por favor.
+2316 ¿De qué hablan? Si yo soy...
+2317 (Ah, claro... No me reconocen porque me transformé...)
+2318 (Me haré el tonto para salir de esta...)
+2319 ¡E-ejem!
+2320 ¡Y-yo tampoco los había visto nunca! ¿Quiénes son ustedes?
+2321 ¡¿Qué?! ¡¿No conoces a la Pandilla Warumo?!
+2322 ¡Entonces te lo diremos! ¡Vamos, todos!
+2323 Donde haya oscuridad en este mundo...
+2324 Donde haya miedo y maldad...
+2325 Aparecemos con el viento...
+2326 Desaparecemos con el viento...
+2327 Somos cinco sombras negras...
+2328 ¡Ichiro!
+2329 ¡Jiro!
+2330 ¡Saburo!
+2331 ¡Shiro!
+2332 ¡Goro!
+2333 ¡La sociedad secreta del mal!
+2334 ¡La Pandilla Warumo!
+2335 ¡¿Quééé?! ¡¿Ustedes son la famosa Pandilla Warumo?!
+2336 ¡Ñaaa, ja, ja, ja! ¡¿TAN famosos somos?!
+2337 ¡Jajaja! ¡Claro que lo somos!
+2338 ¡Sí, por supuesto! ¡Todos aman a la Pandilla Warumo!
+2339 ¡Ooooh! ¡¿De verdad?!
+2340 ¡Qué feliz me hace...!
+2341 ¡Un momento! ¡¿De qué nos sirve que todos nos amen?!
+2342 ¿Mm? ¿Qué pasa, Goro?
+2343 Somos villanos, ¿no deberían odiarnos?
+2344 A-ahora que lo dices... es cierto...
+2345 ¡¿Eh?! ¡¿A los villanos los tienen que odiar?!
+2346 Eso no me gusta...
+2347 ¡No quiero que me odien!
+2348 Pero... ¿no se supone que a los villanos los odian?
+2349 ¡¿N-no puede haber villanos a los que todos amen?!
+2350 ¡Oh! ¡Sí! ¡Sí!
+2351 ¿Tú qué opinas?
+2352 ¿Eh...? ¿S-supongo que está bien...?
+2353 ¡Muy bien, decidido! ¡Seremos los villanos a los que todos aman!
+2354 ¡Viva! ¡Viva!
+2355 Por cierto, ¿qué hace aquí la Pandilla Warumo a la que todos aman?
+2356 ¡Ah, es cierto!
+2357 Es un secreto, pero como eres fan de la Pandilla Warumo, ¡haremos una excepción!
+2358 (¿F... fan...? Bueno, qué más da...)
+2359 V-viva, qué feliz soy...
+2360 Lo que pasa es que...
+2361 ¡Oímos que va a venir un idiota llamado Mirmo y lo estamos emboscando...!
+2362 A-ah... ¿Y p-por qué emboscan a ese idiota de Mirmo?
+2363 Sí... ¡Me alegra que lo preguntes...!
+2364 Hemos librado incontables batallas contra ese idiota de Mirmo...
+2365 ¡pero siempre usa trucos sucios para vencernos...!
+2366 ¡Q-qué horror!
+2367 Era un tramposo de lo peor... Ese idiota de Mirmo...
+2368 ¡Sí, es como un demonio, ese idiota de Mirmo!
+2369 A-ah, ¿sí...? ¿Y l-luego...?
+2370 Seguimos perdiendo por los trucos sucios de Mirmo...
+2371 hasta que al final hasta nuestro jefe perdió la fe en nosotros...
+2372 Tenemos nuestras razones, así que no podemos decirte su nombre.
+2373 ¡Da muchísimo miedo...!
+2374 Tenemos que vencer a ese idiota de Mirmo lo antes posible...
+2375 ¡y recuperar la confianza de nuestro jefe!
+2376 Aaah, ya veo...
+2377 Por eso, será mejor que te vayas pronto de aquí.
+2378 Sí, la magia de ese idiota de Mirmo es muy peligrosa.
+2379 ¡Ya no aguanto más! ¡Ustedes!
+2380 ¡¿Q-qué pasa?!
+2381 ¡Diciéndome idiota una y otra vez...!
+2382 ¿Q-qué dices? ¡Si solo nos burlamos de Mirmo...!
+2383 Qué bueno que me veo distinto con mi nuevo poder...
+2384 E-empiezo a tener un mal presentimiento...
+2385 ¡Y-yo también...!
+2386 ¡Y yo...!
+2387 Ya me quedó muy, muy claro...
+2388 ¡lo que piensan de mí...!
+2389 ¿No les suena esa voz?
+2390 S-sí... ¡Se parece a la de alguien...!
+2391 ¡Igualita a la de Mirmo...!
+2392 ¡Eso es!
+2393 ¡Tin, tin, tin! ¡Correcto!
+2394 ¡A-aaaaah...!
+2395 ¡¿A quién le dicen idiota?! ¡No se los perdonaré!
+2396 ¡P-pensar que era Mirmo...!
+2397 ¡Y se volvió una locura de fuerte...!
+2398 ¡Pero disfrazarse es un truco sucio...!
+2399 ¡No es un disfraz! ¡Me transformé!
+2400 ¡Además, ustedes se confundieron solitos!
+2401 Agh... ¡Buen punto...!
+2402 ¡Ah, sí...! ¿Ustedes vieron a Akumi?
+2403 Akumi pasó por aquí hace un ratito.
+2404 ¿Pasó de largo? Qué raro...
+2405 Estaba seguro de que iría corriendo con ese tal Dark...
+2406 Bueno. Es más fácil si ella no está.
+2407 Mirmo, no me digas que...
+2408 ¡¿vas a pelear contra el Señor Dark...?!
+2409 Sí, así es. Voy a salvar a Rirumu.
+2410 ¡Aaaaay!
+2411 ¡Qué miedooo!
+2412 ¡Va a pasar algo terrible!
+2413 ¡Imposible! ¡Imposible!
+2414 ¡Tenemos miedo, así que ya nos vamos!
+2415 ¡Adióóós!
+2416 Ay... Qué pérdida de tiempo...
+2417 ¡Ya voy...! ¡Rirumu!
+2418 ¡¿Qué te pareció?!
+2419 ¡Grrr...! ¡Esto... no puede ser...!
+2420 ¡A-aún no... he terminado...!
+2421 ¡No te rindes nunca!
+2422 ¡¿Mirmo?!
+2423 ¡¿Rirumu?! ¡¿Estás bien?!
+2424 ¿Grrr...? ¡Se rompió la barrera...!
+2425 Mirmo... ¡Viniste a salvarme...!
+2426 ¡Sí, pero esto aún no termina! ¡Ten cuidado!
+2427 ¡S-sí!
+2428 Me sorprendes... Tu poder se acerca al mío...
+2429 ¡Ríndete! ¡No tienes ninguna oportunidad!
+2430 ¿Qué es tan gracioso?
+2431 No te confundas... Dije que tu poder "se acerca" al mío...
+2432 ¿?
+2433 ¡Quizá te hayas acercado, pero no me has alcanzado!
+2434 ¡Aaaaaah!
+2435 ¡¿Q... qué?!
+2436 ¡Mmmmm!
+2437 Y tú... jamás...
+2438 ¡me superarás...!
+2439 ¡Hmph!
+2440 ¡Guaah!
+2441 ¡Ay!
+2442 ¿Qué ocurre? No puedes ganar solo esquivando, ¿sabes...?
+2443 Rayos... ¡Así no puedo acercarme...!
+2444 ¡Hermano!
+2445 ¡Ustedes...! ¡¿Qué hacen aquí?!
+2446 ¿Pues tú qué crees...? ¡Venimos a ayudarte!
+2447 ¡I... idiotas! ¡Ustedes no pueden hacer nada contra él!
+2448 ¡Corran!
+2449 ¡Pero si la estás pasando mal!
+2450 ¡Parecía que ya ibas a perder!
+2451 ¡C-cállense!
+2452 Je, je, je... ¿No deberías dejar que te ayuden...?
+2453 ¡N-no te burles de mí! ¡Yo solo puedo contigo!
+2454 ¡Mirmo! ¡Ya basta!
+2455 ¡¿K-Kaede...?!
+2456 ¡No trates de hacerlo todo tú solo!
+2457 ¡¿No somos tus amigos?!
+2458 ¡No le perdono que haya encerrado a Rirumu!
+2459 ¡El único que te puede vencer soy yo, Mirmo!
+2460 Por cierto, Yashichi, ¿sabes quién es este tipo...?
+2461 ¡No, nunca lo había visto!
+2462 Se nota que no es un enemigo cualquiera, pero...
+2463 ¿Sabes quién es Dark?
+2464 ¡Por supuesto! ¡Es el gran señor que está por encima de los líderes y de mí!
+2465 Él es Dark.
+2466 Ya veo, así que él es Dark...
+2467 ¡...!...★...♪...♥...¡¿?!
+2468 Ni siquiera puede hablar...
+2469 M-m-mucho gusto...
+2470 Conque tú eres Yashichi... Akumi me ha hablado de ti...
+2471 ¡S-sí, señor!
+2472 Y pensar que te rebelarías contra mí...
+2473 Qué lástima...
+2474 ¡Aaaaaaay!
+2475 ¡¿Q-q-q-qué hago...?! ¡H-hice algo que no tiene remedio...!
+2476 ¡Aaaaah...!
+2477 Yashichi, acéptalo de una vez.
+2478 ¡La única salida es unirnos y vencerlo!
+2479 ¡M... maldición!
+2480 ¡Lo haré! ¡Si ya llegamos a esto, lo haré!
+2481 ¡Yo también voy a pelear!
+2482 ¡Y-yo también!
+2483 ¡Vamos! ¡Todos juntos!
+2484 ¡Sí!
+2485 ¡Sí!
+2486 ¡Raaaaaaaah!
+2487 Je... ¡Les arrancaré...
+2488 hasta la última de sus esperanzas!
+2489 ¡¿Q-qué fue... esa magia...?!
+2490 ¡¿N-no sé...?! ¡¿S-salió algo increíble?!
+2491 ¡N-no puedo creerlo...! ¡Que pudiéramos sacar un poder así...!
+2492 ¡¿G-gaaaah?!
+2493 ¡¿Desaparezco...?! ¡¿Estoy... desapareciendo?!
+2494 Je, je, je... ¡Súper Mirmo...! ¡Recuérdalo bien...!
+2495 Yo soy la oscuridad... Donde haya luz, ahí estaré...
+2496 Este no es el final...
+2497 ¡Recuérdalo bien...!
+2498 ¡G... ganamos...!
+2499 ¡Lo logramos! ¡Lo logramos! ¡Ya no tengo que tener miedo!
+2500 ¡Lo logramos!
+2501 ¡Estoy a salvo!
+2502 ¡Qué bueno, Mirmo!
+2503 ¡Por tu culpa, por dejarte atrapar, no pude pedir chocolate para toda la vida!
+2504 Muchísimas gracias, Mirmo♥
+2505 Si te vas a quejar, mejor hubieras pedido el chocolate.
+2506 ¡Ji, ji! Rirumu te importa más que el chocolate, ¿verdad, Mirmo?
+2507 ¡Ay...! ¡Creo que sí!
+2508 ¡¿Qué están diciendo?! ¡C-claro que no!
+2509 ¡Pedí más poder nada más porque Dark me caía mal!
+2510 ¿Será cierto...?
+2511 ¡¿Q... qué...?!
+2512 ¡Ah...! Por cierto, ¿cuál fue la prueba?
+2513 ¡B-bueno! ¡Hora de ir a casa!
+2514 ¡Ah...! ¡Mirmo!
+2515 Seguro que estás ocultando algo, ¿verdad?
+2516 ¡Tras él! ¡Vamos a hacerlo hablar!
+2517 ¡Uy, eso suena divertido...!
+2518 ¡A mí también me gustaría saber!
+2519 ¡Bueno! ¡Vamos todos a atrapar a Mirmo!
+2520 Zzz...|   Zzz...
+2521 Mirmo...
+2522 Te esforzaste tanto por mí que te dormiste enseguida...
+2523 Perdóname, Mirmo...
+2524 Siempre te causo problemas...
+2525 M-mmm... ñam, ñam...
+2526 Pero me hizo muy feliz que vinieras por mí, Mirmo...
+2527 Zzz...
+2528 Te amo, Mirmo♥
+2529 Así que "él" fue derrotado...
+2530 Supongo que una sombra no es más que una sombra...
+2531 Según Akumi, lo venció Súper Mirmo...
+2532 ¿Quién es Súper Mirmo...?
+2533 Esta es la primera partida.
+2534 Así que una simple sombra no sirvió, después de todo...
+2535 Se parecía tanto al Señor Dark que me derretí sin querer, pero...
+2536 ¡el verdadero Señor Dark es el mejor!
+2537 Ese Mirmo... Se volvió mucho más fuerte...
+2538 Súper Mirmo, ¿eh...? Ese poder es muy peligroso...
+2539 Pero solo se transformó en Súper Mirmo gracias a la Estrella de los Deseos,
+2540 así que ya no puede transformarse, ¡¿verdad?! ¡No hay de qué preocuparse!
+2541 ¡Aunque sí se veía un poquito genial!
+2542 ¡La próxima vez te venceré, Mirmo!
+2543 Ja♥
+2544 ¿De verdad Mirmo se fue a pelear contra el Señor Dark...?
+2545 Seguro que a estas horas ya le están dando una paliza...
+2546 No puedo creer que se rebele contra el Señor Dark...
+2547 ¡Ay, me da miedo solo de pensarlo...!
+2548 Pero Mirmo se volvió una locura de fuerte, ¿no...?
+2549 ¡No, el Señor Dark lo es mucho más!
+2550 ¿Y tú alguna vez has visto qué tan fuerte es el Señor Dark, Jiro?
+2551 N... no...
+2552 ¿Quién quieren que gane?
+2553 Pues claro que el Señor Dark...
+2554 ...¿creo...?
+2555 La verdad, gane quien gane, me va a dar sentimiento...
+2556 Si gana el Señor Dark, perdemos a nuestro rival, Mirmo.
+2557 Si gana Mirmo, perdemos a nuestro jefe...
+2558 ¿Pues qué... vamos a hacer?
+2559 Solo nos queda rezar para que gane el Señor Dark y Mirmo logre escapar...
+2560 ¡Oh! ¡Qué buena idea!
+2561 ¡Si pasa eso, no tenemos que perder nada!
+2562 ¡Bravo, Ichiro! ¡Eres un genio!
+2563 ¡Buajaja! ¡Lo sé! ¡Lo sé!
+2564 ¡Muy bien!
+2565 ¡Recemos todos para que gane el Señor Dark y Mirmo logre escapar!
+2566 ¡A la una, a las dos!
+2567 Varias horas después...
+2568 Warumo, Warumo, Pandilla Warumo...
+2569 Warumo, Wa...
+2570 ¿Qué les pasa a todos?
+2571 ¿N-no llevamos todo este rato dando vueltas por el mismo lugar?
+2572 S-sí... Eso parece...
+2573 Yo ya me estoy cansando de rezar...
+2574 ¡Ya me quiero ir a casa!
+2575 Sí... Yo también estoy bastante cansado...
+2576 ¡Entonces dejemos de rezar y vámonos a casa!
+2577 ¡Sí!
+2578 Q-qué extraño...
+2579 Siento que otra vez damos vueltas por el mismo lugar...
+2580 ¿C-cómo vamos a volver a casa...?
+2581 ¡Los rezos! ¡No rezamos lo suficiente!
+2582 ¡Ya veo! ¡Podemos rezar!
+2583 ¡Últimamente Goro anda muy listo!
+2584 ¡Parece un maestro! ¡Desde hoy es el Profesor Goro!
+2585 ¡Oooh! ¡Profesor Gorooo♥!
+2586 Y-ya basta... ¡Me van a sonrojar...!
+2587 ¡Muy bien! ¡Entonces recemos con fuerza para salir de este bosque!
+2588 Una semana después...
+2589 Cuentan que la Pandilla Warumo fue|hallada medio muerta en el bosque...
+2590 ¡¿Q... qué te pareció?!
+2591 Je, je, je... No puedes vencerme con eso...
+2592 ¡Rayos...! ¡¿Por qué?!
+2593 ¡Agh! ¡Cuidado!
+2594 E-estoy acabado...
+2595 ¡Murumo!
+2596 ¡Murumo!
+2597 ¡M-maldito...!
+2598 ¡Ahora!
+2599 Q-qué humillación...
+2600 ¡Yashichi!
+2601 ¡Malditooo!
+2602 ¿Quién sigue?
+2603 ¿Súper Mirmo?
+2604 ¿La niña humana?
+2605 ¡Aaay!
+2606 ¿La niña muglox?
+2607 A-ay, no...
+2608 Quien quiera ser el siguiente, que dé un paso al frente...
+2609 ...por favor...
+2610 ¡Por favor, ya basta! ¡Nos rendimos!
+2611 Je, je, je... Me temo que eso es imposible...
+2612 El crimen de usar la Estrella de los Deseos es muy grave...
+2613 Y yo seré quien los juzgue...
+2614 N-no...
+2615 ¡Aaah! ¡Se le acabó la transformación!
+2616 ¡Mirmo!
+2617 E-estoy acabado...
+2618 Je, je, je...
+2619 Esa desesperación... ¡Qué deliciosa es...!
+2620 Je, je, je, je...
+2621 ¡Jaaa, jajajaja!
+2622 ¡Gah...!
+2623 ¡G-gané...!
+2624 Je... ¡No puedo creer que me hayan derrotado...!
+2625 ¡Gaaah! ¡Oigo cantar a los ángeles...!
+2626 ¡Me están volviendo...!
+2627 ¡blanco...!
+2628 ¡L-lo logré...!
+2629 ¡Lo lograste, Mirmo!
+2630 ¡Increíble!
+2631 Lo derrotaron... ¿Y ahora qué voy a hacer yo...?
+2632 ¡Agh...!
+2633 ¡¿Estás bien, Mirmo?!
+2634 ¡¿Qué tienes, Mirmo?!
+2635 ¡Hermano!
+2636 Aah... ¡aah...!
+2637 ¡Mirmo! ¡¿Qué te pasa?!
+2638 D-de repente me cansé...
+2639 Es natural, después de usar tanto poder.
+2640 ¡Entonces vámonos pronto a casa para que descanses!
+2641 ¡Vamos, Mirmo!
+2642 ¡¿Azumi?!
+2643 ¡¿Yashichi?!
+2644 ¡Jooo, jo, jo, jo! ¡Me cansé de esperarte, Kaede Minami!
+2645 ¡Te estaba esperando, Mirmo!
+2646 ¡Azumi! ¡¿Qué quieres?!
+2647 ¿Eh? ¿No es obvio?
+2648 Voy a machacarte, a aplastarte, a amasarte y a hacerte pedacitos...
+2649 ¡y Setsu será mío♥!
+2650 (¡E... está de mi lado, pero qué miedo da esta niña...!)
+2651 Vas a machacar, a amasar y a hacer panecitos para una fiesta...
+2652 ¿Estás loca?
+2653 ¡La loca eres tú!
+2654 ...¿Cómo le haces para entender tan mal...?
+2655 ¿Y tú a qué vienes, Yashichi?
+2656 ¡¿No es obvio?! ¡Mirmo! ¡Vengo a arreglar cuentas contigo!
+2657 Nunca aprendes, ¿verdad?
+2658 ¡Te venceré y conseguiré la Estrella de los Deseos!
+2659 ¡Entonces todos los calzones del mundo serán míos!
+2660 ¡¿ESO era lo que estabas pensando?! ¡No puede ser!
+2661 ¡Si usas la Estrella de los Deseos para semejante tontería, te vas a arrepentir!
+2662 A-ay, ay... ¿Cómo puede una chica no entender el encanto de los calzones...?
+2663 Oh, Yaaashichi... Tú eres niño, así que tampoco tienes por qué entenderlo...
+2664 ¿Quieres que te eche por el inodoro...?
+2665 ¡A-aaaay!
+2666 ¿Entendido? ¡Vamos a usar la Estrella de los Deseos para que Setsu y yo estemos locamente enamorados!
+2667 A-ay, no...
+2668 ¿Qué contestas?
+2669 ¡E-entendido, señorita...!
+2670 Bien. ¡Ahora ve y derrota a Kaede Minami!
+2671 ¡A la orden!
+2672 ¡Alto ahí, no tan rápido!
+2673 ¡No dejaré que le pongas un dedo encima a Kaede!
+2674 ¡Mirmo! ¡Rirumu!
+2675 ¡Hmph! ¡Así que será un duelo entre Mirmo y yo!
+2676 Si alguien se interpone entre mi chocolate y yo...
+2677 ¡nunca se lo perdonaré, sea quien sea!
+2678 Me decepciona un poco que no sea por los calzones, pero si puedo pelear contigo...
+2679 ¡cualquier motivo es bueno! Por cierto, ¿cuántas veces hemos peleado ya tú y yo...?
+2680 ¡Ya empieza de una vez!
+2681 ¡Ay!
+2682 ¡R-rayos...! ¡He perdido...!
+2683 ¡Jajaja! ¡Gané!
+2684 ¡A-Azumi...!
+2685 ¡¿Qué es eso de perder así?! ¡Inútil!
+2686 ¡Uf!
+2687 Q-qué cruel...
+2688 Y eso que peleó por ti, Azumi...
+2689 ¡Un monstruo...! ¡Es un monstruo!
+2690 ¡Azumi! ¡Creo que te pasaste un poco!
+2691 ¿Qué? Yo puedo hacer lo que quiera con mis pertenencias, ¿o no?
+2692 O sea que él es una cosa...
+2693 ¿? ¿Con tus... berenjenas...?
+2694 Kaede... ¡no dijo eso...!
+2695 Kaede... ¡Azumi habla de Yashichi como si fuera una "cosa"...!
+2696 ¿Eh...? ¡¿N-no eran berenjenas?!
+2697 ¡Jooo, jo, jo, jo, jo! ¿Ni siquiera conoces esa palabra?
+2698 ¿No crees que eres muy poca cosa para Setsu?
+2699 ¡E-eso no es cierto!
+2700 ¡Ya renuncia a Setsu de una vez!
+2701 ¡La que perdió fuiste tú! ¡Renuncia tú, Azumi!
+2702 ¿De qué hablas? ¡El que perdió fue Yashichi, él solito!
+2703 ¡¿Por qué tendría que renunciar yo?!
+2704 (¿Para qué... peleé yo...?)
+2705 ¡¿Y tú hasta cuándo vas a estar ahí tirado?! ¡Vámonos!
+2706 ¡S-sí, señorita!
+2707 ¿Eh? ¿Te vas a casa? ¡¿Entonces te rindes?!
+2708 ¿De qué hablas? ¡Vamos por la Estrella de los Deseos, por supuesto!
+2709 ¡¿Sabes adónde va a llegar?!
+2710 Ji, ji, ji, ¡¿ustedes no lo saben?!
+2711 La Estrella de los Deseos va a llegar a un lugar que se llama la Pradera Dora...
+2712 ¡E-ejem! N-no tengo ni idea♥
+2713 (¡Por poco...! ¡Casi se los digo sin darme cuenta...!)
+2714 ¡No tengo ni la menor idea!
+2715 ¡Anda, vámonos, Yashichi!
+2716 ¡Ay, de verdad que no sé nada!
+2717 ¡Jo, jo, jo, jo, jo!
+2718 ¡Mirmo...! ¡La próxima vez no será así!
+2719 ...Así que Azumi quiere ir a la Pradera Dorada...
+2720 Sí, y la Estrella de los Deseos no va a llegar ahí...
+2721 Hasta dio lástima ver cuánto se esforzaba por ocultarlo...
+2722 ¡Pero eso quiere decir que les llevamos ventaja!
+2723 ¡Sigamos así y vamos a buscar la Estrella de los Deseos!
+2724 ¡Entonces vamos al Monte Parfait Mixto!
+2725 Este... ¡Entonces me toca la "U" de "Kaoru"!
+2726 ¿La "U"...? Mmm...
+2727 ¡"Ultimátum"!
+2728 La "M", ¿eh...?
+2729 A ver...
+2730 Ji, ji, ji... ¡"Murumo♥"!
+2731 Ja♥ Ese soy yo♥
+2732 ¡Así es! ¡Es mi querido Murumo!
+2733 K-Kaoru...
+2734 M-Murumo...
+2735 ¡Te quiero!
+2736 ¡Yo también te quiero!
+2737 ¡Ji, ji♥! ¡Bueno, sigamos! Te toca la "O"...
+2738 Mmmm...
+2739 ¡"Malvavisco"!
+2740 ¡Eso no empieza con "O", así que pierdes, Murumo!
+2741 ¡Ay! ¡Me equivoqué!
+2742 ¡Entonces yo me como los malvaviscos!
+2743 ¿E-eh? N-no puede ser...
+2744 Prometimos que el que ganara el juego de palabras se comía los malvaviscos, ¿no?
+2745 Kaoru... Pero... ¡pero...!
+2746 Murumo...
+2747 ¡Toma! ¡Murumo! ¡Cómetelos tú!
+2748 ¡Kaoru...! ¿De verdad...?
+2749 ¡No me importa! ¡Ándale, come!
+2750 ¡K-Kaoru...! ¡Kaoru...!
+2751 ¡Murumo...!
+2752 ¡Te quiero!
+2753 ¡Yo también te quiero!
+2754 (¡Uf...! ¡Las cosas que tengo que hacer por unos malvaviscos!)
+2755 ¿Q-qué están haciendo ustedes...?
+2756 ¡Hermano! ¡¿Qué haces aquí?!
+2757 ¡Ah, Kaede! ¡Hola!
+2758 ¡Qué buenos amigos son ustedes dos!
+2759 Jaja, nos agarraste en un momento chistoso... ¡Sí, somos los mejores amigos!
+2760 ¡Así es! ¡Somos los mejores amigos!
+2761 Qué envidia. Mirmo y yo nos la pasamos peleando.
+2762 ¡Eso no es cierto!
+2763 ¿Ves?
+2764 ¡¿Q-qué?! ¡Es porque dices cosas que me hacen enojar!
+2765 ¡Es broma! Nosotros también somos buenos amigos, ¿verdad?
+2766 B-bueno, quién sabe...
+2767 Nunca eres sincero, ¿verdad?
+2768 ¿Qué hacen aquí ustedes dos, Kaoru?
+2769 ¡Ah, estábamos esperando a Mirmo!
+2770 ¿A mí?
+2771 ¡Sí! ¡Pensé en tener un duelo contigo, Mirmo!
+2772 ¡¿Qué?! ¿Qué quieres decir?
+2773 Ji, ji, ji... ¡Quiero que renuncies a la Estrella de los Deseos!
+2774 ¡¿Qué?! ¡No te dejaré!
+2775 ¡Tengo un deseo que se tiene que cumplir a como dé lugar!
+2776 ¿Un deseo, Kaoru?
+2777 ¡Seguro que quieres que Kaede sea tuya o algo así!
+2778 (¡Glup!)
+2779 ¡¿Eh?! ¡¿E-es verdad?!
+2780 ¡N-n-n... no! ¡De veras! ¡Para nada!
+2781 (Es más que obvio...)
+2782 Bueno, sea cual sea tu deseo...
+2783 ¡mi chocolate es más importante!
+2784 ¡Importantísimo!
+2785 ¡¿Quééé?! ¡No puede ser! ¡Kaedeee!
+2786 Kaoru, si ya entendiste, no estorbes. Déjanos pasar.
+2787 Agh... E-enten...
+2788 ¡Un momento! ¡El deseo de Kaoru es mi deseo!
+2789 ¡Yo voy a hacer que el deseo de Kaoru se cumpla!
+2790 ¡M-Murumo...!
+2791 ¡Kaoru! ¡No te puedes rendir!
+2792 ¡Vas a encontrar la Estrella de los Deseos conmigo!
+2793 ¡M-Murumo...! Tú... ¡¿tanto te importo...?!
+2794 (¡Y luego, cuando se descuide, pediré mi propio deseo!)
+2795 ¡Hermano...! ¡Ya me oíste!
+2796 ¡Voy a vencerte y a cumplir el deseo de Kaoru!
+2797 ¡Lo siento, Murumo, pero eso no va a pasar!
+2798 Lo sé... ¡Este es el único camino que nos queda...!
+2799 ¡Un duelo de Orbes Mágicos!
+2800 M-me ganaste...
+2801 ¡M-Murumo! ¿Estás bien?
+2802 Ña, ja, ja♪ ¡Todavía te falta mucho, Murumo!
+2803 ¡Hmph! Fue pura suerte... ¡pura suerte!
+2804 ¿Ah, sí? ¿Entonces lo intentamos otra vez?
+2805 ¡P-paso!
+2806 P-perdóname... ¡Murumo!
+2807 Fue por mí... ¡todo por mí!
+2808 K-Kaoru...
+2809 ¡¿Qué pasa, Murumo?!
+2810 Quiero malvaviscos...
+2811 ¡Sí! ¡Cuando lleguemos a casa, podrás comer todos los que quieras!
+2812 ¡Así que anímate, por favor!
+2813 ¡¿De verdad?!
+2814 ¡Sí, de verdad!
+2815 K-Kaoru...♥
+2816 M-Murumo...♥
+2817 ¡Perdóname!
+2818 ¡Está bien!
+2819 (¡Perdí, pero de todos modos me dan los malvaviscos! Ji, ji♥)
+2820 ¿Q-qué les pasa a estos dos...?
+2821 ¿Ya... nos vamos...?
+2822 B-buena idea...

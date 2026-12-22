@@ -11,8 +11,15 @@ import struct
 import numpy as np
 
 GFX = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'gfx')
+LANG = ['en']
 OBJ_W = ((8, 16, 32, 64), (16, 32, 32, 64), (8, 8, 16, 32))
 OBJ_H = ((8, 16, 32, 64), (8, 8, 16, 32), (16, 32, 32, 64))
+
+
+def data(name):
+    """A file of gfx/, or its replacement for the current language (gfx/es/)."""
+    local = os.path.join(GFX, LANG[0], name)
+    return local if os.path.exists(local) else os.path.join(GFX, name)
 
 
 # ---------------------------------------------------------------- lettering
@@ -35,7 +42,9 @@ class DisplayFont:
                 rows.append(line.split(' '))
 
     def render(self, text, gap=1, space=5):
-        return _compose([None if c == ' ' else self.glyphs[c] for c in text], gap, space, 12)
+        """Set a text; "~" moves the next letter one pixel closer."""
+        pen = {' ': space, '~': -1}
+        return _compose([pen[c] if c in pen else self.glyphs[c] for c in text], gap, 12)
 
 
 class PlainFont:
@@ -48,7 +57,7 @@ class PlainFont:
         out = []
         for c in text:
             if c == ' ':
-                out.append(None)
+                out.append(space)
                 continue
             cols = []
             for code in self.font.codes[c]:
@@ -61,14 +70,15 @@ class PlainFont:
                 g = np.pad(g, ((0, 0), (0, 1)))
                 g[:, 1:] |= g[:, :-1].copy()
             out.append(g[top:top + rows])
-        return _compose(out, gap, space, rows)
+        return _compose(out, gap, rows)
 
 
-def _compose(glyphs, gap, space, height):
+def _compose(glyphs, gap, height):
+    """Put glyphs side by side; numbers move the pen."""
     x, placed = 0, []
     for g in glyphs:
-        if g is None:
-            x += space
+        if isinstance(g, int):
+            x += g
             continue
         placed.append((x, g))
         x += g.shape[1] + gap
@@ -537,7 +547,7 @@ class Styles:
         for y in range(8, 24):
             im[y, 5:235] = 7 if y == 8 else 9 if y == 23 else 8
         for t, x, key, at in zip(text.split('/'), (8, 146), (select, start), (54, 181)):
-            m = self.lettering(t, 44)[1]
+            m = self.lettering(t, min(44, at - x))[1]
             self.gradient(im, place(im.shape, m, x, 11), 'aaaaabbccd')
             im[11:22, at:at + key.shape[1]] = key
         im[9:22, 0:8] = np.where(im[9:22, 0:8] >= 10, 8, im[9:22, 0:8])
@@ -588,12 +598,15 @@ def parse(path):
 
 
 def edit_metasprites(rom):
-    """gfx/sprites.txt: rearrange the objects of a metasprite in place."""
-    for line in open(os.path.join(GFX, 'sprites.txt'), encoding='utf-8'):
+    """gfx/sprites.txt: rearrange the objects of a metasprite in place.
+
+    An object given as <tile>=<other> gets a private copy of its tiles there.
+    """
+    for line in open(data('sprites.txt'), encoding='utf-8'):
         line = line.split('#')[0].split()
         if not line:
             continue
-        run, index = line[0].split(':')
+        *table, run, index = line[0].split(':')
         at = int(run, 16) + 8 * int(index)
         n, _, p = struct.unpack_from('<HHI', rom.data, at)
         p -= 0x08000000
@@ -601,8 +614,16 @@ def edit_metasprites(rom):
         new = []
         for spec in line[1:]:
             tile, x, y = spec.split(',')
+            tile, _, other = tile.partition('=')
             src = next(o for o in old if struct.unpack_from('<H', o, 4)[0] & 1023 == int(tile, 16))
             old.remove(src)
+            if other:
+                a, b, c = struct.unpack_from('<3H', src)
+                origin = Screen(rom, int(table[0], 16)).origin
+                for i in range(OBJ_W[a >> 14][b >> 14] * OBJ_H[a >> 14][b >> 14] // 64):
+                    start = origin[0x10000 + 32 * (int(tile, 16) + i)]
+                    rom.write(origin[0x10000 + 32 * (int(other, 16) + i)], rom.data[start:start + 32])
+                src = src[:4] + struct.pack('<H', c & ~1023 | int(other, 16)) + src[6:]
             new.append(src[:6] + struct.pack('<2h', int(x), int(y)) + src[10:])
         assert len(new) <= n
         rom.write(p, b''.join(new))
@@ -616,14 +637,15 @@ def move_sprite(rom, at, dx):
         rom.write(o, struct.pack('<h', struct.unpack_from('<h', rom.data, o)[0] + int(dx)))
 
 
-def insert(rom, font):
+def insert(rom, font, lang='en'):
+    LANG[0] = lang
     edit_metasprites(rom)
-    big, medium, narrow, caps = (DisplayFont(os.path.join(GFX, name + '.txt')) for name in (
+    big, medium, narrow, caps = (DisplayFont(data(name + '.txt')) for name in (
         'display_font', 'medium_font', 'narrow_font', 'small_caps'))
     st = Styles(big, medium, narrow, PlainFont(font), caps)
     screens, sprites, done = {}, {}, []
     original = bytes(rom.data)      # labels are derived from the untouched tiles
-    for n, target, style, opts, text in parse(os.path.join(GFX, 'labels.txt')):
+    for n, target, style, opts, text in parse(data('labels.txt')):
         try:
             table, run, index = target.split(':')
             if table in ('raw', 'sheet'):   # raw:<ROM offset>:<width>x<height>
@@ -699,7 +721,7 @@ class Layer:
 
 def backgrounds(rom, st):
     layers, jobs = {}, []
-    for line in open(os.path.join(GFX, 'headings.txt'), encoding='utf-8'):
+    for line in open(data('headings.txt'), encoding='utf-8'):
         line = line.split('#')[0].strip()
         if not line:
             continue
@@ -752,7 +774,7 @@ class Strokes:
 
     def __init__(self):
         self.glyphs = {}
-        for line in open(os.path.join(GFX, 'strokes.txt'), encoding='utf-8'):
+        for line in open(data('strokes.txt'), encoding='utf-8'):
             if line[0] in '#\n':
                 continue
             c, width, paths = line.split(' ', 2)
@@ -795,14 +817,16 @@ class Strokes:
 
 def banners(rom, s):
     """The 64x32 words that drop into the battle fields."""
-    #            ring outline light fill shade
-    for at, text, (ring, line, light, fill, shade), bands in (
-            (0x513b18, 'WIN', (12, 8, 12, 13, 15), None),
-            (0x513f18, 'LOSE', (14, 1, 7, 4, 3), None),
-            (0x514318, 'PAUSE', (9, 14, 9, 15, 14), (15, 1, 13, 2)),
-            (0x514718, 'START', (9, 14, 9, 15, 14), (15, 1, 13, 2))):
+    words = [l.strip() for l in open(data('banners.txt'), encoding='utf-8') if l[0] not in '#\n']
+    #         ring outline light fill shade
+    for at, text, (ring, line, light, fill, shade), bands in zip(
+            (0x513b18, 0x513f18, 0x514318, 0x514718), words,
+            ((12, 8, 12, 13, 15), (14, 1, 7, 4, 3), (9, 14, 9, 15, 14), (9, 14, 9, 15, 14)),
+            (None, None, (15, 1, 13, 2), (15, 1, 13, 2))):
         shape, brush, height = (32, 64), 2.1, 15
         gap = 7.2 if len(text) < 5 else 6.0
+        if len(text) > 5:       # a finer pen keeps the letters open
+            brush, height, gap = 1.35, 16, 4.6
         sx = min(16, (54 - 2 * brush - gap * (len(text) - 1)) /
                  sum(s.width(c, 1) for c in text))
         total = sum(s.width(c, sx) for c in text) + gap * (len(text) - 1)
@@ -916,12 +940,14 @@ class Logo:
 
     def __init__(self, strokes):
         self.strokes, self.words, self.orbs, self.lines = strokes, [], [], {}
-        for line in open(os.path.join(GFX, 'logo.txt'), encoding='utf-8'):
+        for line in open(data('logo.txt'), encoding='utf-8'):
             key, *rest = line.split('#')[0].split() or ('',)
             if key in ('erase', 'plate'):
                 self.lines[key] = self.points(rest)
             elif key in ('band', 'tag'):
                 self.lines[key] = float(rest[0]), self.points(rest[1:])
+            elif key == 'opening':
+                self.lines[key] = float(rest[0])
             elif key == 'orb':
                 self.orbs.append((*map(float, rest[:3]), int(rest[3], 16)))
             elif key == 'word':
@@ -1062,14 +1088,12 @@ def logos(rom, strokes):
     title.store()
 
     opening = Picture(rom, 0x405278, 256, 0x40d878, 32, 32, False, 0x409278, 236)
-    colour, alpha = logo.draw(opening.index.shape, OPENING[0], OPENING[1:])
+    k = logo.lines['opening']
+    colour, alpha = logo.draw(opening.index.shape, k, (128 - 171 * k, 116 - 43 * k))
     opening.index[:] = alpha >= 0.5
     opening.image[:] = opening.palette[0]
     opening.image[alpha >= 0.5] = colour[alpha >= 0.5]
     opening.store()
-
-
-OPENING = 1.2, 128 - 171 * 1.2, 116 - 43 * 1.2       # scale and origin; larger needs too many tiles
 
 
 # ------------------------------------------------------------ copyright screen
@@ -1086,7 +1110,7 @@ def copyright_notice(rom):
                 get_tile(rom.data, tiles + 32 * ((entry(x, y) & 1023) - base))
     attr = entry(2, 8) & 0xf000
     glyphs, new = {' ': np.zeros((16, 8), np.uint8)}, np.zeros_like(screen)
-    lines = [l for l in open(os.path.join(GFX, 'copyright.txt'), encoding='utf-8').read().split('\n')
+    lines = [l for l in open(data('copyright.txt'), encoding='utf-8').read().split('\n')
              if l and not l.startswith('# ')]
     while lines:
         key, rest = lines.pop(0).split(' ', 1)
@@ -1122,7 +1146,7 @@ def credits(rom):
         tile[chr(97 + i)] = 0x24e + i if i < 18 else 0x280 + i - 18
         tile[chr(65 + i)] = 0x288 + i if i < 24 else 0x2c0 + i - 24
     page, y = None, 0
-    for line in open(os.path.join(GFX, 'credits.txt'), encoding='utf-8'):
+    for line in open(data('credits.txt'), encoding='utf-8'):
         line = line.rstrip('\n')
         if line.startswith('# '):
             continue

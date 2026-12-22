@@ -1,10 +1,14 @@
 # Mirmo Zibang! Magic Orb Battle - English translation (Game Boy Advance)
 
+**English** | [Español](README.es.md)
+
 An unofficial English fan translation of *Wagamama Fairy Mirumo de Pon! Taisen Mahoudama*
 (わがまま☆フェアリー ミルモでポン! 対戦まほうだま, Konami, 2003).
 The story, tutorials, items, menus, staff credits and text drawn as graphics are in English, including the title logo.
 
 **Version 1.0-rc1** (release candidate) - [download the patch](https://github.com/Ashnard/mirmo-zibang-en/releases)
+
+A Latin American Spanish patch is also available: [read about it in Spanish](README.es.md).
 
 ## Screenshots
 
@@ -68,9 +72,10 @@ You need Python 3 with `numpy`. Put your own Japanese ROM in this folder as `mir
 
 ```sh
 python tools/build.py mirmo.gba    # writes the patched ROM and the patch to build/
+python tools/build.py mirmo.gba -l es    # the same in Spanish
 ```
 
-The English text is in `script/en/`. See the [technical notes](docs/technical.md) for the other files.
+The English text is in `script/en/` and the Spanish text in `script/es/`. See the [technical notes](docs/technical.md) for the other files.
 
 ## Credits
 
@@ -83,7 +88,7 @@ Please do not share patched ROMs.
 
 ### License
 
-The tools and the English translation are under the [MIT License](LICENSE).
+The tools and the translations are under the [MIT License](LICENSE).
 The game, its characters and its original artwork belong to their respective owners and are not covered by it.
 
 ### AI disclaimer

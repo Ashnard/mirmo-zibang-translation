@@ -1,0 +1,107 @@
+# Staff credits: one block per page, one text line per line.
+# The font has no accents, only letters, < > and * (centred dot). Leading spaces indent.
+page 1
+<Historia Original>
+  Hiromu Shinozuka
+<Equipo del Juego>
+ Director
+  Tooru Mitsuhashi
+ Programa Principal
+  Isamu Kubota
+  Junko Higuchi
+page 2
+ Programa Adicional
+  Masakazu Fujiwara
+  Ichiro Kiyohara
+  Yoshizumi Matsuura
+ Concepto del Juego
+  Naoki Kusaba
+ Sonido
+  Yuka Tsujiyoko
+page 3
+ Arte
+  Shinji Inoue
+  Kaori Nishimura
+  Yasuo Kawahara
+  Toshihiro Fujimine
+  Yuhko Nakagoshi
+  Manami Yamazaki
+page 4
+<Productores>
+  Masahiro Akashi
+  Hatao Ogata
+  Yasuhiko Fujii
+
+<Publicidad>
+  Akiko Ezawa
+  Jiro Kurano
+  Akemi Hattori
+page 5
+<Colaboradores>
+*Equipo del Anime
+ Director
+  Kenichi Kasai
+ Productor
+  Naohiko Furuichi
+ Supervisores
+  Masakazu Kubo
+  Katsumi Ohta
+page 6
+*Shogakukan
+  Takashi Miura
+  Mikiko Nakamura
+  Redactores de Ciao
+*Shogakukan Production
+  Tadahisa Ito
+  Hitomi Taira
+  Daisuke Aoki
+  Shinji Yamamoto
+page 7
+<Reparto de Voces>
+  Etsuko Kozakura
+  Mai Nakahara
+  Yukiji
+  Hitomi
+  Mayuko Omimura
+  Yukitoshi Tokumoto
+  Rie Kugimiya
+  Souichiro Hoshi
+page 8
+<Reparto de Voces>
+  Kentaro Ito
+  Motoko Kumai
+  Noriko Shitaya
+  Keiko Nemoto
+  Kumiko Higa
+  Masako Jyou
+  Izumi Kikuchi
+  Ikumi Sugiyama
+page 9
+<Reparto de Voces>
+  Kazusa Murai
+  Masashi Ogawa
+  Chiemi Chiba
+  Risa Hayami
+  Jyuurouta Kosugi
+
+<Casting>
+  Rihoko Yoshida
+page 10
+<Arte del Producto>
+  Michiko Tokoro
+<Productores de Sonido>
+  Hideyuki Suzuki
+  Yasuhiro Ichihashi
+<Agradecimientos>
+  Kengo Nakamura
+  Makoto Nakayama
+page 11
+<Productor>
+  Hideki Hayakawa
+<Productor Ejecutivo>
+  Kazumi Kitaue
+<Desarrollado por>
+  Konami Computer
+  Entertainment Studios
+<Copyright>
+  Konami Corporation

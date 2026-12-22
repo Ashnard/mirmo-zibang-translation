@@ -1,0 +1,497 @@
+1299 ¡Ahora lárgate de mi vista!
+1300 ¿Qué? ¿Todavía quieres más?
+1301 ¡¿Entonces qué te parece esto?!
+1302 Aku-Aku-Akumi...
+1303 ¡Kaeeeee-deeeee! ¡Hay problemas!
+1304 ¡Kaoru!
+1305 ¡¿Quién eres tú?! ¡¿También vienes a que te dé una paliza?!
+1306 ¡Espera! ¡Esto también es importante para ti!
+1307 ¡¿Qué?! ¿De qué hablas?
+1308 ¿Listos...? Escuchen bien todos.
+1309 Glup...
+1310 ¡La verdad es que la Estrella de los Deseos no vendrá aquí!
+1311 ¡¿Q-qué?! ¡¿Entonces adónde va a llegar?!
+1312 No sé tanto...
+1313 ¡Vine hasta acá porque quería avisarle a Kaede!
+1314 ¡Tch! ¡Entonces tengo que volver a buscar desde el principio!
+1315 Kaoru, ¿es verdad? ¿Aquí no es donde llega la Estrella de los Deseos?
+1316 ¡Sí, es verdad!
+1317 No puede ser... ¿Volvemos al principio...?
+1318 ¡Je, je! ¡Pero en realidad mentí cuando dije que no sabía dónde!
+1319 ¿Qué? ¿Qué quieres decir?
+1320 ¡Sí sé adónde llegará la Estrella de los Deseos!
+1321 ¡¿Qué?! ¡¿De veras?!
+1322 ¡Sí! ¡De veras! ¡Estabas en apuros, así que inventé algo en el momento!
+1323 ¡Kaoru, eres increíble!
+1324 (¡Sí! ¡Con eso debo haber ganado muchísimos puntos!)
+1325 ¿Y adónde llegará la Estrella de los Deseos?
+1326 Setsu me contó...
+1327 ¿Eh? ¿Setsu?
+1328 (¡Ay, no! Si digo que me lo contó Setsu...)
+1329 (¡solo me darán la mitad de los puntos!)
+1330 ¡No, no, me equivoqué! ¡Lo investigué yo mismo!
+1331 Mmm...
+1332 ¡Si quieren saberlo, Kaede y yo tenemos que jugar a los Orbes Mágicos!
+1333 ¿Quééé? ¡¿Yo, contra ti, Kaoru?!
+1334 ¡Así es! ¡Si gano yo, Kaede busca la Estrella de los Deseos conmigo!
+1335 ¡Si gana Kaede, les diré adónde llegará la Estrella de los Deseos!
+1336 ¡N-no puede ser! ¡M-Mirmo!
+1337 ¡Suena divertido! ¡Ándale!
+1338 ¡M-Mirmo!
+1339 No vas a perder contra alguien como Kaoru, ¿o sí?
+1340 P-pues...
+1341 ¡B-bueno, allá voy!
+1342 P-perdí...
+1343 ¡Viva!
+1344 ¡Estuviste maravillosa, Kaede!
+1345 ¡Ja! ¡Si perdieras contra alguien como Kaoru, no tendrías remedio!
+1346 ¡Es cierto!
+1347 (¡Gaaah! A-alguien como yo... Hasta Kaede lo piensa...)
+1348 ¡Ahora nos dirá adónde llegará la Estrella de los Deseos!
+1349 ¡Ah, sí! ¡Es cierto!
+1350 ¡Kaoru! ¿Adónde llegará la Estrella de los Deseos?
+1351 Pues...
+1352 El lugar adonde llegará la Estrella de los Deseos se llama el Muelle de las Estrellas.
+1353 ¡Dicen que es el lugar más alto de por aquí!
+1354 El Muelle de las Estrellas, ¿eh...? ¡Entonces Mambo nos mintió...!
+1355 ¡Gracias, Kaoru! ¡Nos ayudaste mucho!
+1356 ¡Gracias, Kaoru!
+1357 ¡Si eso te hace feliz, Kaede, no es ninguna molestia!
+1358 ¡Ah, es cierto! ¡Llévate esto!
+1359 ¿De verdad, Kaoru...?
+1360 ¡Sí! Ya te dije que no es ninguna molestia, ¿no?
+1361 ¡Gracias, Kaoru!
+1362 Siempre me das cosas y yo no puedo darte nada, pero...
+1363 No te preocupes. ¡Tu sonrisa es la mejor recompensa de todas...!
+1364 (¡P-perfecto! ¡¿Con eso habré ganado una cantidad increíble de puntos...?!)
+1365 Jajaja... ¡Gracias!
+1366 Bueno, me voy a casa. ¡Ojalá encuentren la Estrella de los Deseos!
+1367 ¡Sí! ¡Gracias!
+1368 ¡Gracias!
+1369 ¡Muchísimas gracias!
+1370 ¡Maldición! ¡Por culpa de Mambo perdimos muchísimo tiempo!
+1371 Bueno, ya qué. Hasta nos dieron un objeto...
+1372 Mmm... Pero aun así...
+1373 Así es. Ahora lo primero es la Estrella de los Deseos.
+1374 ¿Si seguimos este camino, llegaremos al Muelle de las Estrellas?
+1375 Me pregunto cuánto falta...
+1376 Dicen que está muy alto, así que creo que falta mucho...
+1377 Uy... Ya no puedo caminar más...
+1378 ¡¿Qué estás diciendo?! ¡Mientras estamos aquí parados,
+1379 alguien más podría llegar antes que nosotros!
+1380 ¡Mirmo! ¡Ya te pasaste!
+1381 Kaede vino hasta acá por ti,
+1382 ¡así que creo que estás siendo muy malo!
+1383 ...¡P-pero es que...!
+1384 ¡Nada de peros! ¡Bueno para nada!
+1385 ¿B-bueno para nada?
+1386 ¡¿Q-qué dijiste?!
+1387 ¡B-basta! ¡Los dos!
+1388 Está bien, Rirumu. ¡Todavía puedo caminar!
+1389 Kaede...
+1390 Kaede...
+1391 ¡E-esa canción es...!
+1392 ¡Oigan, escondámonos!
+1393 ¡Y-ya no puedo más...!
+1394 ¡Resiste, Shiro! ¡Ya casi llegamos!
+1395 ¡Llevas diciendo eso todo el camino...!
+1396 ¡Ya me harté! ¡No quiero caminar!
+1397 ¿S-Saburo? ¿Jiro? ¿Qué les pasa?
+1398 ¿No podemos vencer a Mirmo sin la tal Estrella de los Deseos?
+1399 ¡¿Y no sería más genial así?!
+1400 ¡Es cierto! ¡Es cierto! ¡Ya no vamos a caminar!
+1401 ¡Yo tampoco camino!
+1402 Yo tampoco...
+1403 M-muchachos...
+1404 ¡Tontos!
+1405 ¡¿Creen que es genial rendirse en un lugar como este?!
+1406 ¡Oh! ¡Está diciendo algo sensato...!
+1407 ¡Escuchen todos!
+1408 ¡Es verdad que cada uno de nosotros, por su cuenta, quizá sea débil!
+1409 ¡Pero somos cinco!
+1410 Una sola flecha se rompe enseguida, pero si juntas cinco flechas...
+1411 ¡no se rompen tan fácil!
+1412 ¡Oh, es cierto!
+1413 ¡Ya veo!
+1414 ¡¿Entonces, si uno solo no puede, los cinco debemos trabajar juntos?!
+1415 ¡Exactamente!
+1416 Hasta la Pandilla Warumo dice algo bueno de vez en cuando...
+1417 ¡Entonces unamos nuestras fuerzas ahora mismo!
+1418 ¡Sí!
+1419 ¡Bien! ¡Con esto debemos ser más poderosos!
+1420 ¡No sabía que había una forma así...! ¡Bravo, Ichiro!
+1421 ¡Ñajajajaja!
+1422 La llamaré... ¡la Torre de la Pandilla Warumo!
+1423 ¡Oooh! ¡Qué genial!
+1424 Está... como que... ¡pesado...!
+1425 Así es la Pandilla Warumo...
+1426 Pero, Mirmo, si nos quedamos aquí, la Pandilla Warumo nos va a encontrar.
+1427 Tienes razón. ¡Entonces ataquemos primero!
+1428 ¡Pandilla Warumo! ¡Vamos a decidirlo!
+1429 ¡Grrr! ¡Mirmo!
+1430 ¡Llegas justo a tiempo, Mirmo!
+1431 Qué mal momento elegiste, ahora que los cinco unimos nuestro poder...
+1432 ¡Se te acabó la suerte!
+1433 ¡Te mostraremos el poder de la Torre de la Pandilla Warumo!
+1434 ¡Ahora, ven por nosotros!
+1435 ¡E... esperen un...!
+1436 ¡¿I-imposible...?! ¡La Torre de la Pandilla Warumo, derrotada...!
+1437 ¿S-son tontos...?
+1438 ¡Grrrr! ¡Nos las vas a pagar!
+1439 ¿Ya estás bien, Kaede?
+1440 ¡Sí! ¡Descansé un poquito, así que estoy bien! ¡Gracias!
+1441 Ya veo. ¡Entonces vámonos!
+1442 ¡Oye! ¡Mambo!
+1443 ¡Guaah!
+1444 ¡¿Q-qué?! Llegas gritando de repente...
+1445 ¡¿Cómo quieres que me quede callado?!
+1446 ¡Ajá! ¡Ya sé!
+1447 Otro muglox les ganó la Estrella de los Deseos, ¿verdad?
+1448 Es que también les conté del Cielomar a otros muglox...
+1449 ¡No es eso!
+1450 ¡La Estrella de los Deseos no va a llegar al Cielomar!
+1451 ¡Me engañaste! ¡¿Sabes todo lo que tuve que pasar?!
+1452 ¡¿No puede ser...?!
+1453 ¡Sí puede ser! ¡El lugar más alto de por aquí...
+1454 no es el Cielomar! ¡Es el Muelle de las Estrellas!
+1455 ¡¿Eh?! ¿D-de veras? ¡P... perdón!
+1456 ¡Con un perdón no basta!
+1457 Ya, ya, Mirmo.
+1458 Mambo no lo hizo con mala intención, ¿por qué no lo dejas pasar?
+1459 ¡P-pero es que...!
+1460 Es cierto, Mirmo. Ya pidió perdón, así que hay que perdonarlo.
+1461 ¡Tch...! Está bien. ¡Te perdono!
+1462 P-perdón por inventar cosas, Mirmo...
+1463 Te doy esto para compensarte.
+1464 ¡Órale! ¡¿De veras?!
+1465 Sí, por las molestias.
+1466 ¡Hace rato eras un ridículo, pero ahora eres genial, Mambo!
+1467 ¡¿Cómo que...?! ¡Qué rápido cambias de opinión!
+1468 ¡Ah!
+1469 ¡No me digas ridículo!
+1470 ¡Jajaja!
+1471 ¡Bueno, nos vamos al Muelle de las Estrellas!
+1472 ¡Sí, cuídense!
+1473 ¡Sí, gracias, Mambo!
+1474 ¡Nos vemos, Mambo!
+1475 ¡Adiós, Mambo!
+1476 Así que el Muelle de las Estrellas está más adelante...
+1477 ¡Ustedes dos! ¡Apúrense!
+1478 ¡S-sí, ya voy!
+1479 ¡E-espéranos!
+1480 Ay... Qué lamentables son.
+1481 ¡Aah...! ¡Aah...!
+1482 ¡T-te encontré, Mirmo!
+1483 Yashichi... Tú también estás agotado...
+1484 ¡N-no me compares con Rirumu y Kaede Minami!
+1485 ¡Yo llegué hasta aquí tras una gran aventura!
+1486 ¿Qué te pasó?
+1487 Fue después de encontrarme contigo...
+1488 Me separé de Sasuke y Hanzo... escalé precipicios... volé por los cielos...
+1489 Y justo cuando creí que por fin había llegado al Pueblo de Mirmo,
+1490 Azumi me encontró y me echó por el inodoro...
+1491 Bajé por los rápidos, crucé el mar y acabé en una isla desierta...
+1492 Vagué sin rumbo... y al fin... ¡Al fin, Mirmo!
+1493 ¡Te encontré!
+1494 O sea que nada más te perdiste.
+1495 ¡S-silencio! ¡Mirmo! ¡Enfréntame! Aah... ¡aah...!
+1496 Todavía estás sin aliento. ¿Estás bien?
+1497 ¡Silencio! ¡Prepárate!
+1498 ¡Grrrr...! ¡Maldito seas, Mirmo...!
+1499 Sí que estás agotado, Yashichi. Mejor déjalo por hoy.
+1500 C-creo que sí... por hoy...
+1501 Volveré...
+1502 ¿A qué habrá venido...?
+1503 ¡Gracias a Yashichi pudimos descansar, así que vámonos ya!
+1504 Ahora que lo dices... ¡me siento un poco mejor! ¡Vamos, Mirmo!
+1505 Entonces hasta Yashichi sirve para algo, ¿eh?
+1506 ¡Bueno, al Muelle de las Estrellas!
+1507 ¡Así que este es el Muelle de las Estrellas! ¡Por fin llegamos!
+1508 ¡Qué lugar tan hermoso!
+1509 ¡Aquí es adonde llegará la Estrella de los Deseos! ¡Ya quiero que llegue!
+1510 Pero ¿no habrá por aquí dónde descansar?
+1511 Con tantas batallas seguidas, hasta yo estoy cansado...
+1512 Es cierto... Hoy has tenido muchísimos duelos...
+1513 ¿No hay ningún lugar donde podamos descansar?
+1514 Pero parece que todo se ve igual hasta donde alcanza la vista.
+1515 Hasta se ve el horizonte...
+1516 ¡Bleh...! ¿Cuánto tenemos que caminar?
+1517 ¡Aaah, ja, ja, ja! Ay, ¿ya se cansaron?
+1518 ¡He estado esperando este momento!
+1519 ¡Akumi! ¡¿Cómo supiste que estábamos aquí?!
+1520 ¡Ja♥! ¡Los vine siguiendo todo el tiempo!
+1521 ¡Gracias por encontrarme este lugar!
+1522 ¡Ahora déjenme el resto a mí y váyanse a su casa!
+1523 ¡Qué manera tan fea de decirlo! ¡Ni hablar!
+1524 ¡Así es! ¡La que debería irse eres tú!
+1525 ¡Ja! ¡Pues tendrán que aprender por las malas!
+1526 ¡Ah! ¡¿Quieres pelear?!
+1527 ¡Si ya ni te tienes en pie! ¡¿Qué vas a hacer?! ¡Te haré papilla!
+1528 (¡Es cierto! ¡Mirmo está agotado!)
+1529 ¡Ja! ¡Aunque esté cansado, tú no eres nada para mí!
+1530 ¡¿Qué dijiste?! ¡No te creas tanto!
+1531 ¡Pues ven! ¡Te voy a mandar...!
+1532 ¿Eh? Estoy mareado...
+1533 Es mi oportunidad♥
+1534 ¡Mirmo!
+1535 ¡Zibang!
+1536 ¡Ay...!
+1537 ¡¿Y eso por qué, Rirumu?!
+1538 ¡Mirmo! ¡Rirumu te salvó!
+1539 ¡¿D-de veras?!
+1540 ¡Qué bueno... que estás bien, Mirmo!
+1541 ¡Tch! ¡Te metiste en mi camino!
+1542 ¡Akumi, eres una...!
+1543 ¡Rirumu! ¡¿Te lastimaste la pierna...?!
+1544 ¡¿Qué tienes?!
+1545 C-creo que me torcí un poco el tobillo...
+1546 ¡Akumi! ¡Nunca te lo perdonaré!
+1547 ¡Jajaja♥! ¡No necesito que me perdones nada!
+1548 ¡Grrr! ¡Qué cosa tan horrible dices!
+1549 ¡Vamos a decidirlo!
+1550 ¡Ja♥! ¡Adelante!
+1551 Aah... ¡aah...! ¡R-rayos! ¡La perdimos...!
+1552 Uf... ¡uf...! ¿Q-qué hacemos...?
+1553 ¡Por ahora hay que seguir por aquí...!
+1554 ¡Yashichi...!
+1555 ¡Hmph! ¡Parece que estás en apuros, Mirmo!
+1556 ¿Qué le pasó a Rirumu? ¿No viene contigo?
+1557 ¡.........!
+1558 Escucha, Yashichi. La verdad es que...
+1559 ¡¿Qué?! ¡¿Akumi secuestró a Rirumu?!
+1560 Sí...
+1561 ¿Ni siquiera puedes proteger a la chica que amas? Qué patético, Mirmo.
+1562 ¡No estoy enamorado de ella!
+1563 Bueno, eso no importa.
+1564 ¡Sí importa!
+1565 Pero no soporto que Akumi se robe toda la atención...
+1566 ¿Qué hacemos, Jefe?
+1567 ¡Muy bien! ¡Mirmo!
+1568 Si puedes vencerme a mí, o a Sasuke y Hanzo,
+1569 ¡te diré dónde está Akumi!
+1570 ¡¿Qué?! ¡¿Sabes dónde está?!
+1571 Sí, estoy seguro. La seguí.
+1572 ¡Eso tiene un nombre! ¡Acosador!
+1573 ¡Sí, acosador!
+1574 Así es, acosa...
+1575 ¡Nooo!
+1576 ¡Seguir a alguien no es lo mismo que acosar! ¡¿Quién les dijo eso?!
+1577 ¡El Profesor Enma!
+1578 ¡Dijo que es lo mismo!
+1579 Ahora que lo pienso, sí haces lo mismo...
+1580 ¡Oigan! ¡No comparen eso con el arte de los ninjas!
+1581 ¡No está bien!
+1582 Me vas a decir dónde está.
+1583 Mmm. Entonces, ¿a quién te enfrentas?
+1584 ¿A quién te enfrentas?||@12Yashichi@110Sasuke y Hanzo
+1585 Mm, me lo imaginaba.
+1586 Lo siento, pero tengo prisa. ¡Voy a acabar rápido!
+1587 ¡Hmph! ¡No caeremos tan fácil!
+1588 ¡Sí, no perderemos!
+1589 Je... ¡Así que me eliges a mí! ¡Nuestra batalla es el destino!
+1590 No, es que pensé que uno sería más rápido que dos...
+1591 ¡¿Qué?! ¡¿Dices que soy más débil que Sasuke y Hanzo?!
+1592 ¡Me da igual quién sea, pero apúrate! ¡Tengo prisa!
+1593 ¡Grrr! ¡¿Cómo te atreves?!
+1594 ¡Tch! ¡Fallé...!
+1595 ¿Y bien? ¿Todavía quieres más?
+1596 ¡Agh...!
+1597 (¡Si esto sigue así, Mirmo se quedará con la Estrella de los Deseos...!)
+1598 (¡¿Qué hago...?!)
+1599 ¡Estuviste increíble, Mirmo!
+1600 (¡Ajá! ¡Aquí hay alguien que me viene perfecto!)
+1601 Ya, ya... Me voy a casa...
+1602 ¡Ja! ¡Así me gusta!
+1603 ¡Y me la llevo a ella!
+1604 ¡R-Rirumu!
+1605 ¡Mirmo!
+1606 ¡Rirumu!
+1607 ¡Jajaja! ¡Si no te gusta, ven por mí!
+1608 ¡E-espera!
+1609 ¡Mirmo! ¡Vamos tras ellas!
+1610 ¡Sí! ¡Esa tonta...! ¡Siempre dándome problemas...!
+1611 ¡Agh...! ¡Perdí...!
+1612 ¡Jajaja! ¡Gané!
+1613 ¡La Estrella de los Deseos es mía!
+1614 ¿Y dónde está la Estrella de los Deseos?
+1615 ¿No llegará hasta la noche...?
+1616 ¡¿Qué?!
+1617 A-ah, ¿sí...?
+1618 ¡Jajaja! ¡Es una estrella, claro!
+1619 ¡Cállate! ¡Los perdedores no hablan!
+1620 ¡Agh...! ¡Rayos!
+1621 Entonces supongo que volveré en la noche...
+1622 ¡Hasta entonces, me quedo con ella!
+1623 ¡Rirumu!
+1624 ¡M-Mirmo!
+1625 ¡Desgraciada! ¡Devuélveme a Rirumu!
+1626 ¡Es mi rehén!
+1627 Si intentas quitarme la Estrella de los Deseos mientras no estoy...
+1628 ¡ella la va a pasar mal!
+1629 ¡¿Q-qué?!
+1630 ¡Cuando le haya pedido mi deseo a la Estrella de los Deseos, te la devuelvo!
+1631 ¡Hasta entonces, no me estorbes!
+1632 ¡Agh! Perdí...
+1633 ¡Ay, no, Jefe!
+1634 ¿Está bien?
+1635 Ahora dime dónde están Akumi y Rirumu.
+1636 Muy bien...
+1637 Rirumu debe estar encerrada en el castillo que hay más adelante.
+1638 ¿Un castillo? ¿Qué hace algo así por aquí?
+1639 ¿Vive ahí alguien importante?
+1640 ¡N-no puedo decir más! ¡Velo con tus propios ojos!
+1641 ¿...? ¿Qué te pasa? Estás raro, Yashichi.
+1642 ¡S-silencio! ¡Si tienes prisa, vete ya!
+1643 E-está bien. ¡Gracias, Yashichi!
+1644 ¡Gracias, Yashichi!
+1645 ¡Vamos, Kaede!
+1646 ¡¿Qué quieres?!
+1647 ¡Llévate esto!
+1648 A-ah, gracias...
+1649 De verdad estás raro, Yashichi.
+1650 ¡Vete!
+1651 ¿Q-qué?
+1652 ¡Nada, vete ya!
+1653 E-está bien... Qué raro eres.
+1654 Vámonos, Kaede.
+1655 S-sí...
+1656 Se fueron...
+1657 ¿Qué pasa, Jefe? Como dijo Mirmo, anda usted raro.
+1658 Sí, raro...
+1659 No estoy del todo seguro, pero...
+1660 ¡siento algo en ese castillo...!
+1661 ¿Cómo que algo?
+1662 ¿Qué es?
+1663 ......... No lo sé...
+1664 Mirmo...
+1665 P-perdimos...
+1666 Sí, perdimos.
+1667 Pues claro.
+1668 Si hasta a mí me cuesta trabajo Mirmo, ustedes dos no tenían cómo ganarle.
+1669 ¿Entonces por qué nos mandó?
+1670 Sí, perdimos para nada.
+1671 ¡Tontos! ¡Esto también es entrenamiento!
+1672 ¡Ay!
+1673 ¡Además, sería un fastidio ayudar a Mirmo sin pelear!
+1674 ¡Después de todo, somos sus enemigos!
+1675 ¡Y como sus enemigos, no podemos ser unos gallinas!
+1676 ¡A eso se le llama el camino del ninja!
+1677 Ya veo... ¡Qué profundo es usted, Jefe!
+1678 ¿Vamos a comer gallina?
+1679 Así que el camino del ninja es la gallina... ¡Qué difícil...!
+1680 ......... Ustedes dos aún no están listos para entenderlo...
+1681 ¡Oigan! ¡Ya díganme de una vez dónde están Akumi y Rirumu!
+1682 Este debe ser el castillo del que habló Yashichi...
+1683 D-da mucho miedo...
+1684 ¿L-lista...? ¡Vamos!
+1685 ¡Eeeh! ¡Rirumu!
+1686 ¡Rirumu! ¡Venimos a rescatarte!
+1687 ¡¿Dónde estás?! ¡Rirumu!
+1688 ¡Rirumu!
+1689 Parece que no hay nadie...
+1690 ¿De verdad estará Rirumu en este lugar?
+1691 ¡Guaah!
+1692 ¡Ay!
+1693 ¡A-Akumi! ¡¿Qué hiciste con Rirumu?!
+1694 ¡Jajaja! ¡Están muertos de miedo!
+1695 ¡Grrrr! ¡Contéstame!
+1696 ¡Rirumu está en algún lugar de este castillo!
+1697 ¡Aunque no podrás salvarla!
+1698 ¡Ja! ¡Si me pongo serio, te gano en un segundo!
+1699 ¡No es conmigo con quien vas a pelear!
+1700 ¡¿Qué?!
+1701 ¡Ja! ¡Deberías estar emocionado, Mirmo!
+1702 ¡El mismísimo Señor Dark te va a enfrentar!
+1703 ¡¿Dark?!
+1704 Es suficiente. Retrocede, Akumi.
+1705 ¡S-sí!
+1706 Je, je, je...♥ ¡Que te aplaste!
+1707 ¿Esa voz...?
+1708 ¿Q-quién está ahí? ¡Sal!
+1709 ¡Aaay!
+1710 ¡¿Q-quién eres tú?!
+1711 Oscuridad... oscuridad... pura...
+1712 ¡Aaaay! ¡Qué frase tan genial! ¡Es divino!
+1713 ¡No me importa si eres la oscuridad o lo que sea, devuélveme a Rirumu!
+1714 Si logras vencerme, la devolveré...
+1715 ¡¿De verdad?!
+1716 ¡Mirmo! ¡Tú puedes!
+1717 ¡Sí! ¡Allá voy!
+1718 Je, je, je...
+1719 ¡Mmm...!
+1720 ¡M-muy bien! ¡Gané! ¡Devuélveme a Rirumu!
+1721 Mmm... Nada mal...
+1722 Pero no es más de lo que esperaba...
+1723 Vete a casa... Ya no tengo nada que tratar contigo.
+1724 ¡Tú no, pero yo contigo sí!
+1725 ¡Ya devuélveme a Rirumu!
+1726 ¡Así es! ¡Prometiste devolverla si Mirmo ganaba!
+1727 ¿Aún no lo entiendes? Me estaba conteniendo...
+1728 ¡¿Q-qué?! ¡¿Te estabas conteniendo?!
+1729 Así es... ¡Tuve piedad de ti...!
+1730 ¡Hmph!
+1731 ¡¿Y e-eso por qué?!
+1732 Márchate... La próxima no fallaré.
+1733 ¡Aaah! ¡Cómo lo dijo, Señor Dark! ¡Qué genial!
+1734 Agh......
+1735 Kaede... tú vete a casa...
+1736 ¡¿Eh?! ¡¿Y tú, Mirmo?!
+1737 Yo......
+1738 ¡voy a vencerlo!
+1739 ¡Y-yo también te ayudo!
+1740 ¡Ni hablar! Ese tal Dark es fuerte...
+1741 No puedo pelear con él y protegerte al mismo tiempo.
+1742 Pero.........
+1743 ¡No te preocupes!
+1744 ¡Si veo que no puedo ganar, me escapo enseguida!
+1745 Está bien... ¡Ten cuidado!
+1746 ¿Qué ocurre? ¿No vas a irte a casa...?
+1747 Je... Me voy a ir...
+1748 Sabia decisión.
+1749 ¡Después de salvar a Rirumu!
+1750 ...Qué insensato...
+1751 ¡Raaaaaah!
+1752 Me pregunto si Mirmo estará bien...
+1753 Estoy preocupada...
+1754 ¡Gaaaaah!
+1755 ¡Mirmo! ¡Estás bien!
+1756 ¡Corre, Kaede!
+1757 ¡¿Eh?!
+1758 ¡No preguntes, apúrate!
+1759 ¡Agh...! ¡Es muy fuerte...!
+1760 ¡Mirmo!
+1761 Qué débil... Es una lástima que esto sea todo lo que puedes hacer...
+1762 ¡Aaay♥! ¡Señor Dark, qué genial es usted!
+1763 ¡¿Q-qué fue eso?!
+1764 Vete... ¡La próxima no fallaré...!
+1765 ¡Aaaay! ¡Divino♥! ¡Acabe con él♥!
+1766 ¡Agh...! ¡K-Kaede...!
+1767 ¡¿Q-qué pasa, Mirmo?!
+1768 ¡Tú corre...!
+1769 ¡¿Eh?! ¡¿Y tú?! ¡No puedo dejarte aquí!
+1770 ¡No creo que pueda pelear con él y protegerte al mismo tiempo...!
+1771 ¡Pero...!
+1772 ¡Me estorbas!
+1773 ¡!
+1774 ¿Eh? ¿Qué es esto? ¡¿Ya van a pelearse ustedes dos?! ¡Jajaja!
+1775 ¡¿Entendiste?! ¡Aquí nada más eres un estorbo!
+1776 E-está bien...
+1777 ¡Ya no me importas, Mirmo!
+1778 ¡Jajaja! ¡Ay, esto es buenísimo!
+1779 Je, je... Bien... Ahora puedo pelear sin preocupaciones...
+1780 ¡¿Oye, lo hiciste a propósito porque te preocupaba...?!
+1781 Je, je... ¡Si no le hablaba así, Kaede nunca se iba a ir!
+1782 Vaya... Quisiera decir que no está mal, pero...
+1783 ¿eso significa que aún piensas enfrentarme...?
+1784 ¡Ja! ¡Claro que sí!
+1785 ¡Antes solo te estaba probando! ¡Ahora sí me voy a poner serio!
+1786 Ya veo... Entonces yo también me pondré serio...
+1787 ¿Eh...? ¿Antes no ibas en serio...?
+1788 ¿Para nada?
+1789 ¿Eres idiota?
+1790 Mirmo...
+1791 Dijo que lo estorbaba porque estaba preocupado por mí...
+1792 ¡Ay...! La que está preocupada soy yo...
+1793 ¿Mirmo estará bien...?
+1794 ¡Gyaaaah!
+1795 ¡S... sí!

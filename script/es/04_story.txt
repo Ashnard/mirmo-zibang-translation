@@ -1,0 +1,507 @@
+1796 ¡Aah...! ¡Aah...! Ya que salimos, creo que estamos a salvo...
+1797 ¡Aah...! ¡Aah...! ¡¿Q-qué pasa?! ¡¿Qué sucedió?!
+1798 ¡E-es inútil...!
+1799 ¿Eh? ¿Q-qué quieres decir?
+1800 Ese tipo... ¡es una locura de fuerte...!
+1801 ¡Siento que no puedo ganarle...!
+1802 ¿T-tan fuerte es...?
+1803 Sí, apenas pude escapar...
+1804 ¡Así como estoy no puedo salvar a Rirumu...!
+1805 Rirumu...
+1806 ¿Qué hacemos...?
+1807 Si ya llegamos a esto... no queda de otra...
+1808 ¿Eh? ¿Hay algo que podamos hacer?
+1809 Sí, solo una cosa.
+1810 ¿Qué, qué? ¡¿Qué hacemos?!
+1811 La Estrella de los Deseos.
+1812 ¡Tenemos que pedirle a la Estrella de los Deseos que salve a Rirumu!
+1813 ¡Ah! ¡Claro!
+1814 ¡Todavía queda la Estrella de los Deseos!
+1815 Pero, Mirmo, ¿y tu chocolate?
+1816 ¡Eso puede esperar!
+1817 ¡Ahora tenemos que encontrar la Estrella de los Deseos cueste lo que cueste!
+1818 La verdad, preferiría darle una paliza a ese Dark yo mismo.
+1819 Me da coraje, pero no puedo... No así como estoy...
+1820 ¡Salvar a Rirumu es más importante!
+1821 ¡Tienes razón! ¡Entonces corramos al Muelle de las Estrellas!
+1822 Uf... Ya está oscurísimo.
+1823 Y todavía no hay nadie...
+1824 ¿Y si la Estrella de los Deseos ya vino y se fue...?
+1825 ¡¿Ay?! ¡Eso sería malo!
+1826 Pero no sabemos cuándo viene, así que solo nos queda esperar.
+1827 Solo podemos desear que nadie más llegue hasta aquí...
+1828 "Desear que nadie más llegue hasta aquí", mmm...
+1829 ¡Así que ese es tu deseo!
+1830 ¡Aaah!
+1831 ¿Eh? ¡¿Quién eres tú?!
+1832 A ver si adivino: tú también buscas la Estrella de los Deseos, ¿verdad?
+1833 ¿Yo?
+1834 Yo soy la Estrella de los Deseos.
+1835 Lo sabía, buscas la Estrella de los Deseos...
+1836 ...¡¿Eh?! ¿Qué acabas de decir...?
+1837 Dije que yo soy la Estrella de los Deseos.
+1838 ¡¿Quééé?! ¡¿TÚ eres la Estrella de los Deseos?!
+1839 No me gusta ese tono. ¡Debes respetar a tus mayores!
+1840 ¿Mayores...? ¿Cuántos años tiene, Estrella de los Deseos?
+1841 Unos 650, más o menos...
+1842 ¡¿Quééé?! ¡¿Tantos?!
+1843 Aunque, entre las estrellas, todavía soy un niño.
+1844 Ah, ¿sí...?
+1845 Dejando eso de lado, hace un momento dijiste
+1846 que deseas que nadie más llegue hasta aquí.
+1847 ¿Qué hago con eso?
+1848 ¡No, no, no, no! ¡N-no, eso no! ¡Olvide eso! ¡Olvídelo!
+1849 Ya veo. ¿Entonces no tienes ningún deseo?
+1850 ¡Espere, espere! ¡Sí tengo un deseo!
+1851 Ah, ¿sí?
+1852 Entonces dime tu deseo. Puedo cumplir casi cualquier cosa.
+1853 ¡¿De verdad?! ¡Entonces salve a Rirumu!
+1854 ¡La tienen encerrada en el castillo de un tipo que se llama Dark!
+1855 ¡Yo también se lo pido! ¡Por favor, salve a Rirumu!
+1856 Mmm... ¿Entonces quieres que traiga a esa tal Rirumu hasta aquí?
+1857 ¡Órale! ¡¿Puede hacer eso?!
+1858 Por supuesto. Espera un momento.
+1859 Ahora haré el ritual de oración.
+1860 ¡Gracias, Estrella de los Deseos!
+1861 ¡Hmph!
+1862 ¡Mmmmm...!
+1863 No se puede...
+1864 ¡¿C... cómo que no se puede?!
+1865 ¡¿Quiere decir que no podemos salvar a Rirumu?!
+1866 No, no es eso.
+1867 La pusieron dentro de una barrera y no puedo alcanzarla.
+1868 ¡¿Q-quééé?! ¡¿Entonces qué va a pasar con Rirumu?!
+1869 ¡¿No hay otra manera?!
+1870 ¡Entonces deme más poder!
+1871 ¡Venceré a ese Dark y recuperaré a Rirumu!
+1872 Eso sí puede hacerlo, ¡¿verdad?!
+1873 Puedo, pero no te daría mucho más poder.
+1874 ¿P-por qué no?
+1875 Verás, la verdad es que mi poder no es tan grande.
+1876 Aunque te diera más poder, quedarías casi igual que ahora.
+1877 ¡¿Q-quééé?! ¡Entonces no hay forma de salvar a Rirumu!
+1878 N-no puede ser... ¡Con todo lo que pasamos para llegar hasta aquí...!
+1879 ¡Es un fraude!
+1880 ¡Oiga! ¡Diga algo!
+1881 Este, ¡¿Estrella de los Deseos?!
+1882 ¡Oiga! ¡¿Me está escuchando?!
+1883 ¡Aaah, ya cállense!
+1884 ¡Guaah! ¡¿Qué onda?!
+1885 ¡Me quedo calladito escuchándolos y miren nomás lo que me dicen!
+1886 ¡¿Les ofrezco cumplirles un deseo gratis y, como no puedo, me arman un berrinche?!
+1887 ¿Así son los muglox de ahora? ¿Eh? ¿Se les zafó un tornillo?
+1888 ¡¿Se les zafó un tornillo o qué?!
+1889 ¡¿Q-qué le pasa a este tipo...?!
+1890 T-tengo miedo...
+1891 Disculpen. Es que él se enoja muy rápido.
+1892 Ya, ya, Ura. Los estás asustando.
+1893 ¡¿Qué cosas dices, Omote?! A estos que nomás andan pidiéndoles ayuda a los demás...
+1894 ¡no los aguanto!
+1895 Estás negando por completo nuestra razón de existir, ¿sabes?
+1896 Su deseo es salvar a alguien más. No es un deseo malvado.
+1897 Ya sé, ya sé, tampoco soy un monstruo. ¡Ya lo tengo todo pensado!
+1898 ¿Quieres decir que piensas hacer... eso...?
+1899 ¡Vamos a hacerlo!
+1900 Está haciendo un numerito cómico él solito...
+1901 Así que así es la Estrella de los Deseos... Qué rara...
+1902 ¡Oye! ¡Tú, el de ahí! Este... ¡el azul!
+1903 ¡¿Cómo que "el azul"?! ¡Soy Mirmo!
+1904 Muy bien, Mirmo. ¡Te voy a decir cómo cumplir tu deseo!
+1905 ¡¿Qué?! ¡¿Hay una manera?!
+1906 Sí, es como un truco secreto.
+1907 Lo malo es que tienes que pasar una pequeña prueba.
+1908 ¿Una prueba...? ¿Como un examen?
+1909 Ajá. Ahí nos vas a mostrar qué tan fuerte es tu deseo.
+1910 ¿Qué tan fuerte es mi deseo...?
+1911 Eso mero. Entre más fuerte sea tu deseo, más poder te podemos dar.
+1912 Pero si tu deseo es débil, casi no vas a cambiar...
+1913 No, hasta podrías quedar más débil que ahora.
+1914 O sea que seré tan fuerte como sea mi deseo...
+1915 ¿Y bien? Es como una apuesta. ¡¿Le entras...?!
+1916 ¡Sí, entendido!
+1917 No te voy a obligar.
+1918 ¡¿Qué dice?! ¡Claro que lo voy a hacer!
+1919 ...¿Seguro?
+1920 ¡Sí! ¡Haré la prueba!
+1921 ¡Bien dicho!
+1922 ¡Mirmo! ¡Tú puedes!
+1923 ¡Entonces, que comience la prueba!
+1924 ¡Aquí vamos!
+1925 ¡Guaah! ¡¿Q-qué es esto?!
+1926 ¡Aaaay!
+1927 ¡M-me está tragando!
+1928 Mirmo... ¡se lo tragó!
+1929 ¡No te preocupes!
+1930 Mirmo se fue a otro lugar para hacer la prueba.
+1931 ¿A otro lugar?
+1932 Sí. Voy a empezar la prueba, así que discúlpame un rato.
+1933 S-sí.
+1934 Espera ahí hasta que termine la prueba.
+1935 Ah, y pase lo que pase, por favor no me despiertes.
+1936 Mirmo ya no podría regresar.
+1937 ¡¿Eh?! ¡S-sí, entendido!
+1938 Guau... Qué cara...
+1939 Mirmo... ¡échale ganas! ¡Yo también lo deseo por ti!
+1940 ¿Tú eres la de Mirmo...?
+1941 ¡T-tú eres...!
+1942 ¡¿Oye, no me digas que todavía buscas la Estrella de los Deseos...?!
+1943 ¡N-no, claro que no...!
+1944 ¡¿Entonces qué haces en un lugar como este?!
+1945 Este... pues...
+1946 ¡¿Dónde está Mirmo?! ¡Siempre anda contigo!
+1947 Pues, este... Está en casa, dormido...
+1948 ¿Eh? ¿Quién es este feo?
+1949 Uy... ¡Qué cara tan espantosa tiene...!
+1950 ¡E-este...! ¡Salió a correr, se cansó y se quedó dormido!
+1951 Mmm... Bueno, ¿a quién le importa ese?
+1952 (Uf... Por poco... Sería terrible si supiera que es la Estrella de los Deseos.)
+1953 En fin... ¿ya llegó la Estrella de los Deseos?
+1954 ¿P-parece que no...?
+1955 ¿...?
+1956 Te estás portando muy sospechosa.
+1957 ¡N-no, para nada!
+1958 ¿De veras? ¡Entonces ponte este Lápiz Labial de la Verdad!
+1959 ¡¿Quééé?!
+1960 (¡¿Qué hago?! ¡Si me pongo el Labial de la Verdad, voy a contar todos los secretos!)
+1961 ¿Qué pasa? ¡Si no tienes nada que ocultar, te lo puedes poner!
+1962 En este momento, lo mejor es...
+1963 ¡correr!
+1964 ¡Oye! ¡Espera!
+1965 ¡Hmph! ¿De verdad crees que alguien como tú puede detenerme?
+1966 Mi hermano siempre te gana...
+1967 ¿por qué te haces el valiente?
+1968 ¡¿Qué dijiste?!
+1969 Vamos, Azumi, ya no sigamos con esto.
+1970 ¡El que debería dejarlo eres tú!
+1971 ¡No puedo!
+1972 ¡Voy a usar el poder de la Estrella de los Deseos para acercarme a Kaede!
+1973 ¡Y yo voy a hacer que Setsu y yo estemos locamente enamorados!
+1974 ¡Vamos a decidirlo, Murumo!
+1975 ¡Hecho!
+1976 ¡No voy a perder!
+1977 ¡¿Kaede?!
+1978 ¡Kaede!
+1979 ¡Todos... corran!
+1980 ¡¿De qué hablas?! Justo iba a enfrentarme a Kaoru...
+1981 ¡! ¡Akumi! ¡¿Qué quieres?!
+1982 ¿Qué? ¿Ustedes también buscan la Estrella de los Deseos?
+1983 ¡Así es! ¡Y tú nunca la tendrás!
+1984 ¡Qué divertido! ¡Los enfrentaré a todos a la vez!
+1985 ¡No nos subestimes! ¡Nosotros somos más que tú!
+1986 ¡Hmph! ¡Por más tontos que se junten, siguen siendo tontos!
+1987 Bueno, es verdad que ustedes son unos tontos.
+1988 ¿Qué dices? ¡Tú también eres tonta!
+1989 ¿Eh? ¿Qué dijiste...?
+1990 ¡Que tú también eres tonta!
+1991 ¡Yashichi! ¡Atácala!
+1992 ¡S-sí, señorita!
+1993 ¡Yo también ayudo!
+1994 Je, je, je...
+1995 ¡Allá voy!
+1996 ¿Ese sonido...?
+1997 ¿Qué? ¿Qué pasa?
+1998 ¡Gr... agh...!
+1999 ¿Q... qué es esto...?
+2000 ¡Oye! ¡Yashichi! ¡¿Qué tienes?!
+2001 ¡N-no puedo mover el cuerpo...!
+2002 ¡Y-yo tampoco...!
+2003 ¡¿Q-qué está pasando?!
+2004 ¡Jajaja!
+2005 ¿Saori...?
+2006 ¡¿Qué hace Saori en un lugar como este?!
+2007 Saori... Estás... un poco rara.
+2008 ¡Maldición! ¡No me puedo mover!
+2009 ¡Jajaja!
+2010 ¡Akumi Zibang!
+2011 ¡Aaaaah!
+2012 ¡Muévete, muévete, muévete, muévete, muévete, muévete, muévete, muévete!
+2013 ¡Uf!
+2014 ¡Yashichi!
+2015 ¡Murumo!
+2016 ¡M-Murumo!
+2017 ¡Jajaja! ¡Ya ven, son unos tontos!
+2018 ¡Siguen ustedes!
+2019 ¡Tch! ¡Corran!
+2020 ¡P-pero...!
+2021 ¡No puedo dejar aquí a Murumo!
+2022 ¡No seas tonto! ¡Si nos atrapan a todos, nadie podrá salvarlo!
+2023 ¡Vámonos!
+2024 ¡Ah, espera!
+2025 ¡Ya dejen de andar corriendo!
+2026 ¡Mi cuerpo...!
+2027 ¡¿No se mueve...?!
+2028 ¡¿Ah... ay, no...?!
+2029 ¡Ahora sí, ríndanse!
+2030 ¡Estoy acabada...!
+2031 Aku-Aku... Akumi...
+2032 ¡¿Guah?!
+2033 Setsu♥
+2034 ¡¿Estás bien?!
+2035 Ayyy... ¡¿Quién eres tú?! Si te metes en mi camino...
+2036 ¡Saori! ¡Atácalo!
+2037 ¿Saori...? ¿Qué haces aquí...?
+2038 ¡Detente! ¡Saori!
+2039 ¡Setsu! ¡Creo que están controlando a Saori!
+2040 ¡Por favor, sálvala!
+2041 ¡Ya veo...!
+2042 Saori... Lo siento... ¡Vamos!
+2043 Lo siento... Duerme un rato, por favor.
+2044 Set...
+2045 ¡Setsuuu♥! ¡Tuve muchísimo miedo♥!
+2046 ¡O-oye, Azumi! ¡¿Qué haces?! ¡Quítatele de encima!
+2047 ¡Rayos...!
+2048 ¡Ahora sí! ¡¿Por qué no te rindes de una vez?!
+2049 ¿Eh? ¿Y por qué me voy a rendir?
+2050 ¡Setsu está con nosotros! ¡Y somos más!
+2051 ¿Y qué pueden hacer? ¡Son simples humanos que ni siquiera saben usar magia!
+2052 Además, ¡todavía me queda un aliado!
+2053 ¡Ve! ¡Jalousy!
+2054 ¡Miauuu!
+2055 ¡Ay! ¡Todos! ¡Corran!
+2056 ¡Sí!
+2057 ¡Ah! ¡Esperen!
+2058 Ay, ay, ay...
+2059 ¿Qué es este lugar? ¿Dónde estoy?
+2060 Jajaja. ¿Te sorprendiste?
+2061 Es natural. Esta es otra dimensión.
+2062 ¡USTED es quien me sorprendió!
+2063 ¿Mm? Ya veo... Disculpa.
+2064 Entonces, comencemos la prueba.
+2065 ¡S-sí...! ¡Estoy listo!
+2066 ¡Ja!
+2067 ¡Eh!
+2068 ¡Y upa!
+2069 ¡Y va!
+2070 ¡Y aúpa!
+2071 Uf...
+2072 Qué gritos tan anticuados...
+2073 ¿Nada más tengo que imitarlo? Me da un poco de pena...
+2074 ¿De qué hablas? Ese fue mi baile de calentamiento.
+2075 ¿Eh? ¿No era eso?
+2076 Entiendo que estés impaciente, pero espera un momento, por favor.
+2077 ¡N-no estoy impaciente!
+2078 ¡Mm! Parece que ya llegó.
+2079 ¿Eh?
+2080 ¿? ¿Quién?
+2081 ¡¿Rirumu?!
+2082 ¿Qué haces aquí...?
+2083 ¿Mirmo? ¿Qué pasa?
+2084 Esta Rirumu está hecha de todos los recuerdos que hay en tu corazón.
+2085 En otras palabras, es una ilusión que creaste tú mismo.
+2086 La Rirumu de mi corazón...
+2087 Así es.
+2088 ¡Mirmo, debes enfrentarte a esa Rirumu en un duelo de Orbes Mágicos!
+2089 ¡¿Qué?!
+2090 Enfréntate a Rirumu en un duelo de Orbes Mágicos. Esa es tu primera prueba.
+2091 Contra Rirumu...
+2092 ¿Qué pasa? Hoy estás muy raro, Mirmo.
+2093 (Esta es... solo mi imagen de ella... ¡No es real!)
+2094 (¡La verdadera Rirumu podría estar sufriendo mucho más que esto...!)
+2095 (¡No tengo tiempo para dudar!)
+2096 ¡Rirumu, perdóname! ¡Vamos!
+2097 Sí, es para salvarme... ¡Eso me hace feliz, Mirmo!
+2098 Rirumu...
+2099 Oh... Qué buena chica es.
+2100 ¡Entonces, comencemos!
+2101 Mirmo... Te estaré esperando...
+2102 ¡Listo, lo logré!
+2103 Sí, bien hecho. Entonces pasemos a la segunda prueba.
+2104 Mirmo, ¿por qué quieres más poder?
+2105 ¡¿N-no es obvio?! ¡Para vencer a Dark!
+2106 ¿Eso es verdad?
+2107 ¡C-claro! ¡¿Para qué más?!
+2108 ...Lo siento, pero en ese caso no puedo darte más poder...
+2109 ¡¿P-por qué no?!
+2110 Te lo dijimos antes de venir aquí: "Muéstranos qué tan fuerte es tu deseo"...
+2111 No sentí la fuerza de un deseo en lo que acabas de decir...
+2112 Si no dices lo que sientes de verdad, no puedes tener un deseo fuerte.
+2113 Agh...
+2114 ¡Ahora dime la verdadera razón...!
+2115 N-no... Yo solo... quiero vencer a Dark...
+2116 ¡Gaaaah! ¡Me desesperas!
+2117 ¡Sé hombre y ya suéltalo!
+2118 ¡¿O quieres que mejor me vaya?!
+2119 ¡No, no, no...! ¡Espere, espere!
+2120 ¡¿Qué?! ¡¿Ya se te antojó hablar?!
+2121 ¡E-es que no puedo evitarlo...!
+2122 Ya me voy.
+2123 ¡Está bien! ¡Está bien! ¡Lo digo, lo digo! ¡Se lo voy a decir!
+2124 ¡Eso, a ver! ¡Dime fuerte y claro por qué quieres más poder!
+2125 Yo...
+2126 ¿Tú?
+2127 ¡Quiero salvar a Rirumuuu!
+2128 ¡Bien dicho! ¡Ese deseo! ¡Te lo cumplo!
+2129 ¡Aah...! ¡Aah...! ¿D-de verdad...?
+2130 ¡Sí, fue un deseo buenísimo! ¡Hasta a mí me llegó al corazón!
+2131 ¡Toma, llévate esto! ¡Es tuyo!
+2132 ¡G-gracias!
+2133 Fue un deseo maravilloso. Ahora te regresaré a tu mundo...
+2134 ¡¿Q-qué es esta apariencia...?!
+2135 Pero...
+2136 ¡qué genial se ve!
+2137 ¡Y siento un poder increíble!
+2138 Sí. Te queda muy bien.
+2139 ¡Gracias, Estrella de los Deseos! ¡Ahora siento que puedo vencer a Dark!
+2140 ¡Me voy derechito al castillo de Dark!
+2141 Espera, Mirmo.
+2142 ¿Mm? ¿Qué pasa?
+2143 Estaban atacando a tus amigos allá abajo.
+2144 ¡¿Quééé?! ¡¿Y eso por qué?!
+2145 Yo tampoco sé mucho, pero peleaban con una muglox vestida de negro.
+2146 ¡Tiene que ser Akumi! ¡Esa desgraciada...!
+2147 Será mejor que te apures.
+2148 ¡Sí! ¡Nos vemos!
+2149 Ya no... Ya no puedo correr...
+2150 ¡Resiste!
+2151 ¡N-no se preocupen por mí...! ¡Setsu, sigue tú...!
+2152 Está bien... ¡Lo siento...!
+2153 ¡Cuídate!
+2154 Azumi... ¡nunca...
+2155 te olvidaremos!
+2156 ¿Eh? ¡¿O-oigan, esperen...?!
+2157 ¡E-espérenmeee!
+2158 ¡Aah, aah...! Yo tampoco puedo correr más...
+2159 ¡Uf! ¡Uf! Y-yo no... ¡Ya no puedo más...!
+2160 ¡L-las dos...!
+2161 No queda de otra. ¡Tenemos que proteger a Kaede y a Azumi!
+2162 ¡S-sí...!
+2163 ¡Jajaja! ¡Por fin se rindieron!
+2164 ¡Fssss!
+2165 ¡Aaaay!
+2166 ¿Q-qué? ¡¿Qué pasó?!
+2167 ¿Miau? ¿Miau?
+2168 ¿Qué es esto...?
+2169 Guaaau...
+2170 Qué hermoso...
+2171 ¡Tú eres mucho más hermosa, Kaede!
+2172 (¿Ya habrá terminado la prueba de Mirmo...?)
+2173 ¿Eh? Kaoru, ¿dijiste algo?
+2174 No, nada...
+2175 Es el tipo de hace rato... ¡Todavía está aquí!
+2176 El deseo se ha cumplido...
+2177 ¡Gracias!
+2178 Entonces, me retiro.
+2179 Dudo que volvamos a vernos, pero...
+2180 ¡que la gloria sea contigo!
+2181 ¡O-oigan! Ese tipo raro que se fue volando...
+2182 dijo algo extraño...
+2183 ¿Algo de que se cumplió un deseo...?
+2184 ¿No me digan que esa era la Estrella de los Deseos...?
+2185 ¡¿Q-quééé?! ¡Tú... tú sí me engañaste!
+2186 J-jajaja...
+2187 ¡N-nunca te lo perdonaré!
+2188 ¡Jalousy! ¡Atácalos!
+2189 ¡Miaauuu!
+2190 ¡Alto ahí!
+2191 ¡¿Y a-ahora qué?!
+2192 "Cuando la Estrella de los|  Deseos caiga en el mundo|  muglox, se hará realidad..."
+2193 "Con blancas alas|  brillantes..."
+2194 "descenderá sobre un|  campo dorado..."
+2195 Es igual que la profecía...
+2196 ¡¿Q-quién eres tú?! ¡¿Qué quieres?!
+2197 ...Mi nombre es...
+2198 ¿Mi nombre es...?
+2199 ¡Súper Mirmo!
+2200 ¡¿Mirmo?! ¡¿Eres tú, Mirmo?!
+2201 ¡Sí, perdón por hacerlos esperar!
+2202 ¡¿Entonces funcionó?!
+2203 ¡Sí! ¡Salió perfecto!
+2204 ¡Entonces lo de "con blancas alas brillantes" era por Mirmo...!
+2205 ¿Mm? ¿Qué hacen aquí Setsu y los demás?
+2206 Pues... Murumo y Yashichi también estaban, ¡pero Saori los atrapó...!
+2207 ¡Y luego Setsu detuvo a Saori...!
+2208 ¡Y luego Akumi sacó un gatote enorme!
+2209 No tengo ni idea de lo que estás diciendo...
+2210 ¡Bueno! ¡Solo tienes que vencerlas!
+2211 ¡Entendido! ¡Eso sí lo entiendo!
+2212 ¡Oye, Akumi! ¡Parece que hiciste lo que quisiste mientras yo no estaba!
+2213 ¡No te lo perdonaré! ¡Prepárate!
+2214 ¡H-hmph! Y yo que me preguntaba quién era. Solo es el feo de Mirmo...
+2215 ¡No te creas mucho solo porque te ves un poco más guapo!
+2216 ¡Ve, Jalousy! ¡Acaba con Mirmo!
+2217 ¡Miaaauuu!
+2218 ¡Es Nekora!
+2219 Miau...
+2220 ¿Se llama Nekora? ¡Qué linda!
+2221 Ay, se fue...
+2222 ¡Eso no importa, Mirmo! ¡Eres increíble!
+2223 Sí... Se siente que tu magia aumentó muchísimo.
+2224 Así es. ¡Hasta yo siento cómo me brota un poder increíble!
+2225 T-tú... ¡¿Pues qué deseo pediste?!
+2226 ¡Pedí más poder para vencer a Dark!
+2227 ¡¿Qué?! ¡¿Vencer al Señor Dark?!
+2228 ¡N-no te dejaré!
+2229 ¡Ríndete, Akumi! ¡Ya no eres rival para mí!
+2230 ¡C-cállate! ¡No te dejaré llegar al Señor Dark!
+2231 ¡Tch! Ni modo. ¡Vamos!
+2232 ¡Allá voy!
+2233 ¡Rayos!
+2234 (¡No tengo ninguna oportunidad contra él...!)
+2235 (¡Mejor se lo dejo al Señor Dark...!)
+2236 ¡S-Señor Dark!
+2237 ¡Espera!
+2238 ¡Se escapó...! ¡¿Qué hacemos...?!
+2239 Me preocupa Saori, así que iré a ver cómo está.
+2240 ¡Es cierto! ¡Murumo también está allá!
+2241 Lo atraparon junto con Yashichi...
+2242 Ya veo...
+2243 Bueno, vamos todos a rescatar a Saori, Murumo y Yashichi.
+2244 ¡Espérenme!
+2245 ¡Allá voy...!
+2246 ¡Oye! ¡Tú! ¡Dark! ¡Ya regresé!
+2247 ¡¿Mm?!
+2248 Hmph...
+2249 Como polilla que vuela hacia el fuego...
+2250 ¡No soy una polilla!
+2251 Je, je, je...
+2252 Muy bien... Esta vez no te dejaré escapar...
+2253 ¡Esta vez no voy a huir! ¡Voy a vencerte y a salvar a Rirumu!
+2254 Te arrojaré a la oscuridad... A la oscuridad eterna...
+2255 ¡Tú y tus palabras rebuscadas! ¡Allá voy!
+2256 Saborea... la más exquisita oscuridad...
+2257 ¡I-imposible...!
+2258 ¡L-lo logré!
+2259 ¡Gaaaah!
+2260 ¡¿D-dónde está Rirumu...?!
+2261 ¡Eeeh! ¡Rirumu!
+2262 ¡Rirumu!
+2263 ¡Aquí estoy, Mirmo!
+2264 ¡¿Estás bien?!
+2265 ¡Claro que sí!
+2266 ¡Mirmo! ¿Qué te pasó? ¡Te ves...!
+2267 ¿Qué te parece? Genial, ¿no?
+2268 ¡Sí! ¡Te ves maravilloso!
+2269 Bueno, pasaron muchísimas cosas...
+2270 ¡A-anda, regresemos con los demás!
+2271 ¡Sí!
+2272 Ji, ji, ji...♥
+2273 ¿Qué? Me das miedo.
+2274 Que me lleves así en tus brazos... ¡es como un sueño, Mirmo!
+2275 ¡S-solo lo hago porque dijiste que estabas lastimada...!
+2276 Ji, ji, ji... Quisiera quedarme así para siempre...♥
+2277 ¡¿Q-qué dices?! ¡No, gracias...!
+2278 ¿Oh...?
+2279 ¡Guaaah!
+2280 ¡Aaaay!
+2281 ¿Mirmo estará bien...?
+2282 Seguro que sí. Su magia había aumentado de una forma increíble.
+2283 Oye, Kaede, ¿todavía no llegamos? Ya me estoy cansando, ¿sabes?
+2284 Sí, creo que ya falta poco.
+2285 ¡Si voy contigo, Kaede, podría caminar por siempre!
+2286 No puedo creer que mi hermano tenga más poder...
+2287 ¡Me da un poco de coraje!
+2288 ¡Je! ¡Eso quiere decir que Mirmo por fin está a mi altura!
+2289 ¡Aaah, ja, ja, ja!
+2290 Pero si siempre te gana...
+2291 ¡¿Qué dijiste?!
+2292 Es la pura verdad... ¿no es así, Yaaashichi?
+2293 ¡E-entrenaré más duro...!
+2294 Bueno... Es una lástima que Mirmo se haya quedado con la Estrella de los Deseos,
+2295 pero pensándolo bien, Setsu y yo ya estamos tan enamorados
+2296 que ni la necesitaba♥
+2297 ¡Oye! ¡¿Cómo que enamorados?!
+2298 ¡Con solo vernos se nota!
+2299 ¡No se nota nada! ¡Quítatele de encima!
+2300 ¡...!
+2301 Esa voz...
+2302 ¡¿Qué significa esto?!

@@ -1,0 +1,472 @@
+827 Así es... L-lo siento, Mirmo, pero...
+828 soy yo quien va a cumplir su deseo...
+829 ¡Voy a c-corregir esta personalidad que tengo...!
+830 ¡Gavin! ¡No te dejaré!
+831 E... entonces, un duelo...
+832 Lo sabía... No tengo remedio...
+833 Haga lo que haga... seguro que lo arruino...
+834 ¡Me quedaré con esta personalidad tan triste para siempre...!
+835 ¡¿Y eso qué tiene de malo?!
+836 ¿Eh? ¿Qué quieres decir...?
+837 ¡A mí me caes bien así como eres, Gavin! ¡Eres muy bueno!
+838 Y a Vike, a Peta y a Mambo también...
+839 ¡Seguro que a todos les caes bien así como eres!
+840 ¡A mí también me caes bien así como eres, Gavin!
+841 ¡Y a mí también!
+842 Ah...
+843 ¡Así que no tienes que corregir tu personalidad, Gavin!
+844 ¿D... de verdad...?
+845 ¡Sí!
+846 Ay, qué bueno... Qué alivio...
+847 Yo estaba seguro de que todos me odiaban y nadie me iba a hacer caso nunca...
+848 y me iba a morir, triste y solo...
+849 ¡E-eso no va a pasar!
+850 ¡G-gracias...! Creo que todavía hay esperanza para mí...
+851 Bueno, me voy a casa... Suerte a todos...
+852 ¡Sí, gracias!
+853 ¡Bueno, esperemos aquí la Estrella de los Deseos!
+854 ¿Eh? ¿Qué hacen ustedes aquí?
+855 ¡Anna! ¡¿Y TÚ qué haces aquí?!
+856 Necesito hierba dorada para un experimento, así que vine a cortar un poco.
+857 Ah, ya veo...
+858 Yo creía que tú también venías a buscar la Estrella de los Deseos, Anna.
+859 No la estoy buscando. ¿Por qué?
+860 Desciframos la profecía y descubrimos que la Estrella de los Deseos vendrá aquí.
+861 Eres muy lista, Anna. ¡Pensamos que tú también estabas aquí por eso!
+862 ¿De qué hablan? La Estrella de los Deseos no va a venir aquí, ¿saben?
+863 ¡¿Q-qué?! ¡¿No va a venir?!
+864 Todos hablaban de eso, así que me dio curiosidad y lo investigué...
+865 Un libro decía que la Estrella de los Deseos llega a un lugar alto, ¿sabían?
+866 ¡¿D... de veras?!
+867 Sí, no hay duda.
+868 ¡No puede ser! ¡Entonces todo esto fue una pérdida de tiempo!
+869 ¡Oye, Anna! ¿El libro decía adónde llegará la Estrella de los Deseos?
+870 No decía exactamente dónde.
+871 Lo único que decía era... que llega a un lugar alto.
+872 ¡Un lugar alto por aquí es el Monte Parfait Mixto! ¡Vamos a ver!
+873 ¡Sí, vamos!
+874 ¡Anna! ¡Muchas gracias!
+875 Ah, esperen...
+876 Hay un lugar todavía más alto, pero...
+877 ¡Bueno, qué más da!
+878 ¡Miren! ¡Es Mambo, el ridículo!
+879 ¡¿Mirmo?!
+880 ¡¿Y eso a qué viene?! ¡No me digas ridículo!
+881 ¡Ay, no te lo tomes a pecho!
+882 ¡Claro que me lo tomo a pecho!
+883 Eres ridículo porque cualquier cosita te molesta.
+884 Si alguien te dice "ridículo" apenas te ve,
+885 ¡claro que te va a molestar!
+886 Es cierto, Mirmo. ¡Pobre Mambo!
+887 ¡Eso no fue nada amable!
+888 ¡P-pero...! ¡Era una broma...!
+889 ¡Lero, lero! ¡Ya te regañaron!
+890 ¡No te pases!
+891 ¡Aaaaay!
+892 ...............
+893 ¡¿Q-qué es esa mirada?!
+894 Eres tan ridículo...
+895 ¡Gaaah!
+896 T-tan ridículo...
+897 ¿M-me habré pasado un poco...?
+898 ¡Q-qué malos son todos...!
+899 ¡Ah...! ¡P-perdón, Mambo! ¡E-es que...
+900 me hiciste enojar mucho...!
+901 ¡Mirmo!
+902 ¡Ño, jo, jo, jo!
+903 ¡¿Q-qué vienes a hacer aquí?! ¡¿Quieres algo de mí?!
+904 ¡No, nada!
+905 Tenemos prisa. ¡Estamos buscando algo!
+906 ¿Buscando algo? ¿Qué buscan?
+907 Vamos, en el mundo muglox ahora mismo todos hablan de la Estrella...
+908 ¡Aaah! ¡Espera, espera!
+909 ¿Q... qué...?
+910 ¡Voy a adivinar qué es!
+911 Míralo, qué creído...
+912 Vámonos, Kaede, Rirumu.
+913 ¡E-esperen!
+914 ¡D... dije que esperaran, ¿no?!
+915 ¿Qué quieres? Tenemos prisa...
+916 Buscan la Estrella de los Deseos, ¿verdad?
+917 Sí. Todo el mundo muglox anda como loco por la Estrella de los Deseos.
+918 Oye, ¿tú también buscas la Estrella de los Deseos, Mambo?
+919 No. ¡Yo no creo en ninguna Estrella de los Deseos!
+920 Vaya, qué sorpresa...
+921 ¿Qué cosa?
+922 Pensé que dirías: "¡Yo seré quien encuentre la Estrella de los Deseos!"
+923 y que estarías más emocionado que nadie...
+924 Yo también lo pensé.
+925 Yo también.
+926 ¡¿Y eso qué quiere decir?! ¡Claro que no!
+927 Bueno, si no te interesa la Estrella de los Deseos, está bien.
+928 Por cierto, ¿conoces algún lugar alto por aquí?
+929 Solo se nos ocurre el Monte Parfait Mixto.
+930 Mirmo, ¿acaso no pones atención en clase? Eso ya nos lo enseñaron, ¿sabes?
+931 ¡C-cállate!
+932 ¡He estado en el mundo humano, así que casi no he ido a clases!
+933 ¡Jajaja! ¡¿Ni siquiera sabes eso?! ¡Qué ridículo eres, Mirmo!
+934 ¡No me digas ridículooo!
+935 ¡Jajaja! ¡Por supuesto que conozco un lugar más alto que el Monte Parfait Mixto!
+936 ¡¿Q-qué?! ¡¿De verdad?! ¡Dinos!
+937 ¡Bueno! ¡Pero...!
+938 ¡Solo si me ganas en los Orbes Mágicos!
+939 ¡Grrr! ¡Ya deja de darte aires! ¡Hecho!
+940 ¡¿Qué tal?! ¡Gané!
+941 R-rayos...
+942 Y tanto que presumía...
+943 Ay... Qué ridículo.
+944 ¡No me digan ridículo!
+945 ¡Ahora sí! ¡Dinos cuál es el lugar más alto que el Monte Parfait Mixto!
+946 S-supongo que no me queda de otra. ¡Se los diré...!
+947 Presumes mucho para haber perdido...
+948 El lugar más alto por aquí es...
+949 Sí, sí, ¿cuál?
+950 ¡El Cielomar!
+951 ¿El cielo? O sea, ¿allá arriba?
+952 ¡No! ¡El CieloMAR! ¡Es un mar que está en el cielo!
+953 ¡¿Quééé?! ¿Hay un mar en el cielo? ¡Qué raro!
+954 El Cielomar, ¿eh...?
+955 ¿Y cómo llegamos?
+956 Hay un camino por la montaña y otro por el bosque, pero...
+957 ¡no tengo idea de cuál es mejor! ¡Jajaja!
+958 ...¿Por qué tienes que presumir hasta de eso?
+959 ¡Bueno, quedé de jugar con Peta, así que me voy!
+960 ¡Sí, gracias, Mambo!
+961 Entonces, Mirmo, ¿por dónde vamos?
+962 Mmm... ¿Por dónde será mejor...?
+963 ¿Qué camino tomas?||@12La montaña@120El bosque
+964 ¡Muy bien! ¡Vamos por el bosque!
+965 ¡Muy bien! ¡Vamos por la montaña!
+966 ¡Hola, Vike!
+967 Vaya, vaya, si son Mirmo, Rirumu y Kaede. Qué tal.
+968 ¡Hola!
+969 ¡Hola!
+970 ¡Qué casualidad encontrarte en un lugar así!
+971 Verán, estoy buscando la Estrella de los Deseos
+972 y se me ocurrió que podría llegar a un lugar alto.
+973 Por eso voy al Cielomar cruzando esta montaña.
+974 ¡Así que tú también buscas la Estrella de los Deseos, Vike!
+975 ...Entonces, ¿ustedes también la buscan, Mirmo?
+976 ¡Sí, para pedir chocolate para toda la vida!
+977 Yo esperaba que me hiciera todavía más hermoso.
+978 Yo creo que ya eres bastante hermoso, Vike.
+979 Je... Eso ya lo sé...
+980 Pero ¿será posible que llegue a ser más hermoso que ahora?
+981 Esa es la pregunta que me hice.
+982 Si la Estrella de los Deseos cumple mi deseo, seré todavía más hermoso...
+983 Y si no puede, significa que ya soy el muglox más hermoso del mundo.
+984 Busco la Estrella de los Deseos porque quiero saber cuál de las dos es.
+985 Y-ya veo...
+986 ¡Pero yo seré quien encuentre la Estrella de los Deseos! ¡No se la daré a nadie!
+987 Mmm... En ese caso...
+988 ¡Sí, vamos a decidirlo!
+989 Je... ¡Allá voy, Mirmo!
+990 Uf... De verdad eres fuerte, Mirmo...
+991 ¡Tú tampoco lo haces mal, Vike! ¡Fue un gran duelo!
+992 Perdí, pero fue divertido.
+993 ¡Yo también me divertí!
+994 Renunciaré a la Estrella de los Deseos.
+995 Lo siento...
+996 No, está bien. Pero más te vale cumplir tu deseo, Mirmo.
+997 No quiero que pierdas contra ningún otro muglox.
+998 ¡Sí, déjamelo a mí!
+999 ¡Ay! ¡Qué amistad tan apasionada! ¡Qué bonito!
+1000 ¡Sí! Qué suerte tienen los niños...
+1001 Ah, es cierto, Mirmo. Llévate esto.
+1002 ¡Órale! ¡Gracias, Vike!
+1003 Yo ya no lo necesito.
+1004 Seguro que tú le darás mejor uso, Mirmo.
+1005 ¡Lo cuidaré mucho!
+1006 Bueno, me voy a investigar poses geniales.
+1007 ¿P-poses geniales...?
+1008 ¡A-ah! ¡Cuídate!
+1009 Adiós, Mirmo, Rirumu. Y tú también, Kaede.
+1010 ¡Nos vemos!
+1011 ¡Hasta luego!
+1012 ¡Adiós, Vike!
+1013 ¡Bueno, vamos al Cielomar!
+1014 ¡Sí, Mirmo!
+1015 ¡Sí! ¡Vamos!
+1016 ¡Es Murumo! ¿Qué pasa?
+1017 Je, je, je... ¡Te estaba esperando, hermano!
+1018 ¿Qué?
+1019 ¡Voy a pedirle a la Estrella de los Deseos todos los malvaviscos que quiera!
+1020 ¡Es cierto, tú también andabas tras la Estrella de los Deseos!
+1021 ¡Tú eres mi rival más fuerte, hermano...!
+1022 ¡Y te voy a aplastar! ¡Ji, ji!
+1023 ¡No te dejaré!
+1024 ¡Prepárate!
+1025 ¡Buaaa...! ¡P-perdí...!
+1026 ¡Todavía te falta mucho!
+1027 ¡Uy, qué coraje!
+1028 Además, ¡Kaoru ya te da montones de malvaviscos!
+1029 ¡Querer más es pura glotonería!
+1030 ¿Sabes? La familia de Kaede es... ¡pobre!
+1031 ¡Si no le pido chocolate a la Estrella de los Deseos, Kaede se va a gastar todos sus ahorros!
+1032 ¡E-espera! ¡No somos tan pobres!
+1033 O sea, el dinero no me alcanza para mucho, pero...
+1034 Qué triste es eso...
+1035 ¿Verdad? Por eso, renuncia a la Estrella de los Deseos, Murumo.
+1036 Está bien. ¡Se me había olvidado que existe la gente pobre!
+1037 ¡Q-que no somos pobres!
+1038 ¡Ay, sabía que lo entenderías, Murumo!
+1039 ¡Toma, pobrecita Kaede! ¡Es para ti!
+1040 ¿Eh...? G-gracias.
+1041 ¡Aunque seas pobre, no te desanimes, Kaede! ¡Ánimo!
+1042 E-este... ¿Murumo...? No somos tan pobres...
+1043 ¡Bueno, me voy a casa a comer malvaviscos!
+1044 ¡Adiós!
+1045 ¡Nos vemos, Murumo!
+1046 ¡Adiós!
+1047 Ah, adiós...
+1048 Ahora me siento un poco miserable...
+1049 ¡Nos dio un objeto, así que qué importa!
+1050 ¡Vámonos ya!
+1051 ¡Pero es que no somos pobres!
+1052 Bueno, Kaede. Murumo es un príncipe,
+1053 así que la gente común ha de parecerle pobre.
+1054 Ah, claro. Murumo también es un príncipe... Se me había olvidado.
+1055 ¡¿Qué están haciendo?! ¡Vámonos ya!
+1056 ¡S-sí, ya voy!
+1057 ¡S-sí!
+1058 Así que este es el Cielomar...
+1059 ¡Qué bonito!
+1060 ¡Es cierto! ¡Qué lugar tan extraño!
+1061 ¡Así que este es el Cielomar!
+1062 ¡Mar azul, cielo azul, nubes blancas!
+1063 ¡Qué día tan perfecto para una excursión!
+1064 ¿De verdad va a llegar la Estrella de los Deseos a un lugar así?
+1065 ¡Bueno, preguntémosles a esos muglox de allá!
+1066 ¡Sí!
+1067 Este, disculpen...
+1068 ¡Aaaah!
+1069 ¡¿M... Mirmo?!
+1070 ¡¿Son tontos o qué?!
+1071 ¡¿Qué haces aquí?!
+1072 ¡Ja! ¡¿No es obvio?!
+1073 ¡Vine por la Estrella de los Deseos!
+1074 ¡Grrr! ¡Así que tú también andas tras ella!
+1075 ¡Pandilla Warumo! ¡No van a conseguir la Estrella de los Deseos!
+1076 ¡Ni lo sueñes! ¡Vamos a usar la Estrella de los Deseos para...!
+1077 ¿...? Usar la Estrella de los Deseos ¿para...?
+1078 ¿Qué?
+1079 ¿Para qué íbamos a usar la Estrella de los Deseos...?
+1080 Este, a ver... ¿Para qué era?
+1081 Creo que... era para vencer a alguien malvado, ¿no...?
+1082 ¡Oh! ¡Eso es!
+1083 ¡Si es alguien malvado, tiene que ser Mirmo!
+1084 Ya veo...
+1085 ¿O sea que buscamos la Estrella de los Deseos para vencer a Mirmo?
+1086 ¡Sí, debe ser eso!
+1087 ¡Ahora que lo dices, me suena!
+1088 ¡Entonces está decidido! ¡Nuestro objetivo es vencer a Mirmo con la Estrella de los Deseos!
+1089 Pero ¿no acaba de decir Mirmo que él también busca la Estrella de los Deseos?
+1090 Eso es un problema... Si Mirmo se lleva la Estrella de los Deseos...
+1091 ¡no podremos usar la Estrella de los Deseos para vencer a Mirmo...!
+1092 ¡Sería terrible! ¡Tenemos que conseguir la Estrella de los Deseos cueste lo que cueste!
+1093 ¡Muy bien! ¡Venzamos a Mirmo para poder vencer a Mirmo con la Estrella de los Deseos!
+1094 ¡Decidido!
+1095 ¡Gracias por esperar, Mirmo! ¡No tendrás la Estrella de los Deseos! ¡A duelo!
+1096 ¡De VERDAD son tontos!
+1097 ¡Allá vamos!
+1098 ¡M-maldito seas... Mirmo!
+1099 ¡Ja! ¡Así nunca conseguirán la Estrella de los Deseos!
+1100 ¡Grrr! ¡Nos las vas a pagar!
+1101 Uf... Tratar con tontos me agota...
+1102 ¡Estuviste maravilloso, Mirmo!
+1103 ¡Jajaja! ¡Buen trabajo, Mirmo!
+1104 Ahora sí...
+1105 Si esperamos aquí, ¿llegará la Estrella de los Deseos?
+1106 Yo creo que sí...
+1107 Pero el Cielomar es muy grande, ¿no?
+1108 Pues es un mar. ¿Caminamos un poco?
+1109 Sí.
+1110 ¡Aaah, ja, ja, ja! ¡Nos hiciste esperar, Mirmo!
+1111 Esa voz... ¡Yashichi!
+1112 ¡Je, je, je...! ¡Así es!
+1113 ¡Nosotros también estamos aquí!
+1114 ¡Sí, estamos aquí!
+1115 ¡¿Qué hacen aquí?! ¡Ahora estamos ocupados!
+1116 ¡No tenemos tiempo para ustedes!
+1117 ¿Eh? ¿Y Azumi?
+1118 ¡Hmph! ¡No tiene caso aliarse con una chica que no entiende el encanto de los calzones!
+1119 ¡Esta vez, lo mío con Azumi se acabó!
+1120 ¡Azumi atrapó al Jefe y lo estaba obligando a ayudarla!
+1121 ¡Sasuke y yo lo salvamos del inodoro!
+1122 ¡O-oigan! ¡Eso no tienen por qué contarlo!
+1123 ¡Si ella lo encuentra, esta vez seguro que acaba en el inodoro!
+1124 ¡Silencio! ¡E-en fin! ¡Nos llevaremos esa Estrella de los Deseos!
+1125 ¡Nos la llevaremos!
+1126 ¡Sí, nos la llevaremos!
+1127 ¡Ni hablar! ¡No les daremos la Estrella de los Deseos!
+1128 ¡Yashichi! ¡Vamos a decidirlo!
+1129 ¡Alto ahí! ¡Primero tienes que pasar sobre nosotros!
+1130 ¡Sí, sobre nosotros!
+1131 ¡Raaah! ¡Quítense de mi camino!
+1132 Mmm...
+1133 Ya caminamos bastante, pero todo se ve igual.
+1134 La profecía dice que "descenderá sobre un campo dorado",
+1135 así que pensé que habría un lugar dorado...
+1136 No veo ninguno...
+1137 ¡Aaah, ja, ja, ja! ¡Siguen con la misma cara de tontos!
+1138 ¡Akumi! ¡¿Qué haces aquí?!
+1139 ¡Hmph! ¡¿No es obvio?! ¡Vine a llevarme la Estrella de los Deseos!
+1140 ¡¿Quééé?! ¡¿Tú también?!
+1141 ¡Jaja! ¡Parece que la están pasando mal!
+1142 ¡C-cállate!
+1143 ¡Yo se las haré pasar mucho, MUCHO peor!
+1144 ¡¿Qué dijiste?!
+1145 ¡Si no les gusta, conviértanse de una vez en mis sirvientes!
+1146 ¡¿Quién querría eso?!
+1147 Bueno, esta vez lo primero es la Estrella de los Deseos. Si me estorban...
+1148 no tendré piedad, ¡¿entendido?!
+1149 ¿Mm? ¡¿Quieres decir que normalmente nos tienes piedad?!
+1150 ¡Pues a mí no me lo parece!
+1151 ¡P-pues claro! ¡No puedo romper a mis futuros sirvientes!
+1152 ¡En fin, no me estorben mientras busco la Estrella de los Deseos!
+1153 ¡Ni hablar! ¡Yo voy a conseguir la Estrella de los Deseos!
+1154 ¡Tch...! Y yo que fui tan amable de avisarles...
+1155 ¡¿Qué tiene de amable?! ¡Si eres tan amable, vete a tu casa!
+1156 ¡¿Q-quééé?!
+1157 ¡Una trata de ser buena y tú te aprovechas, enano feo...!
+1158 ¡Ya no te la voy a perdonar!
+1159 ¡¿A quién le dices feo?!
+1160 ¡Mirmo es guapo!
+1161 ¡Tú cállate, fea Rirumu!
+1162 ¡Jajaja! ¡Te dijo fea, Rirumu!
+1163 ¡Q-qué horror! ¡A una dama nunca se le dice fea...!
+1164 ¡¿Qué?! ¡¿Quieres pelear?!
+1165 ¡Nunca te lo perdonaré!
+1166 ¡¿Y yo por qué?!
+1167 ¡Ay! ¡¿Y eso por qué?!
+1168 ¡Es tu culpa por reírte cuando le dicen fea a tu propia prometida!
+1169 Tiene razón...
+1170 ¡Cállate! ¡Si es fea, es fea!
+1171 ¡¿Qué dijiste...?!
+1172 ¡Oigan! ¡Ustedes...!
+1173 ¡B-basta los dos, no peleen!
+1174 ¡Quítate, Kaede! ¡Me las va a pagar!
+1175 ¡Y a mí también!
+1176 (¡¿Qué hago...?! ¡Tengo que detenerlos...!)
+1177 (¡Ya sé, les diré que son iguales, así que deben ser buenos amigos!)
+1178 (Este......)
+1179 ¡L-los dos...!
+1180 ¡L-los dos son feos, así que deben ser muy buenos amigos!
+1181 ¡¿T-te estás burlando de nosotros?!
+1182 ¡Qué mala eres, Kaede! ¡¿Eso pensabas de nosotros?!
+1183 ¡¿Aaah?! ¡Perdón!
+1184 ¡No! ¡No quise decir eso!
+1185 ¡¿Cómo que no quisiste decir eso?!
+1186 ¡O-oigan! ¡Ustedes, no me ignoren!
+1187 ¡Cállate!
+1188 ¡Grrr! ¡¿Qué dijeron?!
+1189 ¡Aku-Aku-Akumi Zibang!
+1190 Los iba a dejar ir si no me estorbaban, pero ahora se burlan de mí...
+1191 ¡Nunca se los perdonaré!
+1192 ¡Eso digo yo! ¡Retira lo de "feo"!
+1193 ¡Sí, retíralo!
+1194 ¡Jajaja♥! ¡Los feos son feos!
+1195 ¡Raaah! ¡A duelo!
+1196 ¡Hmph! ¡Te voy a hacer llorar!
+1197 Je...
+1198 ¡Jefe! ¡Fallamos!
+1199 ¡Fallamos por completo!
+1200 ¡Tontos! ¡No hagan una pose mientras dicen eso!
+1201 ¡Yo les enseñaré cómo se hace!
+1202 ¡Ese es nuestro Jefe! ¡Qué genial!
+1203 ¡Sí, qué genial!
+1204 ¡Allá voy, Mirmo!
+1205 ¡Ven por mí!
+1206 ¡Agh...! ¡Bajé la guardia...!
+1207 ¡¿E-está bien, Jefe?!
+1208 ¡Ay, no! ¡Ay, no!
+1209 ¡¿Qué tal, Yashichi?! ¡Ya renuncia a la Estrella de los Deseos!
+1210 ¡Grrrr...!
+1211 ¡R-retirada! ¡Sasuke! ¡Hanzo!
+1212 ¡E-entendido!
+1213 ¡Sí, entendido...!
+1214 ¡Me las vas a pagar!
+1215 Uf. Yashichi nunca se rinde, ¿verdad...?
+1216 Oye, Mirmo.
+1217 ¿Mm? ¿Qué pasa, Kaede?
+1218 Si esperamos aquí, ¿llegará la Estrella de los Deseos?
+1219 Mmm... Supongo que sí.
+1220 Pero este lugar es muy grande, ¿no? ¿Podremos encontrarla?
+1221 Es cierto... Podríamos no verla.
+1222 Eso sería malo...
+1223 ¡Vamos a caminar un poco y a buscar un lugar que parezca bueno!
+1224 Sí, buena idea.
+1225 ¡Tch...! ¡Fallé...!
+1226 ¡Jajaja! ¡No eres la gran cosa!
+1227 ¡E-esta vez solo te estaba probando!
+1228 ¡Renuncia a la Estrella de los Deseos!
+1229 ¡Ni loca! ¡Volveré!
+1230 ¡Ja!
+1231 ¡Bueno, ahora a esperar tranquilos la Estrella de los Deseos!
+1232 ¡Eeeh! ¡Hay problemas!
+1233 ¡¿Qué pasa, Peta?!
+1234 E... espérenme tantito...
+1235 Aah... aah...
+1236 Ha de ser algo serio para que venga corriendo así...
+1237 ¿Estás bien, Peta...?
+1238 ¡Resiste!
+1239 Aah... uf...
+1240 ¡Ya'stoy bien! ¡Gracias por esperarme!
+1241 ¿Y bien? ¿Cuál es el problema?
+1242 ¡Se los digo si me ganan en los Orbes Mágicos!
+1243 ¿D-de veras...?
+1244 ¡Pos ahí les voy!
+1245 Ni modo... Hagámoslo...
+1246 ¡Ah, qué fuerte eres, Mirmo!
+1247 Claro que sí. ¡Soy un príncipe!
+1248 ¿Ser fuerte tiene algo que ver con ser príncipe?
+1249 Escúchame bien...
+1250 ¿Sí? ¡Un príncipe tiene que ser el mejor en todo!
+1251 Se vería mal que un príncipe fuera débil, ¿no?
+1252 Por eso no puedo andar tan despreocupado como tú, Kaede. ¿Entiendes?
+1253 Ya veo... Ha de ser difícil ser príncipe...
+1254 ¡Oye, yo no soy despreocupada!
+1255 Por cierto, Peta, ¿cuál es el problema?
+1256 ¡Ah, sí! ¡Ya se me andaba olvidando!
+1257 ¡La Estrella de los Deseos va a llegar a un lugar que se llama el Muelle de las Estrellas!
+1258 ¡¿Quééé?!
+1259 ¡¿O sea que la Estrella de los Deseos no va a venir aquí?!
+1260 ¡Pos no!
+1261 El lugar más alto de por aquí no es este,
+1262 ¡es el Muelle de las Estrellas!
+1263 ¡¿Quééé?! ¡Pero Mambo dijo que era el Cielomar!
+1264 ¡Nomás se hacía el sabelotodo, como siempre!
+1265 Hace rato estaba jugando con Mambo y me platicó de ustedes.
+1266 Me dijo: "Mirmo y los demás me preguntaron cuál es el lugar más alto de por aquí"
+1267 y "¡les dije que es el Cielomar!". Eso me dijo, y pos...
+1268 yo pensé: ¡eso no es cierto! ¡Y me vine corriendo pa' acá!
+1269 ¡Ese Mambo!
+1270 Y viniste hasta acá solo por eso...
+1271 ¡Muchísimas gracias, Peta!
+1272 ¡Qué bueno eres, Peta!
+1273 ¡Muchas gracias, Peta!
+1274 ¡M-me van a hacer llorar...! ¡Nomás hice lo que haría cualquier amigo...!
+1275 ¡Me da pena, así que ya me voy...! ¡Luego jugamos otra vez!
+1276 ¡Sí! ¡Gracias, Peta!
+1277 ¡Sí, nos vemos!
+1278 ¡Adiós, Peta!
+1279 ¡Qué gran amigo tengo...!
+1280 ¡En cambio, ese Mambo...!
+1281 ¿Qué hago con él...?
+1282 ¿Perdonar a Mambo?||@12Perdonarlo@120No perdonarlo
+1283 ¡Muy bien! ¡Ahora mismo voy a decirle sus verdades a Mambo!
+1284 ¡¿Quééé?! ¡¿Y qué hay de buscar la Estrella de los Deseos?!
+1285 ¡Eso puede esperar! ¡Después!
+1286 ¡Mambooo!
+1287 Ahí va...
+1288 Bueno... Vamos tras él.
+1289 ¡S-sí...!
+1290 ¡Bah, luego me las paga!
+1291 Así es. Ahora lo primero es la Estrella de los Deseos.
+1292 ¡Bueno, entonces vamos al Muelle de las Estrellas!
+1293 ¡R-rayos...!
+1294 M-Mirmo...
+1295 Mirmo...
+1296 ¡Jajaja! ¿Qué te pasa? ¡Qué débil eres!
+1297 ¡Ahora la Estrella de los Deseos es toda mía!
+1298 ¡M-maldición!

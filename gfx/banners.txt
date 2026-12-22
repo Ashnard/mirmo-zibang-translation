@@ -1,0 +1,5 @@
+# Words that drop into the battle fields: win, lose, pause, start.
+WIN
+LOSE
+PAUSE
+START
