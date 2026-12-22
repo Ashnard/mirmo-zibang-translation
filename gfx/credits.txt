@@ -1,0 +1,107 @@
+# Staff credits: one block per page, one text line per line.
+# The font has letters, < > and * (centred dot). Leading spaces indent.
+page 1
+<Original Story>
+  Hiromu Shinozuka
+<Production Staff>
+ Director
+  Tooru Mitsuhashi
+ Main Program
+  Isamu Kubota
+  Junko Higuchi
+page 2
+ Sub Program
+  Masakazu Fujiwara
+  Ichiro Kiyohara
+  Yoshizumi Matsuura
+ Game Design
+  Naoki Kusaba
+ Sound
+  Yuka Tsujiyoko
+page 3
+ Graphic Design
+  Shinji Inoue
+  Kaori Nishimura
+  Yasuo Kawahara
+  Toshihiro Fujimine
+  Yuhko Nakagoshi
+  Manami Yamazaki
+page 4
+<Producers>
+  Masahiro Akashi
+  Hatao Ogata
+  Yasuhiko Fujii
+
+<Promotion>
+  Akiko Ezawa
+  Jiro Kurano
+  Akemi Hattori
+page 5
+<Production Assistance>
+*TV Animation Staff
+ Director
+  Kenichi Kasai
+ Producer
+  Naohiko Furuichi
+ Supervisors
+  Masakazu Kubo
+  Katsumi Ohta
+page 6
+*Shogakukan
+  Takashi Miura
+  Mikiko Nakamura
+  Ciao Editorial Staff
+*Shogakukan Production
+  Tadahisa Ito
+  Hitomi Taira
+  Daisuke Aoki
+  Shinji Yamamoto
+page 7
+<Voice Cast>
+  Etsuko Kozakura
+  Mai Nakahara
+  Yukiji
+  Hitomi
+  Mayuko Omimura
+  Yukitoshi Tokumoto
+  Rie Kugimiya
+  Souichiro Hoshi
+page 8
+<Voice Cast>
+  Kentaro Ito
+  Motoko Kumai
+  Noriko Shitaya
+  Keiko Nemoto
+  Kumiko Higa
+  Masako Jyou
+  Izumi Kikuchi
+  Ikumi Sugiyama
+page 9
+<Voice Cast>
+  Kazusa Murai
+  Masashi Ogawa
+  Chiemi Chiba
+  Risa Hayami
+  Jyuurouta Kosugi
+
+<Casting Manager>
+  Rihoko Yoshida
+page 10
+<Product Design>
+  Michiko Tokoro
+<Sound Producers>
+  Hideyuki Suzuki
+  Yasuhiro Ichihashi
+<Special Thanks>
+  Kengo Nakamura
+  Makoto Nakayama
+page 11
+<Producer>
+  Hideki Hayakawa
+<Executive Producer>
+  Kazumi Kitaue
+<Developed by>
+  Konami Computer
+  Entertainment Studios
+<Copyright>
+  Konami Corporation

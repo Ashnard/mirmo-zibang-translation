@@ -1,0 +1,142 @@
+# <loading table>:<metasprite table>:<index> <style>[:option=value,...] <text>
+# <n> in a text places the next word n pixels from the left.  Labels that share
+# tiles (…"Mode", …"Hall", "Item"…) must place the shared word identically.
+
+# Main menu, options and file select
+2cfb6c:2ef104:0 button Single Player
+2cfb6c:2ef104:2 button Two Players
+2cfb6c:2ef104:4 button Options
+2cfb6c:2ef104:6 button Story Mode
+2cfb6c:2ef104:8 button:end=12 Battle Mode
+2cfb6c:2ef104:10 button:end=12 Tutorial Mode
+2cfb6c:2ef104:12 button Level
+2cfb6c:2ef104:14 button Cancel
+2cfb6c:2ef104:16 button:end=12 Color Mode
+2cfb6c:2ef104:18 button Museum
+2cfb6c:2ef104:20 button Rankings
+2cfb6c:2ef104:32 button:kind=small,size=plain,fixed=1 Easy
+2cfb6c:2ef104:34 button:kind=small,size=plain,fixed=1 Fair
+2cfb6c:2ef104:36 button:kind=small,size=plain1,fixed=1 <14>A Bit<46>Hard
+2cfb6c:2ef104:38 button:kind=small,size=plain1,fixed=1 <10>Real<38>Hard
+2cfb6c:2ef104:43 button:fixed=1,left=38 <47>LCD<82>A
+2cfb6c:2ef104:45 button:fixed=1,left=38 <47>LCD<82>B
+2cfb6c:2ef104:47 button TV
+2cfb6c:2ef104:51 button:kind=file,fixed=1 <8>File<35>1
+2cfb6c:2ef104:53 button:kind=file,fixed=1 <8>File<35>2
+2cfb6c:2ef104:55 button:kind=file,fixed=1 <8>File<35>3
+2cfb6c:2ef104:57 button:kind=file,fixed=1,open=1 Items:
+2cfb6c:2ef104:59 button:kind=pink,fixed=1 Erase
+2cfb6c:2ef104:61 button:kind=pink,fixed=1 Cancel
+2cfb6c:2ef104:83 button:end=9,size=big1,left=0 New Game
+2cfb6c:2ef104:85 button:end=9,size=big1 Load Game
+2cfb6c:2ef104:87 button:fixed=1 <11>Special<68>Mode
+2cfb6c:2ef104:97 special_story <11>Special<71>Story
+raw:4fc718:1x1 clean
+2cfb6c:2ef104:91 button Dark
+2cfb6c:2ef104:93 button:margin=5 Normal
+2cfb6c:2ef104:95 button Bright
+2cfb6c:2ef104:99 button Basic Rules
+2cfb6c:2ef104:101 button:end=38,right=162 Special Orb Guide
+2cfb6c:2ef104:103 button:end=38,right=162 Magic Orb Guide
+
+# Yes/no and continue prompts
+2cfe7c:2ef704:0 button:fixed=1 Yes
+2cfe7c:2ef704:2 button:fixed=1 No
+2cfe7c:2ef704:4 button:fixed=1 Continue
+2cfe7c:2ef704:6 button:fixed=1 <21>Save<56>and<87>Quit
+2cfe7c:2ef704:8 button:fixed=1 <15>Quit
+2cfe7c:2ef704:10 button Keep Battling
+
+# Museum
+2d01bc:2f1ae8:0 button:end=5 Music Hall
+2d01bc:2f1ae8:2 button:end=5 Picture Hall
+2d01bc:2f1ae8:4 button:end=5 Item Hall
+2d01bc:2f1ae8:6 button Sounds
+2d01bc:2f1ae8:10 button:margin=5 Voices
+2d056c:2f1dec:3 button:left=40 <48>Item<82>Viewer
+2d056c:2f1dec:5 button:left=40 <48>Item<82>Trading
+2d056c:2f1dec:7 button:left=40 <48>Item<82>Combos
+
+# Battle setup
+2cf91c:2edf38:26 button:kind=small,size=plain1,margin=5 H'cap
+2cf91c:2edf38:28 button:kind=small Rounds
+
+# Name plates (versus screens, then the copies used by character select)
+2d026c:2f02ec:0 plate Mirmo
+2d026c:2f02ec:1 plate Kaede
+2d026c:2f02ec:2 plate Yashichi
+2d026c:2f02ec:3 plate Azumi
+2d026c:2f02ec:4 plate Rirumu
+2d026c:2f02ec:5 plate Yuuki
+2d026c:2f02ec:6 plate:size=plain Murumo
+2d026c:2f02ec:7 plate MATSU/TAKE
+2d026c:2f02ec:8 plate SASUKE/&HANZO
+2d026c:2f02ec:9 plate Mambo
+2d026c:2f02ec:10 plate Peita
+2d026c:2f02ec:11 plate Gabin
+2d026c:2f02ec:12 plate Bikay
+2d026c:2f02ec:13 plate:sparkle=1 SUPER/MIRMO
+2d026c:2f02ec:14 plate WARUMO/GANG
+2d026c:2f02ec:15 plate Akumi
+2d026c:2f02ec:16 plate Saori
+2d026c:2f02ec:17 plate Dark
+2d026c:2f02ec:18 plate:paw=1 Jalousy
+raw:4de038:6x3 plate Mirmo
+raw:4de438:6x3 plate Kaede
+raw:4de838:6x3 plate Yashichi
+raw:4dec38:6x3 plate Azumi
+raw:4df038:6x3 plate Rirumu
+raw:4df438:6x3 plate Yuuki
+raw:4df838:6x3 plate:size=plain Murumo
+raw:4dfc38:6x3 plate MATSU/TAKE
+raw:4e0038:6x3 plate SASUKE/&HANZO
+raw:4e0438:6x3 plate Mambo
+raw:4e0838:6x3 plate Peita
+raw:4e0c38:6x3 plate Gabin
+raw:4e1038:6x3 plate Bikay
+raw:4e1438:6x3 plate:sparkle=1 SUPER/MIRMO
+raw:4e1838:6x3 plate WARUMO/GANG
+raw:4e1c38:6x3 plate Akumi
+raw:4e2038:6x3 plate Saori
+raw:4e2438:6x3 plate Dark
+raw:4e2838:6x3 plate:paw=1 Jalousy
+2d026c:2f02ec:48 outlined:fill=3 Wins
+
+# Handicap hints, key hints
+2cf91c:2edf38:12 outlined Huge Edge
+2cf91c:2edf38:13 outlined Good Edge
+2cf91c:2edf38:14 outlined Slight Edge
+2cf91c:2edf38:15 outlined Even
+2cf91c:2edf38:16 outlined Super Tough
+2cf91c:2edf38:17 outlined Quite Tough
+2cf91c:2edf38:18 outlined Bit Tough
+2cf91c:2edf38:40 r_button R for/Info
+2cf91c:2edf38:44 balloon Press A!
+2cf91c:2edf38:45 balloon Please/wait...
+2d056c:2f1dec:9 trade_bar Trade
+2d04cc:2f0e64:94 outlined:fill=15,outline=11,top=3 chain
+
+# Battle screen
+raw:4f0638:4x1 tiny CHAIN
+raw:4f0a98:8x4 balloon Press/START!
+
+# Name plates of the Picture Hall
+sheet:40dc78:0,17,6,3 plate Mirmo
+sheet:40dc78:6,17,6,3 plate Kaede
+sheet:40dc78:12,17,6,3 plate Yashichi
+sheet:40dc78:18,17,6,3 plate Azumi
+sheet:40dc78:24,17,6,3 plate Rirumu
+sheet:40dc78:0,20,6,3 plate Yuuki
+sheet:40dc78:6,20,6,3 plate:size=plain Murumo
+sheet:40dc78:12,20,6,3 plate MATSU/TAKE
+sheet:40dc78:18,20,6,3 plate SASUKE/&HANZO
+sheet:40dc78:24,20,6,3 plate Mambo
+sheet:40dc78:0,23,6,3 plate Peita
+sheet:40dc78:6,23,6,3 plate Gabin
+sheet:40dc78:12,23,6,3 plate Bikay
+sheet:40dc78:18,23,6,3 plate:sparkle=1 SUPER/MIRMO
+sheet:40dc78:24,23,6,3 plate WARUMO/GANG
+sheet:40dc78:30,17,2,3+30,20,2,3+30,23,2,3 plate Akumi
+sheet:40dc78:0,15,6,2/18,15,6,1 plate Saori
+sheet:40dc78:6,15,6,2/18,16,6,1 plate Dark
+sheet:40dc78:12,15,6,2/24,15,6,1 plate:paw=1 Jalousy
