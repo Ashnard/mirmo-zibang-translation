@@ -58,7 +58,7 @@ This writes the patched ROM and a new BPS patch to `build/`.
 | `gfx/headings.txt` | Lettering in background layers |
 | `gfx/logo.txt`, `gfx/strokes.txt` | The title logo and its letter shapes |
 | `gfx/copyright.txt`, `gfx/credits.txt` | Copyright notice and staff credits |
-| `gfx/display_font.txt`, `gfx/small_caps.txt` | Fonts for the redrawn graphics |
+| `gfx/*_font.txt`, `gfx/small_caps.txt` | Fonts for the redrawn graphics |
 | `gfx/sprites.txt` | Sprites that had to be rearranged |
 | `tools/` | The build scripts |
 

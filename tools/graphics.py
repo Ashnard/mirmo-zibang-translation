@@ -18,28 +18,24 @@ OBJ_H = ((8, 16, 32, 64), (8, 8, 16, 32), (16, 32, 32, 64))
 # ---------------------------------------------------------------- lettering
 
 class DisplayFont:
-    """Bold headline lettering; `condensed` drops the marked columns."""
+    """Lettering drawn as text in one of the font files."""
 
     def __init__(self, path):
         self.glyphs = {}
-        block, marks, rows = None, None, []
+        block, rows = None, []
         for line in list(open(path, encoding='utf-8')) + ['= @0']:
             line = line.rstrip('\n')
             if line.startswith('= ') and '@' in line:
                 for i, ch in enumerate(block or ()):
-                    g = np.array([[c == '#' for c in r[i]] for r in rows])
-                    keep = np.array([c != 'x' for c in marks[i]])
-                    self.glyphs[ch] = g, g[:, keep]
-                block, marks, rows = line.split(' ')[1:-1], None, []
+                    self.glyphs[ch] = np.array([[c == '#' for c in r[i]] for r in rows])
+                block, rows = line.split(' ')[1:-1], []
             elif line.startswith('# ') or not line:
                 continue
-            elif marks is None:
-                marks = line.split(' ')
             else:
                 rows.append(line.split(' '))
 
-    def render(self, text, gap=2, condensed=False, space=5):
-        return _compose([None if c == ' ' else self.glyphs[c][condensed] for c in text], gap, space, 12)
+    def render(self, text, gap=1, space=5):
+        return _compose([None if c == ' ' else self.glyphs[c] for c in text], gap, space, 12)
 
 
 class PlainFont:
@@ -245,15 +241,18 @@ PILLS = {   # colour of the plain middle part of each kind of button, by row
 
 
 class Styles:
-    def __init__(self, big, plain, caps):
-        self.big, self.plain, self.caps = big, plain, caps
+    def __init__(self, big, medium, narrow, plain, caps):
+        self.big, self.medium, self.narrow = big, medium, narrow
+        self.plain, self.caps = plain, caps
 
     def lettering(self, text, room, size=None):
-        """Largest lettering that fits: big, condensed, plain."""
-        options = [('big', lambda: self.big.render(text)),
-                   ('big1', lambda: self.big.render(text, 1, space=4)),
-                   ('cond', lambda: self.big.render(text, 2, True, 4)),
-                   ('cond1', lambda: self.big.render(text, 1, True, 3)),
+        """Largest lettering that fits: big, medium, narrow, plain."""
+        options = [('big', lambda: self.big.render(text, 2)),
+                   ('big1', lambda: self.big.render(text, space=4)),
+                   ('medium', lambda: self.medium.render(text, 2)),
+                   ('medium1', lambda: self.medium.render(text, space=4)),
+                   ('narrow', lambda: self.narrow.render(text, space=4)),
+                   ('narrow1', lambda: self.narrow.render(text, space=3)),
                    ('plain', lambda: self.plain.render(text, 2, space=4)),
                    ('plain1', lambda: self.plain.render(text))]
         names = [n for n, _ in options]
@@ -315,6 +314,8 @@ class Styles:
         for x, part in parts:
             m |= place(im.shape, part, x, top)
         left_edge, right_edge = shift(m, -1, 0) & ~m, shift(m, 1, 0) & ~m
+        slits = left_edge & right_edge      # shading would close them
+        left_edge, right_edge = left_edge & ~slits, right_edge & ~slits
         under = shift(m, 0, 1) & ~m
         if kind == 'pink':
             body = m | left_edge
@@ -333,7 +334,7 @@ class Styles:
         return self.button(im[:16].copy(), text, fixed=1)[0]
 
 
-    def outlined(self, im, text, fill=6, outline=1, size='plain1', align='center', top=2):
+    def outlined(self, im, text, fill=6, outline=1, size='narrow', align='center', top=2):
         """Lettering with a one pixel outline on a transparent background."""
         im[:] = 0
         name, m = self.lettering(text, im.shape[1], size)
@@ -395,7 +396,7 @@ class Styles:
             im[:6, 33:][np.isin(v, [5, 8, 10])] = v[np.isin(v, [5, 8, 10])]
         return im
 
-    def gradient(self, im, m, ramp='aaafebbccd', shadow=14, top=0):
+    def gradient(self, im, m, ramp='aaaaabbccd', shadow=14, top=0):
         """Blue to yellow lettering of the green key hints."""
         im[shift(m, 1, 1) | shift(m, 1, 0)] = shadow
         ys = np.where(m)[0].min() if m.any() else 0
@@ -444,7 +445,7 @@ class Styles:
         inner = im[2:14, 6:122]
         inner[inner >= 10] = 8
         inner[np.isin(inner, [1])] = 8
-        m = self.lettering(text, 48, 'big')[1]
+        m = self.lettering(text, 48, 'big1')[1]
         im[2:14, 6:122] = 8
         im[2:14, 62:112] = rest[2:14]
         self.gradient(im, place(im.shape, m, 16, 3), 'aaabbccdd')
@@ -473,6 +474,8 @@ class Styles:
                 while row[stop] == soft and abs(stop - x) < 4:
                     stop += step
                 end[min(x, stop + 1):max(x + 1, stop)] = True
+                end[first:x] |= step > 0        # what shows through the notch
+                end[x:last + 1] |= step < 0
         # clear every other shape with ink in it
         todo = (inside != paper) & ~ends
         todo[:, :first] = todo[:, last + 1:] = False
@@ -500,23 +503,24 @@ class Styles:
         gap = max(gaps, key=len)
         lo, hi = gap[0] + 1, gap[-1]
         im[2, lo:hi] = im[14, lo:hi] = soft
+        for y in (1, 15):       # the old letters cut into the border
+            if (im[y, lo:hi] == ink).mean() > .5:
+                im[y, lo:hi] = ink
         end = re.match(r'<(\d+)>', text)
         text = re.sub(r'<\d+>', '', text)
-        m = self.big.render(text, 3, space=6)
+        m = self.big.render(text, 2, space=6)
         heavy = m.shape[1] < hi - lo - 2
         if not heavy:
             m = self.lettering(text, hi - lo)[1]
         x = int(end[1]) - m.shape[1] if end else (lo + hi - m.shape[1]) // 2
         # line the last word up with the tile grid so that headings share tiles
         if heavy and ' ' in text:
-            last = (x + m.shape[1] - self.big.render(text.split(' ')[-1], 3).shape[1]) % 8
+            last = (x + m.shape[1] - self.big.render(text.split(' ')[-1], 2).shape[1]) % 8
             for step in (-last, 8 - last) if last < 4 else (8 - last, -last):
                 if lo < x + step and x + step + m.shape[1] + 1 < hi:
                     x += step
                     break
         m = place(im.shape, m, x, 3)
-        if heavy:
-            m |= shift(m, 1, 0)
         near = sum(shift(m, *d).astype(int) for d in ((1, 0), (-1, 0), (0, 1), (0, -1)))
         im[(near >= 2) & ~m & (im == paper)] = soft
         im[m] = ink
@@ -533,8 +537,8 @@ class Styles:
         for y in range(8, 24):
             im[y, 5:235] = 7 if y == 8 else 9 if y == 23 else 8
         for t, x, key, at in zip(text.split('/'), (8, 146), (select, start), (54, 181)):
-            m = self.lettering(t, 48)[1]
-            self.gradient(im, place(im.shape, m, x, 11), 'aaafebbccd')
+            m = self.lettering(t, 44)[1]
+            self.gradient(im, place(im.shape, m, x, 11), 'aaaaabbccd')
             im[11:22, at:at + key.shape[1]] = key
         im[9:22, 0:8] = np.where(im[9:22, 0:8] >= 10, 8, im[9:22, 0:8])
         im[9:22, 232:] = np.where(im[9:22, 232:] >= 10, 8, im[9:22, 232:])
@@ -614,8 +618,9 @@ def move_sprite(rom, at, dx):
 
 def insert(rom, font):
     edit_metasprites(rom)
-    st = Styles(DisplayFont(os.path.join(GFX, 'display_font.txt')), PlainFont(font),
-                DisplayFont(os.path.join(GFX, 'small_caps.txt')))
+    big, medium, narrow, caps = (DisplayFont(os.path.join(GFX, name + '.txt')) for name in (
+        'display_font', 'medium_font', 'narrow_font', 'small_caps'))
+    st = Styles(big, medium, narrow, PlainFont(font), caps)
     screens, sprites, done = {}, {}, []
     original = bytes(rom.data)      # labels are derived from the untouched tiles
     for n, target, style, opts, text in parse(os.path.join(GFX, 'labels.txt')):
