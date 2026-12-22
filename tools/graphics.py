@@ -656,7 +656,7 @@ def insert(rom, font):
     backgrounds(rom, st)
     strokes = Strokes()
     banners(rom, strokes)
-    logos(rom, strokes, st.plain)
+    logos(rom, strokes)
     copyright_notice(rom)
     credits(rom)
 
@@ -821,12 +821,6 @@ def banners(rom, s):
                 put_tile(rom, at + 32 * (8 * j + i), im[8 * j:8 * j + 8, 8 * i:8 * i + 8])
 
 
-# colours of the logo: fill, inner line, for the title picture
-LOGO = dict(mirmo=(0x28C8F8, 0xF0E8A0), zibang=(0x40D058, 0xF890A0),
-            battle1=(0xF8E048, 0xF8F8F8), battle2=(0xF8A820, 0xF8F8F8), battle3=(0xF88028, 0xF8F8F8),
-            battle4=(0xF86830, 0xF8F8F8), battle5=(0xF84038, 0xF8F8F8))
-
-
 def rgb(v):
     return np.array([v >> 16, v >> 8 & 255, v & 255], float)
 
@@ -863,14 +857,6 @@ class Picture:
         assert v < 1024
         return v
 
-    def paint(self, mask, colour, alpha=1):
-        """Blend a colour in; the index follows later from the palette."""
-        alpha = np.clip(alpha * np.ones(mask.shape), 0, 1) * mask
-        clear = self.index == 0
-        alpha[clear] = alpha[clear] >= 0.5          # no soft edges on nothing
-        self.image += (np.asarray(colour) - self.image) * alpha[..., None]
-        self.index[(alpha > 0) & clear] = 1
-
     def store(self, reserved=()):
         changed = (self.image != self.palette[np.minimum(self.old, len(self.palette) - 1)]).any(2)
         shown = self.index > 0
@@ -897,99 +883,188 @@ class Picture:
             self.rom.write(self.map + self.step * (32 * c[1] + c[0]), struct.pack(self.fmt, stock[block[c]]))
 
 
-def logos(rom, strokes, plain):
-    spec, letters = {}, []
-    for line in open(os.path.join(GFX, 'logo.txt'), encoding='utf-8'):
-        key, *rest = line.split('#')[0].split() or ('',)
-        if key == 'ribbon':
-            spec[key] = ' '.join(rest)
-        elif key in ('body', 'area', 'curve'):
-            spec[key] = np.array([list(map(float, p.split(','))) for p in rest])
-        elif key:
-            letters.append((key, rest[0], *map(float, rest[1:])))
+FINE = 4        # the logo is drawn this many times larger
 
+
+def ramp(colours, t):
+    """Blend through evenly spaced colours; t is 0 at the first, 1 at the last."""
+    colours = np.array([rgb(c) for c in colours])
+    t = np.clip(t, 0, 1) * (len(colours) - 1)
+    i = np.minimum(t.astype(int), len(colours) - 2)
+    return colours[i] + (colours[i + 1] - colours[i]) * (t - i)[..., None]
+
+
+def star(xx, yy, x, y, r):
+    """Mask of a five pointed star."""
+    a = np.pi * np.arange(10) / 5 - np.pi / 2
+    radius = np.where(np.arange(10) % 2, r * 0.48, r)
+    points = np.stack([x + radius * np.cos(a), y + radius * np.sin(a)], 1)
+    out = np.zeros(xx.shape, bool)
+    for (ax, ay), (bx, by) in zip(points, np.roll(points, -1, 0)):
+        if ay != by:
+            out ^= ((ay > yy) != (by > yy)) & (xx < (bx - ax) * (yy - ay) / (by - ay) + ax)
+    return out
+
+
+class Logo:
+    """Draws the logo; all sizes are title screen pixels."""
+
+    def __init__(self, strokes):
+        self.strokes, self.words, self.orbs, self.lines = strokes, [], [], {}
+        for line in open(os.path.join(GFX, 'logo.txt'), encoding='utf-8'):
+            key, *rest = line.split('#')[0].split() or ('',)
+            if key in ('erase', 'plate'):
+                self.lines[key] = self.points(rest)
+            elif key in ('band', 'tag'):
+                self.lines[key] = float(rest[0]), self.points(rest[1:])
+            elif key == 'orb':
+                self.orbs.append((*map(float, rest[:3]), int(rest[3], 16)))
+            elif key == 'word':
+                self.words.append(self.layout(*rest))
+
+    @staticmethod
+    def points(words):
+        return np.array([list(map(float, p.split(','))) for p in words])
+
+    def layout(self, style, text, x, y, sx, sy, brush, gap, bounce, tilt, *colours):
+        x, y, sy, brush, gap = map(float, (x, y, sy, brush, gap))
+        numbers = lambda v: [float(n) for n in v.split(',')] * (len(text) if ',' not in v else 1)
+        letters = []
+        for i, (c, w, up, angle) in enumerate(zip(text, numbers(sx), numbers(bounce), numbers(tilt))):
+            letters.append((c, x + brush, y + up, w, sy, brush, angle,
+                            [int(v, 16) for v in colours[i % len(colours)].split('/')]))
+            x += self.strokes.width(c, w) + 2 * brush + gap
+        return style, letters
+
+    def draw(self, shape, scale, origin):
+        """RGB picture and coverage of the logo for a picture of this shape."""
+        k = FINE * scale
+        big = shape[0] * FINE, shape[1] * FINE
+        yy, xx = (np.mgrid[0:big[0], 0:big[1]] + 0.5) / k
+        xx, yy = xx - origin[0] / scale, yy - origin[1] / scale
+        colour, cover = np.zeros(big + (3,)), np.zeros(big, bool)
+        far = np.full(big, 1e9)
+
+        def put(mask, value):
+            colour[mask] = value[mask] if isinstance(value, np.ndarray) and value.ndim == 3 else value
+            cover[mask] = True
+
+        def near(path):
+            """Distance to a line, in title screen pixels."""
+            out = far.copy()
+            for (ax, ay), (bx, by) in zip(path, path[1:]):
+                dx, dy = bx - ax, by - ay
+                t = np.clip(((xx - ax) * dx + (yy - ay) * dy) / (dx * dx + dy * dy or 1), 0, 1)
+                out = np.minimum(out, np.hypot(xx - ax - t * dx, yy - ay - t * dy))
+            return out
+
+        def measure(letter):
+            c, x, y, sx, sy, brush, angle, colours = letter
+            margin = brush + 9
+            rows = np.where((yy[:, 0] > y - sy * 1.1 - margin) & (yy[:, 0] < y + sy * 0.3 + margin))[0]
+            cols = np.where((xx[0] > x - margin) & (xx[0] < x + self.strokes.width(c, sx) + margin + 3))[0]
+            box = np.s_[rows[0]:rows[-1] + 1, cols[0]:cols[-1] + 1]
+            d = far.copy()
+            d[box] = self.strokes.distance((len(rows), len(cols)), c, (x - xx[0, cols[0]]) * k,
+                                           (y - yy[rows[0], 0]) * k, sx * k, sy * k, angle) / k - brush
+            return d
+
+        fields = [(style, l, measure(l)) for style, letters in self.words for l in letters]
+        group = lambda name: np.minimum.reduce([d for s, _, d in fields if s == name] + [far])
+        main, sub, tag = group('big'), group('sub'), group('tag')
+        plate = main - 2.9
+        plate[inside((self.lines['plate'] * k + (np.array(origin) * FINE)), big)] = -1
+        r, path = self.lines['band']
+        band = np.minimum(near(path) - r, sub - 2.0)
+        r, path = self.lines['tag']
+        label = np.minimum(near(path) - r, tag - 1.6)
+        balls = np.minimum.reduce([np.hypot(xx - x, yy - y) - r for x, y, r, _ in self.orbs] + [far])
+
+        # sticker: dark contour, white rim, then the plates
+        whole = np.minimum.reduce([plate, band, label + 1.3, balls])
+        put(whole < 2.5, ramp((0x984898, 0xB840A0, 0xF03060, 0xD82828), (yy - 8) / 74))
+        put(whole < 1.35, rgb(0xF8F8F8))
+        put(label < 0, ramp((0xF8F8F8, 0xF8F0B8), (yy - 4) / 11))
+        put(band < 0, ramp((0x2878D0, 0x286098), (yy - 68) / 12))
+        put((band < 0) & (band > -0.9), rgb(0x90D8F8))
+        put(plate < 0, ramp((0xF8B8D0, 0xF890A0, 0xF85878), (yy - 10) / 56))
+
+        for x, y, r, base in self.orbs:
+            d = np.hypot(xx - x, yy - y)
+            put(d < r, rgb(base) * 0.62)
+            shine = np.hypot(xx - x + r * 0.3, yy - y + r * 0.35) / (1.45 * r)
+            put(d < r - 0.8, ramp((0xF8F8F8, base, base, base), shine))
+            put(star(xx, yy, x, y + 0.2, r * 0.66), rgb(0xF8F040))
+            put(np.hypot((xx - x + r * 0.45) * 0.8, yy - y + r * 0.55) < r * 0.2, rgb(0xF8F8F8))
+
+        for style, (c, x, y, sx, sy, brush, angle, tones), d in fields:
+            if style == 'big':
+                put(d < 1.35, rgb(0xF8F8D8))
+        for style, (c, x, y, sx, sy, brush, angle, tones), d in fields:
+            t = (yy - (y - sy - brush)) / (sy + 2 * brush)
+            if style == 'big':
+                put(d < 0, rgb(tones[3]))
+                body = d < -0.8
+                put(body, ramp(tones[:3], t))
+                # gloss along the upper left of the strokes
+                n = max(1, int(round(0.33 * brush * k)))
+                moved = np.roll(d, (-n, -n), (0, 1)) + brush
+                put(body & (moved < brush * 0.24) & (t < 0.62), rgb(0xF8F8F8))
+                if c in 'i!':       # the dots carry a star
+                    low = y - sy * (0.88 if c == 'i' else 0.025)
+                    cx = x if c == 'i' else x + self.strokes.width(c, sx) / 2
+                    put(np.hypot(xx - cx, yy - low) < brush + 0.5, rgb(tones[3]))
+                    put(np.hypot(xx - cx, yy - low) < brush - 0.3, rgb(tones[1]))
+                    put(star(xx, yy, cx, low + 0.2, brush * 0.95), rgb(0xF8F840))
+            elif style == 'sub':
+                put(d < 0.9, rgb(0x304858))
+        for style, (c, x, y, sx, sy, brush, angle, tones), d in fields:
+            if style != 'big':
+                t = (yy - (y - sy - brush)) / (sy + 2 * brush)
+                put(d < 0.1, ramp(tones[:3], t))
+
+        block = lambda a: a.reshape(shape[0], FINE, shape[1], FINE, -1).mean((1, 3))
+        alpha = block(cover.astype(float))[..., 0]
+        return block(colour * cover[..., None]) / np.maximum(alpha, 1e-6)[..., None], alpha
+
+
+def heal(image, hole):
+    """Fill a hole in a picture smoothly from its edges."""
+    image = image.copy()
+    todo = hole.copy()
+    while todo.any():       # first guess from the outside in
+        total, count = np.zeros(image.shape), np.zeros(hole.shape)
+        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            ok = shift(~todo, dx, dy)
+            total += np.roll(image, (dy, dx), (0, 1)) * ok[..., None]
+            count += ok
+        edge = todo & (count > 0)
+        image[edge] = total[edge] / count[edge][:, None]
+        todo &= ~edge
+    for _ in range(300):
+        mean = sum(np.roll(image, s, (0, 1)) for s in ((0, 1), (0, -1), (1, 0), (-1, 0))) / 4
+        image[hole] = mean[hole]
+    return image
+
+
+def logos(rom, strokes):
+    logo = Logo(strokes)
     title = Picture(rom, 0x3a9a58, 640, 0x3b3c58, 30, 20, True, 0x3b3a58, 256)
-    attract = Picture(rom, 0x405278, 247, 0x40d878, 32, 32, False, 0x409278, 236)
-    for pic, scale, dx, dy in ((title, 1, 0, 0), (attract, 1.385, 36.5 - 102 * 1.385, 83 - 17.5 * 1.36)):
-        big = pic is attract
-        shape = pic.index.shape
-        at = np.array([dx, dy])
-        px = lambda x, y: (int(round(y * scale + dy)), int(round(x * scale + dx)))
-        tint = (lambda c: rgb({0x28C8F8: 0x00B0F0, 0x40D058: 0x48B870, 0xF890A0: 0xF09098,
-                               0xF8F840: 0xF8E058, 0xF0E8A0: 0xF0E898}.get(c, c))) if big else rgb
-        pink, cloud, steel = tint(0xF890A0), rgb(0x90D8F8 if not big else 0x70C8F0), rgb(0x7098A8)
+    colour, alpha = logo.draw(title.index.shape, 1, (0, 0))
+    hole = inside(logo.lines['erase'], title.index.shape)
+    title.image = heal(title.image, hole)
+    title.image += (colour - title.image) * alpha[..., None]
+    title.store()
 
-        # first line: letters on pink, the "!" of the original stays
-        yy, xx = np.mgrid[0:shape[0], 0:shape[1]]
-        body = inside(spec['body'] * scale + at, shape)
-        if big:
-            pic.index[~body & (xx < px(214, 0)[1]) & (yy > px(0, 17)[0]) & (yy < px(0, 53)[0])] = 0
-        pic.paint(body, pink)
-        if not big:     # white band and dark contour, purple on top and red below
-            shape_of = body.copy()
-            for group, c, x, y, sx, sy, brush, angle in letters:
-                if not group.startswith('battle'):
-                    shape_of |= strokes.distance(shape, c, x, y, sx, sy, angle) < brush + 2.3
-            keep = shape_of | (xx > 214) | (yy < 18) & (xx > 161)
-            for colours, reach in (((0x984898, 0xD03058), 3), ((0xF8F8F8, 0xF8F8F8), 2)):
-                ring = shape_of
-                for i in range(reach):
-                    ring = grow(ring, i % 2 == 0)
-                pic.paint(ring & ~keep & (yy < 34), rgb(colours[0]))
-                pic.paint(ring & ~keep & (yy >= 34), rgb(colours[1]))
+    opening = Picture(rom, 0x405278, 256, 0x40d878, 32, 32, False, 0x409278, 236)
+    colour, alpha = logo.draw(opening.index.shape, OPENING[0], OPENING[1:])
+    opening.index[:] = alpha >= 0.5
+    opening.image[:] = opening.palette[0]
+    opening.image[alpha >= 0.5] = colour[alpha >= 0.5]
+    opening.store()
 
-        # second line
-        area = inside(spec['area'] * scale + at, shape)
-        if big:
-            below = (yy >= px(0, 55)[0]) & (xx < px(213, 0)[1]) & ~area
-            wipe = below & ((xx < px(146, 0)[1]) | (yy > px(0, 66)[0]))
-            pic.index[wipe] = 0
-        pic.paint(area, cloud)
-        for passes in ('edge', 'fill'):
-            for group, c, x, y, sx, sy, brush, angle in letters:
-                fill, line = LOGO[group]
-                d = strokes.distance(shape, c, x * scale + dx, y * scale + dy,
-                                     sx * scale, sy * scale, angle)
-                r = brush * scale
-                small = group.startswith('battle')
-                everywhere = np.ones(shape, bool)
-                if passes == 'edge':
-                    if small:
-                        pic.paint(everywhere, steel, r + 1.9 - d + 0.2)
-                    else:
-                        pic.paint(everywhere, pink, r + 2.0 - d + 0.5)
-                        pic.paint(everywhere, tint(line), r + 1.0 - d + 0.3)
-                    continue
-                if small:
-                    pic.paint(everywhere, tint(line), r + 0.7 - d + 0.2)
-                pic.paint(everywhere, tint(fill), r - d + 0.5)
 
-        # subtitle ribbon
-        curve = spec['curve'] * scale + at
-        m = plain.render(spec['ribbon'], 1 + big, space=2 + 2 * big, top=0, rows=14)
-        rows = np.where(m.any(1))[0]
-        m = m[rows[0]:rows[-1] + 1]
-        x0 = int(round((curve[0][0] + curve[-1][0] - m.shape[1]) / 2))
-        words = np.zeros(shape, bool)
-        # whole letters follow the curve, so that they stay straight
-        cuts = [0] + [i for i in range(1, m.shape[1]) if not m[:, i].any()] + [m.shape[1]]
-        for a, b in zip(cuts, cuts[1:]):
-            y = np.interp(x0 + (a + b) / 2, curve[:, 0], curve[:, 1])
-            words |= place(shape, m[:, a:b], x0 + a, int(round(y - 4)))
-        band = np.zeros(shape, bool)
-        for x in range(int(curve[0][0]) - (3 if big else -1), int(curve[-1][0]) + (3 if big else -1)):
-            y = int(round(np.interp(x, curve[:, 0], curve[:, 1])))
-            band[y - round(4.6 * scale):y + round(4.6 * scale) + 1, x] = True
-        if big:
-            pic.index[band] = 0
-            words |= shift(words, 1, 0)
-            pic.paint(grow(words), rgb(0xD87820))
-            pic.paint(words, rgb(0xF8E058))
-        else:
-            pic.paint(band, rgb(0xF8F8F8))
-            pic.paint(words, rgb(0xE88018))
-        pic.image[pic.index == 0] = pic.palette[0]
-        pic.store()
+OPENING = 1.2, 128 - 171 * 1.2, 116 - 43 * 1.2       # scale and origin; larger needs too many tiles
 
 
 # ------------------------------------------------------------ copyright screen
