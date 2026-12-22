@@ -5,16 +5,16 @@
 1800 That guy... he's insanely strong...!
 1801 I don't feel like I can beat him...!
 1802 H-he's that strong...?
-1803 Yeah, it was all I could do to get away...
-1804 I can't save Rirumu the way I am now...!
-1805 Rirumu...
+1803 Yeah, I barely got away...
+1804 I can't save Rima the way I am now...!
+1805 Rima...
 1806 What should we do...?
 1807 If it's come to this... we've got no choice...
 1808 Huh? Is there something we can do?
 1809 Yeah, just one thing.
 1810 What, what? What do we do!?
 1811 The Wishing Star.
-1812 We've gotta ask the Wishing Star to save Rirumu!
+1812 We've gotta ask the Wishing Star to save Rima!
 1813 Oh! Of course!
 1814 There's still the Wishing Star!
 1815 But Mirmo, what about your chocolate?
@@ -22,15 +22,15 @@
 1817 Now we've gotta find the Wishing Star, no matter what!
 1818 To be honest, I'd rather clobber that Dark guy myself.
 1819 It bugs me, but I can't... Not the way I am now...
-1820 Saving Rirumu is more important!
+1820 Saving Rima is more important!
 1821 You're right! Then let's hurry to the Star Pier!
-1822 Phew... It's already gotten totally dark.
+1822 Phew... It's already pitch dark.
 1823 Still, there's nobody here...
 1824 What if the Wishing Star's already been and gone...?
-1825 Geh!? That'd be bad!
+1825 Yikes!? That'd be bad!
 1826 But we don't know when it's coming, so all we can do is wait.
-1827 We've just gotta wish that nobody else made it here...
-1828 "Wish that nobody else made it here," hmm...
+1827 We'll just have to wish that nobody else makes it here...
+1828 "Wish that nobody else makes it here," hmm...
 1829 So that is your wish!
 1830 Hyah!
 1831 Huh? Who are you!?
@@ -48,38 +48,38 @@
 1843 Though among stars, I'm still a child.
 1844 Oh, really...?
 1845 Be that as it may, a moment ago you said
-1846 you wish that nobody else made it here.
-1847 What shall I do about that?
-1848 Awawa!! N-no, that's not it!! Forget that! Forget it!
+1846 you wish that nobody else makes it here.
+1847 What should I do about that?
+1848 Whoa, whoa, whoa!! N-no, that's not it!! Forget that! Forget it!
 1849 I see. Then you have no wish?
 1850 Wait, wait! I do have a wish!
 1851 Oh, you do?
 1852 Then state your wish. I can grant most things.
-1853 Really!? Then save Rirumu!
+1853 Really!? Then save Rima!
 1854 She's being held in the castle of a guy named Dark!
-1855 I'm asking you too! Please save Rirumu!
-1856 Hmm... So I should summon this Rirumu to this place?
+1855 I'm asking you too! Please save Rima!
+1856 Hmm... So I should summon this Rima to this place?
 1857 Whoa! You can do that!?
 1858 Of course. Wait just a moment.
-1859 I shall now perform the ritual of prayer.
+1859 I will now perform the ritual of prayer.
 1860 Thank you, Wishing Star!
 1861 Hmph!
 1862 Hrmmmm...!
 1863 It's no good...
 1864 Wh... what do you mean, no good!?
-1865 You mean we can't save Rirumu!?
+1865 You mean we can't save Rima!?
 1866 No, that's not it.
 1867 She has been placed inside a barrier, and I can't reach her.
-1868 Wh-whaaat!? Then what's gonna happen to Rirumu!?
+1868 Wh-whaaat!? Then what's gonna happen to Rima!?
 1869 Isn't there another way!?
 1870 Then power me up!
-1871 I'll beat that Dark and get Rirumu back!
+1871 I'll beat that Dark and get Rima back!
 1872 You can do that, right!?
 1873 I can, but it wouldn't be much of a power-up.
 1874 Wh-why not?
 1875 You see, the truth is that my power isn't all that great.
 1876 Even if I powered you up, you'd be much the same as you are now.
-1877 Wh-whaaat!? Then we can't save Rirumu at all!
+1877 Wh-whaaat!? Then we can't save Rima at all!
 1878 N-no way... After we went through so much to get here...!
 1879 You're a fraud!
 1880 Hey! Say something!
@@ -89,7 +89,7 @@
 1884 Whoa! What the!?
 1885 I keep my mouth shut and listen to ya, and what do I get!?
 1886 I offer to grant ya a wish for free, and when I can't, ya blow your top?
-1887 Is that what fairies are like these days? Huh? You got a screw loose?
+1887 Is that what muglox are like these days? Huh? You got a screw loose?
 1888 You got a screw loose or what!?
 1889 Wh-what's with this guy...?
 1890 I-I'm scared...
@@ -102,7 +102,7 @@
 1897 Yeah, well, I ain't a monster, ya know? I got it all figured out!
 1898 You mean you intend to do... that...?
 1899 Let's do it!
-1900 He's started doing a comedy act all by himself...
+1900 He's doing a comedy act all by himself...
 1901 So this is what the Wishing Star's like... How weird...
 1902 Hey! You there! Uhh... the blue one!
 1903 Who are you calling "the blue one"!? I'm Mirmo!!
@@ -124,8 +124,8 @@
 1919 ...Ya sure?
 1920 Yeah! I'll take the trial!
 1921 Well said!
-1922 Mirmo! Do your best!
-1923 Then the trial shall now begin!
+1922 Mirmo! You can do it!
+1923 Then let the trial begin!
 1924 Here we go!
 1925 Whoa!! Wh-what the!?
 1926 Eeeek!!
@@ -151,7 +151,7 @@
 1946 Where's Mirmo!? He's always with you!
 1947 Well, um... He's asleep at home...
 1948 Huh? Who's this ugly guy?
-1949 Yikes... That's a seriously awful face...!
+1949 Yikes... That's one seriously awful face...!
 1950 U-um...! He was out jogging, so he got tired and fell asleep!
 1951 Hmm... Well, who cares about him?
 1952 (Phew... That was close...|  It'd be awful if she knew|  he's the Wishing Star.)
@@ -168,91 +168,91 @@
 1963 is run!
 1964 Hey! Wait!!
 1965 Hmph! Do you really think that the likes of you can stop me?
-1966 You always get beaten by my big brother, dechu...
-1967 so how can you act so tough, dechu?
+1966 My big bro always beats you...
+1967 so how come you're acting so tough?
 1968 What was that!?
-1969 Come on, Hidaka, let's stop this.
+1969 Come on, Azumi, let's stop this.
 1970 You're the one who should stop!
 1971 I can't do that!
-1972 I'm going to use the Wishing Star's power to get closer to Minami!
-1973 And I'm going to have it make Yuuki and me madly in love!
-1974 Let's settle this, Murumo!
-1975 You're on, dechu!
+1972 I'm going to use the Wishing Star's power to get closer to Katie!
+1973 And I'm going to have it make Dylan and me madly in love!
+1974 Let's settle this, Mulu!
+1975 You're on!
 1976 I won't lose!
-1977 Minami!?
-1978 Minami!
+1977 Katie!?
+1978 Katie!
 1979 Everyone... run!!
-1980 What are you talking about!? I was just about to take on Matsutake...
+1980 What are you talking about!? I was just about to take on Kyle...
 1981 !! Akumi!! What do you want!?
 1982 What? Are you guys after the Wishing Star too?
-1983 That's right! I shall never let you have it!!
+1983 That's right! And you'll never have it!!
 1984 How fun! I'll take you all on at once!!
-1985 Are you underestimating us, dechu!? There are more of us, dechu!
+1985 Don't you underestimate us! There are more of us than you!
 1986 Hmph! No matter how many fools you get together, they're still fools!
 1987 Well, it's true that you guys are fools.
 1988 What are you talking about? You're a fool too!
 1989 Huh? What did you say...!?
 1990 I said, you're a fool too!
-1991 Yashichi! Get her!!
+1991 Yatch! Get her!!
 1992 Y-yes, ma'am!
-1993 I'll help too, dechu!
+1993 I'll help too!
 1994 Heh heh heh...
 1995 Here I come!!
 1996 That sound...?
 1997 What? What's going on?
 1998 Gr... urk...!
-1999 Wh... what is this, dechu...?
-2000 Hey! Yashichi! What's wrong!?
+1999 Wh... what is this...?
+2000 Hey! Yatch! What's wrong!?
 2001 M-my body won't move...!!
-2002 M-mine either, dechu...!
+2002 M-mine either...!
 2003 Wh-what's going on!?
 2004 Ahahaha!
-2005 Eguchi...?
-2006 What's Eguchi doing in a place like this!?
-2007 Eguchi... You're acting... kind of strange.
-2008 Drat! I can't move!
+2005 Saori...?
+2006 What's Saori doing in a place like this!?
+2007 Saori... You're acting... kind of strange.
+2008 Darn it! I can't move!
 2009 Ahaha!
-2010 Akumi de Pon!
+2010 Akumi Zibang!
 2011 Waaaah!!
 2012 Move, move, move, move, move, move, move, move, move, move, move, move, move!!
-2013 Ugoh!
-2014 Yashichi!
-2015 Murumo!
-2016 M-Murumo!!
+2013 Oof!
+2014 Yatch!
+2015 Mulu!
+2016 M-Mulu!!
 2017 Ahaha! See, you are fools!
 2018 You're next!
 2019 Tch! Let's run!!
 2020 B-but...!
-2021 I can't just leave Murumo here!
+2021 I can't just leave Mulu here!
 2022 Don't be stupid! If they get us all, nobody can save him!
 2023 Let's go!!
 2024 Ah, wait!
 2025 Quit running around like that!
 2026 My body...!
 2027 won't move...!?
-2028 Ah... awawa...!?
+2028 Ah... oh no...!?
 2029 Now, give it up!
 2030 I'm done for...!!
-2031 Aku-Aku... Akumi de...
+2031 Aku-Aku... Akumi...
 2032 Gwah!?
-2033 Yuuki♥
+2033 Dylan♥
 2034 Are you okay!?
 2035 Owww... Who are you!? If you get in my way...
 2036 Saori! Get him!
-2037 Eguchi...? What are you doing here...?
-2038 Stop it! Eguchi!
-2039 Yuuki! I think Eguchi's being controlled!
+2037 Saori...? What are you doing here...?
+2038 Stop it! Saori!
+2039 Dylan! I think Saori's being controlled!
 2040 Please save her!
 2041 I see...!
-2042 Eguchi... I'm sorry... Let's do this!
+2042 Saori... I'm sorry... Let's do this!
 2043 I'm sorry... Please sleep for a while.
-2044 Yu...
-2045 Yuukiii♥ I was soooo scared♥
-2046 H-hey, Hidaka! What are you doing!? Get off him!
+2044 Dyl...
+2045 Dylaaan♥ I was soooo scared♥
+2046 H-hey, Azumi! What are you doing!? Get off him!
 2047 Dang it...!
 2048 Now! How about you give up already!?
 2049 Huh? Why would I give up?
-2050 We've got Yuuki with us! And there are more of us!
+2050 We've got Dylan with us! And there are more of us!
 2051 What can you do? You're just humans who can't even use magic!
 2052 Besides, I've still got a friend on my side!
 2053 Go! Jalousy!!
@@ -266,13 +266,13 @@
 2061 I don't blame you. This is another dimension.
 2062 YOU'RE the one that surprised me!
 2063 Hm? I see... I'm sorry about that.
-2064 Then let us begin the trial at once.
+2064 Then let us begin the trial.
 2065 O-okay...! I'm ready for it!
 2066 Hah!!
 2067 Yoh!
 2068 And heave!
 2069 And ho!!
-2070 Wasshoi!!
+2070 Heave-ho!!
 2071 Phew...
 2072 Those were some really old-fashioned chants...
 2073 Do I just have to copy that? It's a bit embarrassing...
@@ -283,24 +283,24 @@
 2078 Hm! It seems to be here.
 2079 Huh?
 2080 ? What is?
-2081 Rirumu!?
+2081 Rima!?
 2082 What are you doing here...?
 2083 Mirmo? What's the matter?
-2084 This Rirumu is made up of all the images that were in your heart.
-2085 In other words, she is an illusion that you yourself created.
-2086 The Rirumu in my heart...
+2084 This Rima is made up of all the memories in your heart.
+2085 In other words, she's an illusion that you created yourself.
+2086 The Rima in my heart...
 2087 That's right.
-2088 Mirmo, you must face that Rirumu in a match of Magic Orbs!
+2088 Mirmo, you must face that Rima in a match of Magic Orbs!
 2089 What!?
-2090 Face Rirumu in a match of Magic Orbs. That is your first trial.
-2091 Against Rirumu...
+2090 Face Rima in a match of Magic Orbs. That is your first trial.
+2091 Against Rima...
 2092 What's wrong? You're acting really strange today, Mirmo.
 2093 (This is... just my image|  of her... She isn't real!!)
-2094 (The real Rirumu might be|  suffering much more|  than this...!)
+2094 (The real Rima might be|  suffering much more|  than this...!)
 2095 (I've got no time to|  hesitate!)
-2096 Rirumu, forgive me! Let's do this!!
-2097 Yes, it's in order to save me... That makes me happy, Mirmo!
-2098 Rirumu...
+2096 Rima, forgive me! Let's do this!!
+2097 Yes, it's to save me... That makes me happy, Mirmo!
+2098 Rima...
 2099 Oh... What a good girl she is.
 2100 Then let's begin!
 2101 Mirmo... I'll be waiting for you...
@@ -310,18 +310,18 @@
 2105 I-isn't it obvious!? To beat Dark!
 2106 Is that really true?
 2107 O-of course! What else could it be!?
-2108 ...I'm sorry, but in that case I cannot power you up...
+2108 ...I'm sorry, but in that case, I can't power you up...
 2109 Wh-why not!?
 2110 We told you before you came here. "Show us how strong your wish is"...
-2111 I did not feel the strength of a wish in the words you just said...
-2112 Unless you say what you truly feel, you cannot make a strong wish.
+2111 I didn't feel the strength of a wish in what you just said...
+2112 Unless you say what you truly feel, you can't make a strong wish.
 2113 Ugh...
 2114 Now, tell me the real reason...!
 2115 N-no... I just... want to beat Dark...
 2116 Gaaaah!!! You're drivin' me nuts!!!
 2117 Be a man and spit it out!!
 2118 Ya want me to just go home!?
-2119 Wawawa...! Wait, wait!
+2119 Whoa, whoa, whoa...! Wait, wait!
 2120 What? Ya feel like talkin' now!?
 2121 I-I can't help it...!
 2122 I'm goin' home.
@@ -329,13 +329,13 @@
 2124 All right, let's hear it! Tell me loud and clear why ya wanna power up!
 2125 I...
 2126 You?
-2127 I want to save Rirumuuu!!!
+2127 I want to save Rimauu!!!
 2128 Well said! That wish! I'll grant it!!
 2129 Haah...! Haah...! R-really...!?
 2130 Yeah, that was a great wish! Got me all warm and fuzzy inside, too!!
 2131 Here, have this! It's yours!
 2132 Th-thanks!
-2133 It was a wonderful wish. Now I shall return you to your own world...
+2133 It was a wonderful wish. Now I will return you to your own world...
 2134 Wh-what's with the way I look...!?
 2135 But...
 2136 It's so cool!!
@@ -347,23 +347,23 @@
 2142 Hm? What is it?
 2143 Your friends were being attacked down below.
 2144 Whaaat!? How come!?
-2145 I don't know much about it either, but they were fighting with a black-clad fairy girl.
+2145 I don't know much about it either, but they were fighting a muglox girl dressed in black.
 2146 That's gotta be Akumi!! That little...!!
 2147 You'd better hurry.
 2148 Yeah! See ya!
 2149 I can't... I can't run anymore...
 2150 Hang in there!
-2151 D-don't mind me...! Yuuki, you go on ahead...!
+2151 D-don't mind me...! Dylan, you go on ahead...!
 2152 Okay... Sorry...!
 2153 Take care!
-2154 Hidaka... we'll never...
+2154 Azumi... we'll never...
 2155 forget you!
 2156 Huh? H-hey, wait...!?
 2157 W-wait for meee!!
 2158 Haah, haah...! I can't run anymore either...
 2159 Pant! Pant! I-I can't... I just can't anymore...!
 2160 B-both of you...!
-2161 We've got no choice. We have to protect Minami and Hidaka!
+2161 We've got no choice. We have to protect Katie and Azumi!
 2162 O-okay...!!
 2163 Ahaha! You've finally given up!
 2164 Hissss!!
@@ -373,15 +373,15 @@
 2168 What is this...?
 2169 Waaah...
 2170 It's beautiful...
-2171 You're much more beautiful, Minami!
+2171 You're much more beautiful, Katie!
 2172 (I wonder if Mirmo's|  trial is over...?)
-2173 Huh? Matsutake, did you just say something?
+2173 Huh? Kyle, did you just say something?
 2174 No, nothing...
 2175 It's that guy from before... He's still here!
 2176 The wish has been granted...
 2177 Thank you!!
-2178 Then I shall be on my way.
-2179 I doubt that we will ever meet again, but...
+2178 Then I'll be on my way.
+2179 I doubt that we'll ever meet again, but...
 2180 May glory be yours!
 2181 H-hey! That weird guy who just flew off...
 2182 He was saying something odd...
@@ -394,7 +394,7 @@
 2189 Mrowww!!
 2190 Hold it!!
 2191 Wh-what is it this time!?
-2192 "When the Wishing Star falls|  upon the fairy world,|  wishes shall come true..."
+2192 "When the Wishing Star falls|  upon the muglox world,|  wishes shall come true..."
 2193 "With white wings|  shining..."
 2194 "it shall descend upon|  a field of gold..."
 2195 It's just like the prophecy...
@@ -407,9 +407,9 @@
 2202 So it worked!?
 2203 Yeah! It went perfectly!
 2204 So "with white wings shining" was talking about Mirmo...!
-2205 Hm? What are Yuuki and the others doing here?
-2206 Well... Murumo and Yashichi were here too, but Eguchi got them...!
-2207 And then Yuuki stopped Eguchi for us...!
+2205 Hm? What are Dylan and the others doing here?
+2206 Well... Mulu and Yatch were here too, but Saori got them...!
+2207 And then Dylan stopped Saori for us...!
 2208 And then Akumi brought out a great big cat!
 2209 I have no idea what you're talking about...
 2210 Anyway! You just have to beat them!
@@ -441,63 +441,63 @@
 2236 L-Lord Dark!
 2237 Wait!
 2238 She got away...! What do we do...!?
-2239 I'm worried about Eguchi, so I'll go check on her.
-2240 That's right! Murumo's there too!
-2241 They got him along with Yashichi...
+2239 I'm worried about Saori, so I'll go check on her.
+2240 That's right! Mulu's there too!
+2241 They got him along with Yatch...
 2242 I see...
-2243 Okay, let's all go and save Eguchi, Murumo and Yashichi.
+2243 Okay, let's all go and save Saori, Mulu and Yatch.
 2244 Wait up!
 2245 Here I go...!
 2246 Hey! You! Dark! I'm back!!
 2247 Hm!?
 2248 Hmph...
-2249 Like a moth flying into the flame...
+2249 Like a moth to the flame...
 2250 I'm not a moth!!
 2251 Heh heh heh...
 2252 Very well... This time I won't let you escape...
-2253 This time I'm not running! I'm gonna beat you and save Rirumu!
-2254 I shall cast you into darkness... Into everlasting darkness...
+2253 This time I'm not running! I'm gonna beat you and save Rima!
+2254 I will cast you into darkness... Into everlasting darkness...
 2255 You and your fancy talk! Here I come!
 2256 Savor... the finest darkness...
 2257 I-impossible...!
 2258 I-I did it!
 2259 Graaaah!!
-2260 Wh-where's Rirumu...!?
-2261 Heeey! Rirumu!!
-2262 Rirumu!!
+2260 Wh-where's Rima...!?
+2261 Heeey! Rima!!
+2262 Rima!!
 2263 Here I am, Mirmo!!
 2264 You're okay!?
 2265 Of course I am!
-2266 Mirmo! What happened to you? The way you look...!
+2266 Mirmo! What happened to you? You look...!
 2267 What do you think? Cool, right?
 2268 Yes! You look wonderful!
 2269 Well, a whole lot of things happened...
 2270 H-hurry up, let's get back to the others!
 2271 Yes!
-2272 Hee hee hee...♥
+2272 Tee hee hee...♥
 2273 What? That's creepy.
 2274 Being carried in your arms like this... it's like a dream, Mirmo!
 2275 I-I'm only doing it because you said you were hurt...!
-2276 Hee hee hee... I want to stay like this forever...♥
+2276 Tee hee hee... I want to stay like this forever...♥
 2277 Wh-what are you saying!? No, thank you...!
 2278 Oh...?
 2279 Whoaaa!!
 2280 Eeeek!!
 2281 I wonder if Mirmo's all right...?
 2282 I'm sure he is. His magic had gone up an incredible amount.
-2283 Hey, Minami, aren't we there yet? I'm getting tired, you know?
+2283 Hey, Katie, aren't we there yet? I'm getting tired, you know?
 2284 Yeah, I think it's just a bit farther.
-2285 If I'm with you, Minami, I could walk forever!
-2286 But to think that my big brother got powered up, dechu...
-2287 It kind of makes me mad, dechu!
-2288 Heh! That means that Mirmo is now finally my equal!
-2289 Aaah-hahaha!!
-2290 He's always beating you, dechu...
+2285 If I'm with you, Katie, I could walk forever!
+2286 I can't believe my big bro got powered up...
+2287 It makes me kinda mad!
+2288 Heh! That means Mirmo is finally my equal!
+2289 Aaah-ha-ha-ha!!
+2290 But he always beats you...
 2291 What was that!?
-2292 That's very true... isn't it, Ya-shi-chi?
-2293 I-I shall train harder...!
+2292 That's so true... isn't it, Yaaatch?
+2293 I-I'll train harder...!
 2294 Oh, well... It's a shame that Mirmo got the Wishing Star,
-2295 but when I think about it, Yuuki and I are already so in love,
+2295 but when I think about it, Dylan and I are already so in love,
 2296 I never even needed it♥
 2297 Hey! What do you mean, in love!?
 2298 You can tell just by looking!

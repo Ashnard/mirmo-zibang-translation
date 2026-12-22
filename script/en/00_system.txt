@@ -11,7 +11,7 @@
 10  Electric Guitar|   Red: Attack type|   Level 1
 11  Horn|   Red: Attack type|   Level 1
 12  Flute|   Red: Attack type|   Level 1
-13  Kodaiko Drum|   Blue: Change type|   Level 1
+13  Snare Drum|   Blue: Change type|   Level 1
 14  Harmonica|   Blue: Change type|   Level 1
 15  Accordion|   Blue: Change type|   Level 1
 16  Piano|   Blue: Change type|   Level 1
@@ -32,7 +32,7 @@
 31  Harp|   Yellow: Speed type|   Level 2
 32  Saxophone|   Yellow: Speed type|   Level 2
 33  Golden Maracas|   Red: Attack type|   Level 2
-34  Odaiko Drum|   Blue: Change type|   Level 2
+34  Bass Drum|   Blue: Change type|   Level 2
 35  Tuning Fork|   Yellow: Speed type|   Level 2
 36  No item has been|   selected.
 37 Sends 4 Attack Orbs to|your opponent.
@@ -101,9 +101,9 @@
 100 Erasing data.|Please don't turn off the power.
 101 The data has been erased.
 102 The data could not be erased.
-103 The orbs come in Big and Small sizes.
+103 Orbs come in two sizes: Big and Small.
 104 Line up 3 Big Orbs of the same color and they'll clear!
-105 Aaah, no, no! They won't clear diagonally!
+105 Uh-oh, no good! They won't clear diagonally!
 106 Small Orbs won't clear just by lining them up,
 107 so you have to turn them into Big Orbs first.
 108 Clear Big Orbs next to a Small Orb and it'll turn into a Big Orb!
@@ -131,7 +131,7 @@
 130 Next is the Good Orb!
 131 Use it when you're stuck with too many Small Orbs
 132 and it'll turn all the orbs around it into Big Orbs!
-133 It's super handy!
+133 It's super useful!
 134 I'm not so good with this next one, but...
 135 there's also a thing called an Evil Orb.
 136 If it drops right when you're about to make a chain...
@@ -167,7 +167,7 @@
 166 Well then, that's all I have to explain!
 167 Go ahead and start playing! I'll be waiting!
 168 Hello!
-169 I'm Kaede Minami!
+169 I'm Katie Minami!
 170 I'm going to teach you the rules of Magic Orbs!
 171 First, the basic controls!
 172 Press Left or Right on the Control Pad to move sideways.
@@ -189,7 +189,7 @@
 188 And this is an L shape.
 189 They won't clear diagonally, so watch out!
 190 See? This is no good.
-191 You've got Big Orbs down pat!
+191 You've totally got Big Orbs down!
 192 Okay, next up are the Small Orbs!
 193 No matter how many you line up, Small Orbs won't clear.
 194 But if you clear orbs next to a Small Orb...
@@ -200,7 +200,7 @@
 199 In this shape, you can clear them all in one go! Can you see where?
 200 It's where a Small Orb turns Big and makes 3 of the same color!
 201 That's it! You're good at this!
-202 You've got Small Orbs down pat!
+202 You've totally got Small Orbs down!
 203 Now, let's practice making chains!
 204 Clear them all in one go! Oh, that's right!
 205 When the orbs below are gone, the ones above fall down!
@@ -210,55 +210,55 @@
 209 and you'll be way stronger!
 210 Okay, how about this one? Try it with no hints!
 211 Maracas|Mirmo's instrument. Can be used in the game.|Restore it to power it up!
-212 Tambourine|Rirumu's instrument. Can be used in the game.|Restore it to power it up!
+212 Tambourine|Rima's instrument. Can be used in the game.|Restore it to power it up!
 213 Shamisen|The Warumo Gang's instrument. Can be used in|the game. It's a Japanese instrument.
 214 Sitar|Akumi's instrument. Can be used in the game.|It comes from India.
 215 Electric Guitar|Anna's instrument. Can be used in the game.|Pretty hardcore, isn't it?
-216 Horn|Bikay's instrument. Can be used in the game.|Nomads used to play it.
+216 Horn|Bike's instrument. Can be used in the game.|Nomads used to play it.
 217 Flute|Saori's flute. Can be used in the game.|Apparently it's very expensive.
-218 Kodaiko Drum|Murumo's instrument. Can be used in the game.|Restore it to power it up!
+218 Snare Drum|Mulu's instrument. Can be used in the game.|Restore it to power it up!
 219 Harmonica|Gabin's instrument. Can be used in the game.|It's very easy to play.
 220 Accordion|Mambo's instrument. Can be used in the game.|You need some muscle to play it.
 221 Piano|Incho's instrument. Can be used in the game.|It's surprisingly small.
 222 Castanets|Raichi's instrument. Can be used in the game.|You've played these too, right?
 223 Whistle|Taiku's instrument. Can be used in the game.|You use it in P.E., don't you?
 224 Cello|Thames's instrument. Can be used in the game.|It's so big you sit down to play it.
-225 Triangle|Yashichi's instrument. Can be used in the game.|Restore it to power it up!
-226 Glockenspiel|Sasuke's instrument. Can be used in the game.|It has a nice, clear sound.
+225 Triangle|Yatch's instrument. Can be used in the game.|Restore it to power it up!
+226 Glockenspiel|Sazo's instrument. Can be used in the game.|It has a nice, clear sound.
 227 Xylophone|Hanzo's instrument. Can be used in the game.|It has a nice, warm sound.
-228 Cymbals|Peita's instrument. Can be used in the game.|They make you jump, don't they?
+228 Cymbals|Peter's instrument. Can be used in the game.|They make you jump, don't they?
 229 Bell|Papii's instrument. Can be used in the game.|There are lots of ways to ring it.
 230 Handbell|Denta's instrument. Can be used in the game.|You line up lots of them to play.
 231 Violin|Ocho's instrument. Can be used in the game.|The star of the orchestra.
 232 Tsuzumi Drum|Kinta's instrument. Can be used in the game.|A rare item.
-233 Microphone|Kaede's microphone. Can be used in the game.|A rare item.
-234 Rattle Drum|Enma-sensei's instrument. Can be used in|the game. A rare item.
+233 Microphone|Katie's microphone. Can be used in the game.|A rare item.
+234 Rattle Drum|Mr. Enma's instrument. Can be used in|the game. A rare item.
 235 Shakuhachi|Genpa's instrument. Can be used in the game.|A rare item.
-236 Harp|Saria's instrument. Can be used in the game.|A rare item.
+236 Harp|Sara's instrument. Can be used in the game.|A rare item.
 237 Saxophone|Kororo's instrument. Can be used in the game.|A rare item.
 238 Golden Maracas|Super Mirmo's instrument. Can be used in|the game. A rare item.
-239 Odaiko Drum|Marumo's instrument. Can be used in the game.|A rare item.
+239 Bass Drum|Marumo's instrument. Can be used in the game.|A rare item.
 240 Tuning Fork|Topuru's instrument. Can be used in the game.|A rare item.
-241 Fia Figure|A fairy god.|One of the Gaia Tribe, with power over fire.
-242 Aqua Figure|A fairy god.|One of the Gaia Tribe, with power over water.
-243 Win Figure|A fairy god.|One of the Gaia Tribe, with power over wind.
-244 Pikumo Figure|A fairy god.|One of the Gaia Tribe, with power over clouds.
-245 Donta Figure|A fairy god.|One of the Gaia Tribe, with power over earth.
-246 Enma Figure|A teacher at the Fairy School.|Mirmo's homeroom teacher, who loves bad puns.
+241 Fia Figure|A muglox god.|One of the Gaia Tribe, with power over fire.
+242 Aqua Figure|A muglox god.|One of the Gaia Tribe, with power over water.
+243 Win Figure|A muglox god.|One of the Gaia Tribe, with power over wind.
+244 Pikumo Figure|A muglox god.|One of the Gaia Tribe, with power over clouds.
+245 Donta Figure|A muglox god.|One of the Gaia Tribe, with power over earth.
+246 Enma Figure|A teacher at the Muglox School.|Mirmo's homeroom teacher, who loves bad puns.
 247 Moon Figure|Mirmo's friend.|Quiet and cool, but a really great guy.
 248 Incho Figure|Mirmo's friend.|The class president.
-249 Papii Figure|A girl who's crazy about Murumo,|but can't be honest about it.
-250 Kinta Figure|A strong fairy of the Gurumi Tribe.|He's crazy about Rirumu.
-251 Marumo Figure|Mirmo's dad.|The king of the Mirmo Kingdom.
-252 Saria Figure|Mirmo's mom.|When she gets angry, a storm brews.
-253 Kepapa Figure|Mirmo's pet fairy.|Tells you how well you match with others.
-254 Monga Figure|Mirmo's pet fairy.|Loves going for strolls in the sky.
+249 Papii Figure|A girl who's crazy about Mulu,|but can't be honest about it.
+250 Kinta Figure|A strong muglox of the Gurumi Tribe.|He's crazy about Rima.
+251 Marumo Figure|Mirmo's somewhat selfish dad.|The king of the muglox world.
+252 Sara Figure|Mirmo's mom, the queen of the muglox world.|When she's angry, lightning strikes!
+253 Kepapa Figure|Mirmo's pet.|Tells you how well you match with others.
+254 Monga Figure|Mirmo's pet.|Loves going for strolls in the sky.
 255 Gyaa Figure|A mysterious flying creature|that soars over Mirmo's Village.
-256 Masako Figure|Kinta's pet fairy.|A very gentle goat.
-257 Nandakawakannaino Figure|A mysterious creature|that lives in Mirmo's Village.
-258 Mimomo Figure|The manager of Fairy Mail Order.|A rare item.
+256 Masako Figure|Kinta's pet.|A very gentle goat.
+257 Whatchamacallit Figure|A mysterious creature|that lives in Mirmo's Village.
+258 Mimomo Figure|The manager of Muglox Mail Order.|A rare item.
 259 Time Bird Figure|It has a funny face, but it's actually|an amazing bird. A rare item.
-260 Kaede Statue|A statue of the one who saved the|fairy world long ago. A rare item.
+260 Katie Statue|A statue of the one who saved the|muglox world long ago. A rare item.
 261 ?????
 266 Press Left or Right on the Control Pad to move sideways.
 269 Press Down on the Control Pad to drop the orbs faster.
@@ -294,7 +294,7 @@
 334 Okay, use the Good Orb to clear all of these!
 335 Think about what'll happen when it chains and you'll get it!
 336 Wow! Amazing! You figured it out!
-337 You've mastered the Good Orb!
+337 You're a Good Orb pro!
 338 Next is the Evil Orb!
 339 The Evil Orb is the opposite of the Good Orb.
 340 It's a nasty thing that turns all the Big Orbs around it Small!
@@ -304,7 +304,7 @@
 344 Okay, give it a try!
 345 It affects the 1 space all around it, diagonals too!
 346 That's it! Drop it there and it can't reach them!
-347 Now you've mastered the special orbs!
+347 Now you're a special orb pro!
 348 Well, that's it for the special orbs!
 349 Bye-bye!
 350 Hiii! This time, I'll explain the Magic Orbs!
@@ -328,7 +328,7 @@
 381 Set off 3 Magic Orbs in one go!
 382 Amaaazing! You figured it out!
 383 I couldn't solve it myself. Ahaha.
-384 But now you've got this whole game down pat!
+384 But now you've totally got this game down!
 387 And if you play a lot,
 388 you'll unlock not just items, but all sorts of extras!
 389 Can you find every single one?
@@ -349,12 +349,12 @@
 404 @60Got the|@60Incho Figure!
 405 @60Got the|@60Papii Figure!
 406 @60Got the|@60Marumo Figure!
-407 @60Got the|@60Saria Figure!
+407 @60Got the|@60Sara Figure!
 2823 @60Got the|@60Maracas!
 2824 @60Got the|@60Kepapa Figure!
 2825 @60Got the|@60Monga Figure!
 2826 @60Got the|@60Horn!
-2827 @60Got the|@60Kodaiko Drum!
+2827 @60Got the|@60Snare Drum!
 2828 @60Got the|@60Shamisen!
 2829 @60Got the|@60Triangle!
 2830 @60Got the|@60Gyaa Figure!
@@ -375,14 +375,14 @@
 2845 @60Got the|@60Pikumo Figure!
 2846 @60Got the|@60Microphone!
 2847 @60Got the|@60Saxophone!
-2848 @60Got the|@60Odaiko Drum!
+2848 @60Got the|@60Bass Drum!
 2849 @60Got the|@60Tuning Fork!
 2850 @60Got the|@60Aqua Figure!
 2851 @60Got the|@60Win Figure!
 2852 @60Got the|@60Masako Figure!
 2853 @60Got the|@60Mimomo Figure!
 2854 @60Got the|@60Harp!
-2855 @60Got the|@60Nandakawakannaino|@60Figure!
+2855 @60Got the|@60Whatchamacallit|@60Figure!
 2856 @60Got the|@60Enma Figure!
 2857 @60Got the|@60Time Bird Figure!
-2858 @60Got the|@60Kaede Statue!
+2858 @60Got the|@60Katie Statue!

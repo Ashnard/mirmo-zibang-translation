@@ -1,9 +1,9 @@
 1299 Now hurry up and get out of my sight!
 1300 What? You still want more?
 1301 Then how about this!?
-1302 Aku-Aku-Akumi de...
-1303 Miii-naaa-miii!! We've got trouble!!
-1304 Matsutake!
+1302 Aku-Aku-Akumi...
+1303 Kaaaa-tieeee!! We've got trouble!!
+1304 Kyle!
 1305 Who are you!? You came to get beaten up too!?
 1306 Hold on! This is important for you as well!
 1307 What!? What are you talking about?
@@ -12,55 +12,55 @@
 1310 The truth is, the Wishing Star isn't coming here!
 1311 Wh-what!? Then where on earth is it coming!?
 1312 I don't know that much...
-1313 I came all this way because I wanted to tell Minami!
+1313 I came all this way because I wanted to tell Katie!
 1314 Tch! Then I've gotta start looking all over again!
-1315 Matsutake, is that true? This isn't the place for the Wishing Star?
+1315 Kyle, is that true? This isn't the place for the Wishing Star?
 1316 Yes, it's true!
 1317 No way... We're back to square one...?
 1318 Heh heh! But actually, I lied about not knowing the place!
 1319 What? What do you mean?
 1320 I do know where the Wishing Star is coming!
 1321 What!? For real!?
-1322 Yes! For real! You were in trouble, so I made up a lie on the spot!
-1323 Matsutake, that's amazing!
+1322 Yes! For real! You were in trouble, so I made something up on the spot!
+1323 Kyle, that's amazing!
 1324 (Yes! That must have scored|  me a whole lot of points!)
 1325 So, where's the Wishing Star coming?
-1326 I heard this from Yuuki...
-1327 Huh? Yuuki?
-1328 (Oh no! If I say I heard|  it from Yuuki...)
+1326 I heard this from Dylan...
+1327 Huh? Dylan?
+1328 (Oh no! If I say I heard|  it from Dylan...)
 1329 (I'll only get half|  the credit!)
 1330 No, no, my mistake! I looked it up myself!
 1331 Hmm...
-1332 If you want to know, Minami and I have to play Magic Orbs!
-1333 Whaaat? Me, against you, Matsutake!?
-1334 That's right! If I win, Minami looks for the Wishing Star with me!
-1335 If Minami wins, I'll tell you where the Wishing Star is coming!
+1332 If you want to know, Katie and I have to play Magic Orbs!
+1333 Whaaat? Me, against you, Kyle!?
+1334 That's right! If I win, Katie looks for the Wishing Star with me!
+1335 If Katie wins, I'll tell you where the Wishing Star is coming!
 1336 N-no way! M-Mirmo!
 1337 Sounds like fun! Go for it!
 1338 M-Mirmo!
-1339 You're not gonna lose to the likes of Matsutake, are you?
+1339 You're not gonna lose to the likes of Kyle, are you?
 1340 W-well...
 1341 O-okay, here I go!
 1342 I-I lost...
 1343 Yay!
-1344 You were wonderful, Kaede!
-1345 Ha! You'd be hopeless if you lost to the likes of Matsutake!
+1344 You were wonderful, Katie!
+1345 Ha! You'd be hopeless if you lost to the likes of Kyle!
 1346 That's true!
-1347 (Gaaah! Th-the likes of me...|  Even Minami thinks so...)
+1347 (Gaaah! Th-the likes of me...|  Even Katie thinks so...)
 1348 Now he'll tell us where the Wishing Star is coming!
 1349 Oh yeah! That's right!
-1350 Matsutake! Where's the Wishing Star coming?
+1350 Kyle! Where's the Wishing Star coming?
 1351 Well...
 1352 The place where the Wishing Star is coming is called the Star Pier.
 1353 It's supposed to be the highest place around here!
 1354 The Star Pier, huh... So Mambo told us a lie...!
-1355 Thanks, Matsutake! You really helped us out!
-1356 Thank you, Matsutake!
-1357 If it makes you happy, Minami, it's no trouble at all!
+1355 Thanks, Kyle! You really helped us out!
+1356 Thank you, Kyle!
+1357 If it makes you happy, Katie, it's no trouble at all!
 1358 Oh, that's right! Take this with you!
-1359 Are you sure, Matsutake...?
+1359 Are you sure, Kyle...?
 1360 Yes! I said it's no trouble at all, didn't I?
-1361 Thank you, Matsutake!
+1361 Thank you, Kyle!
 1362 You keep giving me things, and I can't give anything back, but...
 1363 That's all right. Your smile is the greatest reward of all...!
 1364 (N-nailed it! That might've|  scored me an incredible|  number of points...!?)
@@ -70,26 +70,26 @@
 1368 Thanks!
 1369 Thank you very much!
 1370 Darn it! Thanks to Mambo, we wasted a ton of time!
-1371 Oh, well, isn't it all right? We even got an item...
+1371 Oh, well. No big deal, right? We even got an item...
 1372 Hmm... But still...
 1373 That's right. The Wishing Star comes first right now.
 1374 If we just follow this road, we'll get to the Star Pier?
 1375 I wonder how far it goes...
-1376 It seems to be a very high place, so I think there's a long way to go...
+1376 It's supposed to be really high up, so I think there's a long way to go...
 1377 Eeek... I can't walk any farther...
 1378 What are you saying!? While we're standing around here,
 1379 someone else might get there before us!
 1380 Mirmo! That's going too far!
-1381 Kaede has come all this way for your sake,
-1382 so I think you're being a little cruel!
+1381 Katie came all this way for you,
+1382 so I think you're being a little mean!
 1383 ...B-but still...!
 1384 No buts about it! You good-for-nothing!
 1385 G-good-for-nothing?
 1386 Wh-what was that!?
 1387 S-stop it! Both of you!
-1388 It's okay, Rirumu. I can still walk!
-1389 Kaede...
-1390 Kaede...
+1388 It's okay, Rima. I can still walk!
+1389 Katie...
+1390 Katie...
 1391 Th-this song is...!
 1392 Hey, let's hide!
 1393 I-I can't go on...!
@@ -97,7 +97,7 @@
 1395 You've been saying that all this time...!
 1396 I've had enough! I don't want to walk!
 1397 S-Saburo? Jiro? What's the matter?
-1398 Couldn't we beat Mirmo without relying on some Wishing Star?
+1398 Can't we beat Mirmo without some Wishing Star?
 1399 Besides, wouldn't that be cooler!?
 1400 That's right! That's right! We're not walking anymore!
 1401 I'm not walking either!
@@ -105,10 +105,10 @@
 1403 Y-you guys...
 1404 You fools!!
 1405 Do you think it's cool to give up in a place like this!?
-1406 Ooh! He's saying something sensible...!
+1406 Ooh! He's actually making sense...!
 1407 Listen up, all of you!
 1408 It's true that on our own, each of us may be weak!
-1409 However! There are five of us!
+1409 But! There are five of us!
 1410 A single arrow snaps right away, but if you put five arrows together...
 1411 they won't break so easily!
 1412 Ooh, that's true!
@@ -119,9 +119,9 @@
 1417 Then let's get the five of us working together right now!
 1418 Yeah!
 1419 Okay! This should have powered us up!
-1420 To think there was a way like this...! That's Ichiro for you!
-1421 Nahahahaha!
-1422 I shall name it! The Warumo Gang Tower!
+1420 I never knew there was a way like this...! Way to go, Ichiro!
+1421 Nyahahahaha!
+1422 I'll call it... the Warumo Gang Tower!
 1423 Oooh! That's so cool!
 1424 It's... kinda... heavy...!
 1425 That's the Warumo Gang for you...
@@ -130,7 +130,7 @@
 1428 Warumo Gang! Let's settle this!!
 1429 Grrr! Mirmo!!
 1430 You showed up at just the right time, Mirmo!
-1431 To think you'd come here when the five of us have combined our power...
+1431 You picked a bad time, now that the five of us have combined our power...
 1432 You're out of luck!
 1433 We'll show you the might of the Warumo Gang Tower!
 1434 Now, come and get us!
@@ -138,7 +138,7 @@
 1436 Th-that's impossible...!? The Warumo Gang Tower, defeated...!
 1437 A-are they stupid...?
 1438 Grrrr! You'll pay for this!
-1439 Are you all right now, Kaede?
+1439 Are you all right now, Katie?
 1440 Yeah! I got a little rest, so I'm fine! Thank you!
 1441 I see. Then let's go!
 1442 Hey! Mambo!!
@@ -146,27 +146,27 @@
 1444 Wh-what!? Yelling all of a sudden...!!
 1445 How am I supposed to stay quiet!?
 1446 Aha! I get it!
-1447 Some other fairy got the Wishing Star before you, right?
-1448 I did tell other fairies about the Skysea, too...
+1447 Some other muglox got the Wishing Star before you, right?
+1448 I did tell other muglox about the Skysea, too...
 1449 That's not it!!
 1450 The Wishing Star's not coming to the Skysea!!
 1451 You tricked me! Do you know how much trouble I went through!?
-1452 That's crazy...!?
-1453 You're the crazy one!! The highest place around here...
+1452 No way...!?
+1453 Yes way!! The highest place around here...
 1454 isn't the Skysea! It's the Star Pier!!
 1455 Huh!? R-really? S... sorry!
 1456 Sorry isn't good enough!!
 1457 Now, now, Mirmo.
 1458 Mambo didn't mean any harm, so why not let it go?
 1459 B-but still...!
-1460 That's right, Mirmo. He's saying sorry, so let's forgive him.
+1460 That's right, Mirmo. He said he's sorry, so let's forgive him.
 1461 Tch...! Fine. I'll forgive you!
 1462 I-I'm sorry I made stuff up, Mirmo...
 1463 I'll give you this to make up for it.
 1464 Whoa! Are you sure!?
 1465 Yeah, I caused you trouble.
-1466 You were uncool a minute ago, but now you're cool, Mambo!
-1467 What's that!? You change your tune fast!
+1466 You were so uncool a minute ago, but now you're cool, Mambo!
+1467 What's that!? You sure change your tune fast!
 1468 Ah!
 1469 Don't call me uncool!
 1470 Hahaha!
@@ -182,14 +182,14 @@
 1480 Sheesh... You're pathetic.
 1481 Haah...! Haah...!
 1482 F-found you, Mirmo!
-1483 Yashichi... You're worn out too...
-1484 D-don't lump me together with Rirumu and Kaede Minami!
+1483 Yatch... You're worn out too...
+1484 D-don't lump me in with Rima and Katie Minami!
 1485 I made it here at the end of a great adventure!
 1486 What happened to you?
 1487 It was after I met you...
-1488 I got separated from Sasuke and Hanzo... climbed over cliffs... flew through the sky...
+1488 I got separated from Sazo and Hanzo... climbed over cliffs... flew through the sky...
 1489 And just when I thought I had finally reached Mirmo's Village,
-1490 Azumi Hidaka found me and flushed me down the toilet...
+1490 Azumi found me and flushed me down the toilet...
 1491 I went down the rapids, crossed the sea, and washed up on a desert island...
 1492 I wandered with nowhere to go... and at last...! At long last, Mirmo!
 1493 I found you!
@@ -198,13 +198,13 @@
 1496 You're still out of breath. Are you okay?
 1497 Quiet!! Prepare yourself!
 1498 Grrrr...! Curse you, Mirmo...!
-1499 You're worn out after all, Yashichi. Just call it a day.
+1499 You're worn out after all, Yatch. Just call it a day.
 1500 I-I think I will... for today...
 1501 I'll be back...
 1502 What did he even come here for...?
-1503 Thanks to Yashichi we got to take a break, so let's hurry up and go!
+1503 Thanks to Yatch we got to take a break, so let's hurry up and go!
 1504 Now that you mention it... I do feel a bit better! Let's go, Mirmo!
-1505 So even Yashichi can be useful, huh?
+1505 So even Yatch can be useful, huh?
 1506 Okay, off to the Star Pier!
 1507 So this is the Star Pier! We finally made it!
 1508 What a beautiful place!
@@ -216,15 +216,15 @@
 1514 But it looks like the view's the same as far as you can see.
 1515 I can see the horizon...
 1516 Bleh...! How far do we have to walk?
-1517 Aaah-hahaha! You look pretty tired, don't you?
+1517 Aaah-ha-ha-ha! Aww, are you all tired out?
 1518 I've been waiting for this moment!
 1519 Akumi! How did you know we were here!?
 1520 Aha♥ I've been following you all this time!
 1521 Thanks for finding this place for me!
 1522 Now you'd better leave the rest to me and go home!
-1523 That's a nasty way to put it! No way!
+1523 That's a rotten way to put it! No way!
 1524 That's right! You're the one who should go home!
-1525 Ha! Looks like you won't get it until I make you hurt!
+1525 Ha! Guess I'll have to teach you the hard way!
 1526 Oh! You wanna fight!?
 1527 You're dead on your feet! What can you do!? I'll beat you to a pulp!
 1528 (That's right! Mirmo|  is worn out!)
@@ -234,65 +234,65 @@
 1532 Huh? I feel dizzy...
 1533 Here's my chance♥
 1534 Mirmo!
-1535 Pon!
+1535 Zibang!
 1536 Ow...!
-1537 What was that for, Rirumu!?
-1538 Mirmo! Rirumu saved you!
+1537 What was that for, Rima!?
+1538 Mirmo! Rima saved you!
 1539 Sh-she did!?
 1540 I'm so glad... you're all right, Mirmo!
 1541 Tch! You got in my way!
 1542 Akumi, you...!
-1543 Rirumu! Did you hurt your leg...!?
+1543 Rima! Did you hurt your leg...!?
 1544 What's wrong!?
-1545 I-I'm afraid I've sprained my ankle a little...
+1545 I-I think I sprained my ankle a little...
 1546 Akumi! I'll never forgive you!
 1547 Ahaha♥ I don't need you to forgive me for anything!
-1548 Graaah! What a nasty thing to say!!
+1548 Grrr! That's a rotten thing to say!!
 1549 Let's settle this!!
 1550 Aha♥ Bring it on!
-1551 Haah... haah...! D-dang it! We lost sight of her...!
+1551 Haah... haah...! D-dang it! We lost her...!
 1552 Pant... pant...! Wh-what do we do...?
 1553 Anyway, we've just gotta keep going this way...!
-1554 Yashichi...!
+1554 Yatch...!
 1555 Hmph! You look like you're in trouble, Mirmo!
-1556 What happened to Rirumu? Isn't she with you?
+1556 What happened to Rima? Isn't she with you?
 1557 .........!
-1558 Listen, Yashichi. The truth is...
-1559 What!? Rirumu has been kidnapped by Akumi!?
+1558 Listen, Yatch. The truth is...
+1559 What!? Rima has been kidnapped by Akumi!?
 1560 Yeah...
 1561 You can't even protect the girl you love? How pathetic, Mirmo.
 1562 I'm not in love with her!!
 1563 Well, never mind that.
 1564 I do mind!!
-1565 However, I don't like it when Akumi gets to be in the spotlight...
-1566 What do we do, Big Bro?
+1565 But I hate it when Akumi hogs the spotlight...
+1566 What do we do, Boss?
 1567 All right! Mirmo!
-1568 If you can beat either me, or Sasuke and Hanzo,
-1569 I shall tell you where Akumi is!
+1568 If you can beat either me, or Sazo and Hanzo,
+1569 I'll tell you where Akumi is!
 1570 What!? You know where she is!?
-1571 Yes, I'm sure of it. I tailed her.
+1571 Yes, I'm sure of it. I followed her.
 1572 There's a word for that! Stalker!
-1573 Stalker-no-ra!
+1573 Yeah, stalker!
 1574 That's right, stalk...
 1575 Nooo!!
-1576 Tailing isn't the same as stalking! Who told you that!?
-1577 Enma-sensei!
-1578 He said it's the same thing-no-ra!
+1576 Following isn't the same as stalking! Who told you that!?
+1577 Mr. Enma!
+1578 He said it's the same thing!
 1579 Come to think of it, you do do the same things...
-1580 Hey! Don't lump that together with the art of the ninja!!
+1580 Hey! Don't lump that in with the art of the ninja!!
 1581 It's not okay!!
 1582 You're gonna tell me where she is.
 1583 Hmm. So, who will you face?
-1584 Who will you face?||@12Yashichi@120Sasuke & Hanzo
+1584 Who will you face?||@12Yatch@120Sazo & Hanzo
 1585 Hm, I thought so.
 1586 Sorry, but I'm in a hurry. I'm gonna finish this fast!
 1587 Hmph! We won't go down that easy!
-1588 We won't lose-no-ra!
+1588 Yeah, we won't lose!
 1589 Heh... So it's me after all! Our battle is destiny!
 1590 No, I just figured one guy would be quicker than two...
-1591 What!? You're saying I'm weaker than Sasuke and Hanzo!?
+1591 What!? You're saying I'm weaker than Sazo and Hanzo!?
 1592 I don't care which, just hurry up! I'm in a rush!
-1593 Grrr!! You dare mock me!?
+1593 Grrr!! How dare you!?
 1594 Tch! I messed up...!
 1595 Well? Still want more?
 1596 Urk...!
@@ -303,9 +303,9 @@
 1601 Okay, okay... I'll go home...
 1602 Ha! That's more like it!
 1603 And I'm taking her with me!
-1604 R-Rirumu!
+1604 R-Rima!
 1605 Mirmo!
-1606 Rirumu!
+1606 Rima!
 1607 Ahaha! If you don't like it, come after me!
 1608 W-wait!
 1609 Mirmo! Let's go after them!
@@ -322,9 +322,9 @@
 1620 Urk...! Dang it!
 1621 Then I'll come back at night, I guess...
 1622 Until then, I'm holding on to her!
-1623 Rirumu!
+1623 Rima!
 1624 M-Mirmo!!
-1625 Why, you! Give Rirumu back!
+1625 Why, you! Give Rima back!
 1626 She's my hostage!
 1627 If you try to snatch the Wishing Star while I'm gone...
 1628 I'll make her suffer!
@@ -332,70 +332,70 @@
 1630 When I've made my wish on the Wishing Star, I'll give her back!
 1631 Until then, stay out of my way!
 1632 Urk! I lost...
-1633 Awawa, Big Bro!
-1634 Are you okay-no-ra?
-1635 Now, tell me where Akumi and Rirumu are.
+1633 Oh no, Boss!
+1634 Are you okay?
+1635 Now, tell me where Akumi and Rima are.
 1636 Very well...
-1637 Rirumu must be locked up in the castle that lies ahead.
+1637 Rima must be locked up in the castle up ahead.
 1638 A castle? What's a thing like that doing here?
-1639 Is there somebody amazing there?
+1639 Does somebody important live there?
 1640 I-I can say no more! See it with your own eyes!
-1641 ...? What's up? You're acting weird, Yashichi.
+1641 ...? What's up? You're acting weird, Yatch.
 1642 Q-quiet! If you're in a hurry, get going!
-1643 O-okay. Thanks, Yashichi!
-1644 Thank you, Yashichi!
-1645 Let's go, Kaede!
+1643 O-okay. Thanks, Yatch!
+1644 Thank you, Yatch!
+1645 Let's go, Katie!
 1646 What is it!?
 1647 Take this with you!
 1648 O-oh, thanks...
-1649 You really are acting weird, Yashichi.
+1649 You really are acting weird, Yatch.
 1650 Go!
 1651 Wh-what?
 1652 Never mind, just go!
 1653 O-okay... You're such a weirdo.
-1654 Let's go, Kaede.
+1654 Let's go, Katie.
 1655 Y-yeah...
 1656 They're gone...
-1657 What's wrong, Big Bro? It's like Mirmo said, you're acting funny.
-1658 Acting funny-no-ra...
+1657 What's wrong, Boss? It's like Mirmo said, you're acting funny.
+1658 Yeah, funny...
 1659 I'm not exactly sure, but...
 1660 I sense something in that castle...!
 1661 What do you mean, something?
-1662 What is it-no-ra?
+1662 What is it?
 1663 ......... I don't know...
 1664 Mirmo...!
 1665 W-we lost...
-1666 We lost-no-ra.
+1666 Yeah, we lost.
 1667 Well, of course you did.
-1668 Even I have a hard time against Mirmo. There's no way that you two could beat him.
+1668 Even I have a hard time against Mirmo. There's no way you two could beat him.
 1669 Then why'd you make us do it?
-1670 Yeah, we lost for nothing-no-ra.
+1670 Yeah, we lost for nothing.
 1671 You fools!! This is training too!!
 1672 Eek!
 1673 Besides, it would be annoying to help Mirmo without a fight!
-1674 We are enemies, after all!
+1674 We're his enemies, after all!
 1675 As his enemies, we must not chicken out!
-1676 That is what we call the beauty of the ninja!
-1677 I see... You're so deep, Big Bro!
-1678 We get to take out chicken-no-ra?
-1679 So the beauty of the ninja is chicken... That's a tough one...!
-1680 ......... It's still too soon for you two to understand...
-1681 Hey! Whatever, just hurry up and tell us where Akumi and Rirumu are!
-1682 This must be the castle that Yashichi talked about...
+1676 That is what we call the way of the ninja!
+1677 I see... You're so deep, Boss!
+1678 We get to take out chicken?
+1679 So the way of the ninja is chicken... That's a tough one...!
+1680 ......... You two aren't ready to understand...
+1681 Hey! Whatever, just hurry up and tell us where Akumi and Rima are!
+1682 This must be the castle that Yatch talked about...
 1683 I-it looks really scary...
 1684 R-ready...? Let's go!
-1685 Heeey! Rirumu!
-1686 Rirumu! We've come to save you!
-1687 Where are you!? Rirumu!
-1688 Rirumu!
+1685 Heeey! Rima!
+1686 Rima! We're here to save you!
+1687 Where are you!? Rima!
+1688 Rima!
 1689 Doesn't look like anybody's here...
-1690 Is Rirumu really in this place?
+1690 Is Rima really in this place?
 1691 Whoa!
 1692 Eek!
-1693 A-Akumi! What have you done with Rirumu!?
+1693 A-Akumi! What have you done with Rima!?
 1694 Ahahaha! You're scared stiff!
 1695 Grrrr!! Answer the question!
-1696 Rirumu's somewhere in this castle!
+1696 Rima's somewhere in this castle!
 1697 Not that you'll be able to save her!
 1698 Ha! If I get serious, I can beat you in no time!
 1699 I'm not the one you'll be fighting!
@@ -412,19 +412,19 @@
 1710 Wh-who are you!?
 1711 Darkness... pure... darkness...
 1712 Eeeek! What a cool line!! He's so dreamy!!
-1713 I don't care if you're darkness or whatever, give Rirumu back!
-1714 If you can defeat me, I shall return her...
+1713 I don't care if you're darkness or whatever, give Rima back!
+1714 If you can defeat me, I will return her...
 1715 You mean it!?
-1716 Mirmo! Do your best!
+1716 Mirmo! You can do it!
 1717 Yeah! Here I go!
 1718 Heh heh heh...
 1719 Hmm...!
-1720 O-okay! I won!! Give Rirumu back!
+1720 A-all right! I won!! Give Rima back!
 1721 Hmm... Not bad...
 1722 But no better than I expected...
 1723 Go home... I have no more business with you.
 1724 Maybe you don't, but I've got business with you!
-1725 Hurry up and give Rirumu back!!
+1725 Hurry up and give Rima back!!
 1726 That's right! You promised to give her back if Mirmo won!
 1727 Do you still not understand? I was holding back...
 1728 Wh-what!? You were holding back!?
@@ -434,7 +434,7 @@
 1732 Begone... The next one will not miss.
 1733 Aaah! The way you said that, Lord Dark! So cool!
 1734 Ugh......
-1735 Kaede... you go home...
+1735 Katie... you go home...
 1736 Huh!? What about you, Mirmo!?
 1737 I'm......
 1738 gonna beat him!!
@@ -448,14 +448,14 @@
 1746 What is it? Are you not going home...?
 1747 Heh... I'm going...
 1748 A wise decision.
-1749 After I save Rirumu!
+1749 After I save Rima!
 1750 ...How foolish...
 1751 Raaaaaah!!
 1752 I wonder if Mirmo's okay...
 1753 I'm worried...
 1754 Graaaaah!!
 1755 Mirmo!! You're all right!
-1756 Run, Kaede!!
+1756 Run, Katie!!
 1757 Huh!
 1758 Never mind, just hurry!!
 1759 Urk...! He's strong...!
@@ -465,7 +465,7 @@
 1763 Wh-what was that!?
 1764 Leave... The next one will not miss...!
 1765 Eeeek! So dreamy♥ Finish him♥
-1766 Urk...! K-Kaede...!
+1766 Urk...! K-Katie...!
 1767 Wh-what is it, Mirmo!?
 1768 You run...!
 1769 Huh!? What about you!? I can't just leave you here!
@@ -473,25 +473,25 @@
 1771 But...!
 1772 You're in my way!
 1773 !!
-1774 Oh? What's this? Are you guys breaking up!? Kyahaha!
+1774 Oh? What's this? Are you guys breaking up!? Ahahaha!
 1775 Got it!? You're just a nuisance here!
 1776 O-okay...
 1777 I don't care about you anymore, Mirmo!
-1778 Kyahaha! Great, great!
-1779 Heheheh... Okay... Now I can fight without any worries...
+1778 Ahahaha! Oh, this is great!
+1779 Heh heh... Okay... Now I can fight without any worries...
 1780 Hey, you did that on purpose because you were worried about her...!?
-1781 Heheh... If I didn't talk like that, Kaede would never go home!
+1781 Heh heh... If I didn't talk like that, Katie would never go home!
 1782 Oh...? Not bad, I would like to say, but...
 1783 Does that mean you still intend to fight me...?
 1784 Ha! Of course!
 1785 I was only testing you before! This time I'm getting serious!
-1786 I see... Then I too shall get serious...
+1786 I see... Then I too will get serious...
 1787 Huh...? You weren't serious before...?
 1788 Not at all?
 1789 Are you an idiot?
 1790 Mirmo...
 1791 He said I was in his way because he was worried about me...
-1792 Honestly...! I'm the one who's worried...
+1792 Sheesh...! I'm the one who's worried...
 1793 I wonder if Mirmo's okay...?
 1794 Gyaaaah!!
 1795 O... okay!

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the English version of Mirumo de Pon! Taisen Mahoudama (GBA).
+"""Build the English version of Mirmo Zibang! Magic Orb Battle (GBA).
 
     python tools/build.py path/to/original.gba [-o build]
 
@@ -18,7 +18,7 @@ import text
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHA1 = 'dc226a1156744edc55e7f261b250b933056471da'
 FREE = 0x79a800     # start of the unused space at the end of the cartridge
-NAME = 'mirumo-de-pon-taisen-mahoudama-en'
+NAME = 'mirmo-zibang-magic-orb-battle-en'
 
 
 class Rom:

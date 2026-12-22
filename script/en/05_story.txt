@@ -4,9 +4,9 @@
 2306 because if I hadn't made it, we would have died!
 2307 H-hey...
 2308 That's because you're so heavy!
-2309 T-to call a lady heavy...
-2310 To call me heavy...
-2311 Geh...! Th-this is bad!!
+2309 Y-you never call a lady heavy...
+2310 And you called ME heavy...
+2311 Uh-oh...! Th-this is bad!!
 2312 How could you!!
 2313 Who are you!? I've never seen you before.
 2314 Never seen this one around, have we?
@@ -31,7 +31,7 @@
 2333 The secret society of evil!
 2334 The Warumo Gang!!
 2335 Whaaat! You're the famous Warumo Gang!?
-2336 Nyaaa-hahaha!! Are we THAT famous!?
+2336 Nyaaa-ha-ha-ha!! Are we THAT famous!?
 2337 Hahaha! Of course we are!
 2338 Yes, you sure are! Everybody loves the Warumo Gang!
 2339 Ooooh! Really!?
@@ -88,15 +88,15 @@
 2390 Y-yes... It sounds like somebody...!
 2391 Just like Mirmo's...!
 2392 That's it!!
-2393 Ding-dong! That's the right answer!
-2394 A-awawawawawa...!!
+2393 Ding-ding-ding! We have a winner!
+2394 A-aaaaahhh...!!
 2395 Who are you calling an idiot!? I won't forgive you!!
 2396 T-to think it was Mirmo...!
 2397 And he's gotten insanely strong...!
 2398 But wearing a disguise is a dirty trick...!
 2399 It's not a disguise! I transformed!!
 2400 Besides, you guys got it wrong all by yourselves!
-2401 Ugh... You're quite right...!
+2401 Ugh... Good point...!
 2402 Oh yeah...! Did you guys see Akumi?
 2403 Akumi went by here just a little while ago.
 2404 She went by? That's weird...
@@ -104,26 +104,26 @@
 2406 Oh well. It's easier if she's not around.
 2407 Mirmo, don't tell me...
 2408 you're going to fight Lord Dark...!?
-2409 Yeah, that's right. I'm gonna save Rirumu.
+2409 Yeah, that's right. I'm gonna save Rima.
 2410 Eeeeek!!
-2411 How terrifying!
+2411 I'm scaaared!
 2412 Something terrible is going to happen!!
 2413 Impossible! Impossible!
 2414 We're scared, so we're leaving!
-2415 Farewell!!
+2415 Bye-byeee!!
 2416 Now then... What a waste of time that was...
-2417 Just you wait...! Rirumu!!
+2417 Just you wait...! Rima!!
 2418 How's that!?
 2419 Grrr...! This... can't be...!?
 2420 I-it isn't... over yet...!
 2421 You just don't give up!
 2422 Mirmo!?
-2423 Rirumu!? Are you okay!?
+2423 Rima!? Are you okay!?
 2424 Grrr...? The barrier has been broken...!
 2425 Mirmo... You came to save me...!!
 2426 Yeah, but it's not over yet! Be careful!
 2427 Y-yes!
-2428 I am surprised... that there is someone whose power comes close to mine...
+2428 I am surprised... Your power comes close to mine...
 2429 Give it up! You don't stand a chance!
 2430 What's so funny?
 2431 Do not misunderstand... I said you came "close" to me...
@@ -139,50 +139,50 @@
 2441 Eeek!
 2442 What's wrong? You can't win just by dodging, you know...?
 2443 Dang it... I can't get near him like that...!
-2444 Big brother, dechu!
+2444 Big bro!
 2445 You guys...! What are you doing here!?
 2446 What do you think...? We came to help you!
 2447 Y... you idiots!! You guys can't do anything against him!!
 2448 Run!!
 2449 But you're having a hard time!
-2450 You looked like you were about to lose, dechu!
+2450 You looked like you were about to lose!
 2451 Sh-shut up!
 2452 Heh heh heh... Shouldn't you let them help you...?
 2453 D-don't mess with me!! I can take you on all by myself!!
 2454 Mirmo!! That's enough!!
-2455 K-Kaede...!?
+2455 K-Katie...!?
 2456 Don't try to do everything on your own!
 2457 We're your friends, aren't we!?
-2458 I can't forgive him for locking up Rirumu, dechu!
-2459 I won't allow you to be beaten by anyone but me, Mirmo!!
-2460 Come to think of it, Yashichi. Do you know who this guy is...?
+2458 I can't forgive him for locking up Rima!
+2459 Nobody gets to beat you but me, Mirmo!!
+2460 Come to think of it, Yatch. Do you know who this guy is...?
 2461 No, I've never seen him before!
 2462 I can tell he's no ordinary foe, but...
 2463 Do you know who Dark is?
-2464 Naturally! He is the great one above me and the leaders!!
+2464 Of course! He's the great one above me and the leaders!!
 2465 This is Dark.
 2466 I see, so this is Dark...
 2467 ...!!...★...♪...♥...!?
 2468 He can't even talk...
 2469 P-p-pleased to meet you...
-2470 So you are Yashichi... I have heard about you from Akumi...
+2470 So you are Yatch... I have heard about you from Akumi...
 2471 Y-yes, sir!!
 2472 But to think that you would defy me...
 2473 What a shame...
 2474 Eeeeeeek!!
-2475 W-w-w-what do I do...!? I've d-done something that can't be undone...!!
-2476 Awawawawa...!!
-2477 Yashichi, you've just gotta accept it.
+2475 W-w-w-what do I do...!? I've d-done something I can't undo...!!
+2476 Aaaaahhh...!!
+2477 Yatch, you've just gotta accept it.
 2478 The only way out is to work together and beat him!!
 2479 D... darn it!!
 2480 I'll do it! If it's come to this, I'll do it!!
-2481 I'll fight too, dechu!!
-2482 I-I shall fight too!!
+2481 I'll fight too!!
+2482 M-me too!!
 2483 Let's go! Everybody!!
 2484 Yes!!
-2485 Yes, dechu!!
+2485 Yeah!!
 2486 Raaaaaaaah!!
-2487 Heh... I shall pluck away...
+2487 Heh... I will pluck away...
 2488 every last bit of your hope!!
 2489 Wh-what was that... magic just now...!?
 2490 I-I don't know...!? S-something incredible came out!?
@@ -190,19 +190,19 @@
 2492 G-graaaah!?
 2493 I'm vanishing...!? I'm... vanishing!?
 2494 Heh heh heh... Super Mirmo...! Remember this well...!!
-2495 I am darkness... Wherever there is light, I am sure to exist...!
+2495 I am darkness... Wherever there is light, there I will be...!
 2496 This is not the end...!
 2497 Remember it well...!!
 2498 W... we won...!
 2499 We did it! We did it! Now I don't have to be afraid!
-2500 We did it, dechu!
+2500 We did it!
 2501 I'm saved!
 2502 That's great, Mirmo!!
 2503 Because you got caught, I couldn't wish for a lifetime supply of chocolate!
-2504 I'm very grateful to you, Mirmo♥
-2505 If you're going to complain, you should've wished for the chocolate, dechu.
-2506 Ehehe! Rirumu's more important to you than chocolate, isn't she, Mirmo?
-2507 Oh, my...! I suppose that's what it means!
+2504 Thank you so much, Mirmo♥
+2505 If you're gonna complain, you should've just wished for the chocolate.
+2506 Tee hee! Rima's more important to you than chocolate, isn't she, Mirmo?
+2507 Oh, my...! I guess she is!
 2508 What are you talking about!? O-of course not!!
 2509 I just wished to be powered up because I didn't like Dark!
 2510 I wonder if that's true...
@@ -212,12 +212,12 @@
 2514 Ah...! Mirmo!
 2515 I bet you're hiding something, aren't you?
 2516 After him! We'll make him talk!
-2517 That sounds like fun, dechu...!
+2517 Ooh, that sounds like fun...!
 2518 I'd like to know too!
 2519 Okay! Let's all catch Mirmo!
 2520 Zzz...|   Snore...
 2521 Mirmo...
-2522 You worked so hard for my sake that you fell asleep right away...
+2522 You worked so hard for me that you fell asleep right away...
 2523 I'm sorry, Mirmo...
 2524 I'm always causing you trouble...
 2525 M-mmm... yum, yum...
@@ -241,7 +241,7 @@
 2543 Aha♥
 2544 Did that Mirmo really go off to fight Lord Dark...?
 2545 By now, I'm sure he's getting beaten to a pulp...
-2546 To think he'd defy Lord Dark...
+2546 I can't believe he'd defy Lord Dark...
 2547 Ah, it's scary just to think about it...!
 2548 But Mirmo's gotten insanely strong, you know...?
 2549 No, Lord Dark is much more than that!
@@ -257,7 +257,7 @@
 2559 We can only pray that Lord Dark wins and Mirmo manages to get away...
 2560 Ooh!! Nice idea!!
 2561 If that happens, we don't have to lose anything!
-2562 That's Ichiro for you! You're a genius!!
+2562 Way to go, Ichiro! You're a genius!!
 2563 Wahaha! I know! I know!
 2564 All right!
 2565 Let's all pray that Lord Dark wins and Mirmo manages to get away!
@@ -279,8 +279,8 @@
 2581 Prayer! We didn't pray enough!
 2582 I see! We could always pray!
 2583 Goro's really on the ball lately!
-2584 He's like a teacher! From today on, Goro is Goro-sensei!
-2585 Oooh! Goro-senseiii♥
+2584 He's like a teacher! From today on, he's Professor Goro!
+2585 Oooh! Professor Goroooo♥
 2586 S-stop it... You're making me blush...!
 2587 All right! Then let's pray hard that we can get out of this forest!
 2588 One week later...
@@ -289,68 +289,68 @@
 2591 Heh heh heh... You can't defeat me with that...
 2592 Dang it...! How come!?
 2593 Urk!! Look out!!
-2594 I-I'm done for, dechu...
-2595 Murumo!!
-2596 Murumo!
+2594 I-I'm done for...
+2595 Mulu!!
+2596 Mulu!
 2597 Y-you...!!
 2598 Now!
-2599 H-how vexing...
-2600 Yashichi!!
+2599 H-how humiliating...
+2600 Yatch!!
 2601 Dang iiit!!
 2602 Who's next?
 2603 Super Mirmo?
 2604 The human girl?
 2605 Eeek!!
-2606 The fairy girl?
-2607 A-awawa...
+2606 The muglox girl?
+2607 O-oh no...
 2608 Whoever wants to go next, step forward...
 2609 ...please...
 2610 Please, stop it!! We give up!!
-2611 Heh heh heh... That's quite impossible...
+2611 Heh heh heh... I'm afraid that's impossible...
 2612 The crime of using the Wishing Star is a grave one...
-2613 And I shall be the one to judge you...
+2613 And I will be the one to judge you...
 2614 N-no...
 2615 Aaah! His transformation wore off!!
 2616 Mirmo!!
 2617 I-I'm done for...
-2618 Kuh kuh kuh...
+2618 Heh heh heh...
 2619 That despair... It tastes wonderful...!
 2620 Heh heh heh heh...
 2621 Haaa-hahahaha!!
-2622 Guhah...!
+2622 Gah...!
 2623 I-I won...!
-2624 Heh... To think that I would be defeated...!
-2625 Graaah! The voices of all the angels are calling...!
-2626 They are dyeing me...!!
+2624 Heh... I can't believe I was defeated...!
+2625 Graaah! I hear angels singing...!
+2626 They're turning me...!!
 2627 White...!
 2628 I-I did it...!
 2629 You did it, Mirmo!
-2630 Amazing, dechu!
+2630 Amazing!
 2631 He's been defeated... What do I do from now on...
 2632 Urk...!
 2633 Are you all right, Mirmo!?
 2634 What's wrong, Mirmo!?
-2635 Big brother, dechu!!
+2635 Big bro!!
 2636 Haah... haah...!
 2637 Mirmo! What's the matter!?
 2638 I-I just got tired all of a sudden...
 2639 I don't blame you, after using that much power.
 2640 Then let's hurry home so you can rest!
 2641 Let's go, Mirmo!
-2642 Hidaka!?
-2643 Yashichi!?
-2644 Ohhh-hohoho! I'm tired of waiting, Kaede Minami!
+2642 Azumi!?
+2643 Yatch!?
+2644 Ohhh-ho-ho-ho! I'm tired of waiting, Katie Minami!
 2645 I've been waiting for you, Mirmo!
-2646 Hidaka! What do you want!?
+2646 Azumi! What do you want!?
 2647 Oh? Isn't it obvious?
 2648 I'm going to bash you and smash you and snap you and crush you into little pieces...
-2649 and make Yuuki mine♥
-2650 (Sh... she may be on my side,|  but what a terrifying|  girl...!)
+2649 and make Dylan mine♥
+2650 (Sh... she may be on my side,|  but she's one scary|  girl...!)
 2651 You're going to splash and mash some snacks and have a party...
 2652 and it'll be crazy?
 2653 You're the one who's crazy!
 2654 ...How do you even get it that wrong...?
-2655 What are you here for, Yashichi?
+2655 What are you here for, Yatch?
 2656 Isn't it obvious!? Mirmo! I'm here to settle things with you!
 2657 You never learn, do you?
 2658 I'll defeat you and get the Wishing Star!
@@ -358,18 +358,18 @@
 2660 So THAT's what you were thinking!? You've got to be kidding me!!
 2661 If you use the Wishing Star for something that stupid, you'll be sorry!!
 2662 O-ow, ow... How can a girl not see the appeal of panties...?
-2663 Oh, Yashichiii... You're a boy, so you don't need to see it either...
-2664 Shall I flush you down the toilet...?
+2663 Oh, Yaaatch... You're a boy, so you don't need to see it either...
+2664 Should I flush you down the toilet...?
 2665 E-eeeek!!
-2666 Got it? We're using the Wishing Star to make Yuuki and me madly in love!
-2667 A-awawawa...
+2666 Got it? We're using the Wishing Star to make Dylan and me madly in love!
+2667 O-oh no...
 2668 Your answer?
 2669 G-got it, ma'am...!
-2670 Good. Now go and beat Kaede Minami!
+2670 Good. Now go and beat Katie Minami!
 2671 Roger!
 2672 Whoa there, not so fast!
-2673 I won't let you lay a finger on Kaede!
-2674 Mirmo! Rirumu!
+2673 I won't let you lay a finger on Katie!
+2674 Mirmo! Rima!
 2675 Hmph! So it comes down to a match between Mirmo and me!
 2676 If anybody gets in the way of my chocolate...
 2677 I'll never forgive them, no matter who they are!!
@@ -381,23 +381,23 @@
 2683 Hahaha! I won!
 2684 A-Azumi...!
 2685 What are you doing, losing like that!? You useless thing!!
-2686 Buhoh!
+2686 Oof!
 2687 Th-that's harsh...
-2688 And after he fought for you, Hidaka...
+2688 And after he fought for you, Azumi...
 2689 A monster...! She's a monster!
-2690 Hidaka! You went a bit too far!
+2690 Azumi! You went a bit too far!
 2691 What? I can do whatever I want with my own property, can't I?
 2692 So he's a thing, huh...
 2693 ? Proper... tea...?
-2694 Kaede... that's not it...!
-2695 Kaede... Hidaka is talking about Yashichi like he's a "thing"...!
+2694 Katie... that's not it...!
+2695 Katie... Azumi is talking about Yatch like he's a "thing"...!
 2696 Huh...? I-it wasn't about tea!?
-2697 Ohhh-hohohoho! You don't even know a word like that?
-2698 Aren't you a poor match for Yuuki?
+2697 Ohhh-ho-ho-ho-ho! You don't even know a word like that?
+2698 Aren't you a poor match for Dylan?
 2699 Th-that's not true!
-2700 Just hurry up and give up on Yuuki!
-2701 You're the one who lost! You give up, Hidaka!
-2702 What are you talking about? Yashichi's the one who lost, all by himself!
+2700 Just hurry up and give up on Dylan!
+2701 You're the one who lost! You give up, Azumi!
+2702 What are you talking about? Yatch's the one who lost, all by himself!
 2703 Why should I have to give up!?
 2704 (What... did I fight for...)
 2705 And how long are you going to lie there!? We're leaving!!
@@ -410,52 +410,52 @@
 2712 A-ahem! I-I have no idea♥
 2713 (That was close...! I nearly|  told them without|  thinking...!)
 2714 I have nooo idea at all!
-2715 Come on, let's go, Yashichi!
+2715 Come on, let's go, Yatch!
 2716 Gosh, I haven't got a clue!
-2717 Ohohohoho!
+2717 Oh-ho-ho-ho-ho!
 2718 Mirmo...! It won't go like this next time!
-2719 ...So Hidaka's trying to go to the Golden Meadow...
+2719 ...So Azumi's trying to go to the Golden Meadow...
 2720 Yeah, and the Wishing Star isn't supposed to come there...
 2721 It was kinda sad how hard she tried to hide it...
 2722 But that means that we're ahead of them!
 2723 Let's keep it up and go find the Wishing Star!
 2724 Then let's go to Mt. Mixed Parfait!
-2725 Umm... Then I've got the "E" in "Matsutake"!
-2726 "E," dechu...? Umm...
-2727 "Emblem," dechu!
+2725 Umm... Then I've got the "E" in "Kyle"!
+2726 "E"...? Umm...
+2727 "Emblem"!
 2728 "M," huh...
 2729 Let's see...
-2730 Hee hee hee... "Murumo♥"!!
-2731 Aha♥ That's me, dechu♥
-2732 That's right! It's my beloved Murumo!
-2733 M-Matsutake...!
-2734 M-Murumo...!
+2730 Tee hee hee... "Mulu♥"!!
+2731 Aha♥ That's me♥
+2732 That's right! It's my beloved Mulu!
+2733 K-Kyle...!
+2734 M-Mulu...!
 2735 I love you!
-2736 I love you, dechu!
-2737 Ehe♥ Okay, let's go on, dechu! I've got "O," dechu...
+2736 I love you too!
+2737 Hee hee♥ Okay, let's keep going! I've got "U"...
 2738 Ummm...
-2739 "Marshmallow," dechu!
-2740 That doesn't start with "O," so you lose, Murumo!
-2741 Ah! I messed up, dechu!
+2739 "Marshmallow"!
+2740 That doesn't start with "U," so you lose, Mulu!
+2741 Oh! I messed up!
 2742 Then I'm going to eat the marshmallows!
-2743 H-huh? N-no way, dechu...
-2744 We promised that whoever wins the word chain eats the marshmallows, right?
-2745 Matsutake... But... but, dechu...!
-2746 Murumo...
-2747 Here! Murumo! You eat them!
-2748 Matsutake...! Are you sure, dechu...?
+2743 H-huh? N-no way...
+2744 We promised that whoever wins the word game eats the marshmallows, right?
+2745 Kyle... But... but...!
+2746 Mulu...
+2747 Here! Mulu! You eat them!
+2748 Kyle...! Are you sure...?
 2749 I don't mind! Go on, eat!
-2750 M-Matsutake...! Matsutake...!
-2751 Murumo...!
+2750 K-Kyle...! Kyle...!
+2751 Mulu...!
 2752 I love you!!
-2753 I love you, dechu!!
-2754 (Tch...! It's a lot of work|  just to get marshmallows,|  dechu!)
+2753 I love you too!!
+2754 (Sheesh...! The things I|  have to do just to get|  marshmallows!)
 2755 Wh-what are you guys doing...?
-2756 Big brother, dechu! You were here, dechu!?
-2757 Oh, Minami! Hello!
+2756 Big bro! What are you doing here!?
+2757 Oh, Katie! Hello!
 2758 You two are such good friends!
 2759 Haha, you caught us at a funny moment... Yes, we're best friends!
-2760 That's right, dechu! We're the best of friends, dechu!
+2760 That's right! We're the best of friends!
 2761 I'm so jealous. All Mirmo and I ever do is fight.
 2762 That's not true!
 2763 See?
@@ -463,7 +463,7 @@
 2765 Just kidding! We're good friends too, right?
 2766 W-well, who knows...!
 2767 You're never honest, are you?
-2768 What are the two of you doing here, Matsutake?
+2768 What are the two of you doing here, Kyle?
 2769 Oh, we were waiting for Mirmo!
 2770 For me?
 2771 Yes! I thought I'd have a match with you, Mirmo!
@@ -471,50 +471,50 @@
 2773 Hee hee hee... I'd like you to give up on the Wishing Star!
 2774 What!? I won't let you!
 2775 I have a wish that I just have to make come true!
-2776 Your wish, Matsutake?
-2777 I bet you want to make Kaede yours or something like that!
+2776 Your wish, Kyle?
+2777 I bet you want to make Katie yours or something like that!
 2778 (Gulp!)
 2779 Huh!? I-is that true!?
 2780 N-n-n... no! Really! It's totally not!
-2781 (It's totally obvious,|  dechu...)
+2781 (It's totally obvious...)
 2782 Well, whatever your wish is...
 2783 my chocolate's more important!
 2784 So important!
-2785 Whaaat!? No way! Minamiii!!
-2786 Matsutake, if you get it, then don't get in the way. Let us through.
+2785 Whaaat!? No way! Katieee!!
+2786 Kyle, if you get it, then don't get in the way. Let us through.
 2787 Ugh... I-I get...
-2788 Not so fast, dechu! Matsutake's wish is my wish, dechu!
-2789 I'm going to make sure that Matsutake's wish comes true, dechu!
-2790 M-Murumo...!!
-2791 Matsutake! You mustn't give up, dechu!
-2792 You're going to find the Wishing Star with me, dechu!
-2793 M-Murumo...! You... you care that much about me...!
-2794 (And then I'll wait for my|  chance and make my own|  wish, dechu!)
-2795 Big brother...! You heard me, dechu!
-2796 I'm going to beat you to make Matsutake's wish come true, dechu!
-2797 Sorry, Murumo, but that's not gonna happen!
-2798 I know, dechu... This is the only way left for us, dechu...!
-2799 It's a match of Magic Orbs, dechu!
-2800 Y-you got me, dechu...
-2801 M-Murumo!! Are you all right?
-2802 Nyohoho♪ You've still got a long way to go, Murumo!
-2803 Hmph! It was a fluke, dechu... a fluke!
+2788 Not so fast! Kyle's wish is my wish!
+2789 I'm gonna make sure that Kyle's wish comes true!
+2790 M-Mulu...!!
+2791 Kyle! You can't give up!
+2792 You're gonna find the Wishing Star with me!
+2793 M-Mulu...! You... you care that much about me...!
+2794 (And then I'll wait for my|  chance and make my own|  wish!)
+2795 Big bro...! You heard me!
+2796 I'm gonna beat you and make Kyle's wish come true!
+2797 Sorry, Mulu, but that's not gonna happen!
+2798 I know... This is the only way left for us...!
+2799 It's a Magic Orb match!
+2800 Y-you got me...
+2801 M-Mulu!! Are you all right?
+2802 Nyah-ha-ha♪ You've still got a long way to go, Mulu!
+2803 Hmph! It was a fluke... a fluke!
 2804 Oh? Then wanna give it another try?
-2805 I-I'll pass, dechu!
-2806 I-I'm sorry... Murumo!
+2805 I-I'll pass!
+2806 I-I'm sorry... Mulu!
 2807 It was for me... all for me!
-2808 M-Matsutake...
-2809 What is it, Murumo!?
-2810 I want to eat marshmallows, dechu...
+2808 K-Kyle...
+2809 What is it, Mulu!?
+2810 I want marshmallows...
 2811 Okay! When we get home, you can eat as many as you like!
 2812 So please cheer up!
-2813 Really, dechu!?
+2813 Really!?
 2814 Yes, really!
-2815 M-Matsutake...♥
-2816 M-Murumo...♥
+2815 K-Kyle...♥
+2816 M-Mulu...♥
 2817 I'm so sorry!!
-2818 It's okay, dechu!!
-2819 (I lost, dechu, but the|  marshmallows are mine|  either way, dechu♥)
+2818 It's okay!!
+2819 (I lost, but I get the|  marshmallows either way!|  Tee hee♥)
 2820 Wh-what's with these two...?
-2821 Shall we... get going...?
+2821 Should we... get going...?
 2822 G-good idea...

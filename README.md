@@ -1,4 +1,4 @@
-# Mirmo de Pon! Magic Orb Battle – English translation
+# Mirmo Zibang! Magic Orb Battle – English translation
 
 An English translation patch for the Game Boy Advance puzzle game
 *Wagamama Fairy Mirumo de Pon! Taisen Mahoudama* (わがまま☆フェアリー ミルモでポン!
@@ -18,10 +18,28 @@ You need your own copy of the original Japanese ROM:
 | Size | 8,388,608 bytes |
 | SHA-1 | `dc226a1156744edc55e7f261b250b933056471da` |
 
-Apply [`patch/mirumo-de-pon-taisen-mahoudama-en.bps`](patch/mirumo-de-pon-taisen-mahoudama-en.bps)
+Apply [`patch/mirmo-zibang-magic-orb-battle-en.bps`](patch/mirmo-zibang-magic-orb-battle-en.bps)
 with any BPS patcher, or with the one included here:
 
-    python tools/bps.py original.gba patch/mirumo-de-pon-taisen-mahoudama-en.bps english.gba
+    python tools/bps.py original.gba patch/mirmo-zibang-magic-orb-battle-en.bps english.gba
+
+## Names
+
+The title and names follow the American localization, as used by ShoPro
+Entertainment on its 2004 website (mirmo-zibang.com):
+
+| Japanese | English | | Japanese | English |
+|---|---|---|---|---|
+| Mirumo | Mirmo | | Kaede | Katie |
+| Rirumu | Rima | | Setsu Yuuki | Dylan |
+| Murumo | Mulu | | Kaoru Matsutake | Kyle |
+| Yashichi | Yatch | | Azumi | Azumi |
+| Sasuke | Sazo | | Peeta | Peter |
+| Saria | Sara | | Bikee | Bike |
+
+Fairies are "muglox". Characters that the website does not mention, such as
+Akumi, Dark and Saori, keep their Japanese names. Speech quirks that do not
+work in English (Mulu's "dechu", Hanzo's "no ra") are replaced by tone.
 
 ## Building
 

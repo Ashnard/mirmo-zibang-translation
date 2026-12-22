@@ -822,7 +822,7 @@ def banners(rom, s):
 
 
 # colours of the logo: fill, inner line, for the title picture
-LOGO = dict(mirmo=(0x28C8F8, 0xF0E8A0), de=(0xF8F840, 0xF890A0), pon=(0x40D058, 0xF890A0),
+LOGO = dict(mirmo=(0x28C8F8, 0xF0E8A0), zibang=(0x40D058, 0xF890A0),
             battle1=(0xF8E048, 0xF8F8F8), battle2=(0xF8A820, 0xF8F8F8), battle3=(0xF88028, 0xF8F8F8),
             battle4=(0xF86830, 0xF8F8F8), battle5=(0xF84038, 0xF8F8F8))
 
@@ -872,8 +872,11 @@ class Picture:
         self.index[(alpha > 0) & clear] = 1
 
     def store(self, reserved=()):
-        ys, xs = np.where((self.image != self.palette[np.minimum(self.old, len(self.palette) - 1)]).any(2)
-                          & (self.index > 0))
+        changed = (self.image != self.palette[np.minimum(self.old, len(self.palette) - 1)]).any(2)
+        shown = self.index > 0
+        back = shown & ~changed & (self.old > 0)
+        self.index[back] = self.old[back]
+        ys, xs = np.where(shown & (changed | (self.old == 0)))
         diff = np.abs(self.image[ys, xs][:, None] - self.palette[None, 1:])
         self.index[ys, xs] = 1 + (diff ** 2 @ np.array([3, 4, 2])).argmin(1)
         cells = [(x, y) for y in range(self.h) for x in range(self.w)]
